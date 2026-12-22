@@ -1,0 +1,1 @@
+Shows the eleven spacing steps and what each one separates. Use small steps inside a group and large steps between groups, so spacing alone shows what belongs together. Section padding grows with the screen: clamp(96px, 11vw, 192px).

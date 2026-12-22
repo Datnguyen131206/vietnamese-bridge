@@ -1,0 +1,21 @@
+<!-- @dsCard group="Components" viewport="1120x720" name="Booking" subtitle="Hero booking widget, availability calendar, step progress, add-ons, live estimate" -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<style>body{margin:0;padding:22px;background:var(--bg);font-family:var(--font-body)}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.col{display:flex;flex-direction:column;gap:14px}.lbl{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-subtle);margin:0 0 8px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.dark{background:var(--bg-dark);padding:18px;border-radius:20px}</style></head><body><div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/lucide@0.544.0/dist/umd/lucide.min.js"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const {AvailabilityCalendar, StepProgress, AddOnPicker, EstimateCalculator, BookingWidget} = window.NorthlightHillDesignSystem_507c24;
+function Demo(){const [d,setD]=React.useState(13);const [a,setA]=React.useState(['firepit']);
+return <div className="col" style={{gap:24}}>
+<div className="row" style={{gap:28,alignItems:"flex-start",paddingTop:26}}><BookingWidget/><div style={{flex:1,minWidth:260}}><StepProgress steps={['Date','Guests','Add-ons','Details']} current={2} total="$8,240"/></div></div>
+<div className="grid2">
+<AvailabilityCalendar month="June 2026" startDow={0} days={30} selected={d} onSelect={setD}
+ statuses={{6:'booked',7:'booked',13:'holding',20:'booked',21:'closed',27:'booked',3:'closed',10:'closed'}}/>
+<AddOnPicker value={a} onChange={setA} options={[{id:'firepit',label:'Fire pit + wood',price:'$250'},{id:'tents',label:'Two bell tents',price:'$360'},{id:'shuttle',label:'Shuttle from downtown',price:'$780'},{id:'ceremony',label:'Second ceremony site',price:'$400'}]}/>
+</div>
+<EstimateCalculator/></div>;}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script></body></html>

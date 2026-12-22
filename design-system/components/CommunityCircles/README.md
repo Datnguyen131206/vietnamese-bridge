@@ -1,0 +1,1 @@
+Explains who the community is for in one picture. Used once, on About. From 1040 px the labels sit beside the circles; below that they stack under them. The words carry the meaning, so nothing is lost without hover.

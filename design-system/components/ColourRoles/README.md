@@ -1,0 +1,1 @@
+Shows each colour by the job it does. Use blue only for actions and links, lavender for the page, and let photographs bring the warmth. Pick a colour by role name (`action`, `ink`, `surface`), not by its ramp step.

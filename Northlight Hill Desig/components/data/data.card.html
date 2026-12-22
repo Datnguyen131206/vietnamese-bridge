@@ -1,0 +1,30 @@
+<!-- @dsCard group="Components" viewport="1120x520" name="Tables & accordion" subtitle="Spec table, pricing matrix, inclusions, comparison, accordion" -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<style>body{margin:0;padding:22px;background:var(--bg);font-family:var(--font-body)}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.col{display:flex;flex-direction:column;gap:14px}.lbl{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-subtle);margin:0 0 8px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.dark{background:var(--bg-dark);padding:18px;border-radius:20px}</style></head><body><div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const {DataTable, PricingTable, IncludeExcludeTable, ComparisonTable, Accordion} = window.NorthlightHillDesignSystem_507c24;
+function Demo(){return <div className="grid2" style={{gap:26}}>
+<div className="col">
+<div><p className="lbl">Pricing matrix</p><PricingTable seasons={['Peak (Jun–Sep)','Shoulder','Winter']} days={['Fri','Sat','Sun','Weekday']}
+ prices={{'Peak (Jun–Sep)|Fri':'$8,300','Peak (Jun–Sep)|Sat':'$9,800','Peak (Jun–Sep)|Sun':'$7,800','Peak (Jun–Sep)|Weekday':'$6,400',
+ 'Shoulder|Fri':'$6,300','Shoulder|Sat':'$7,400','Shoulder|Sun':'$5,900','Shoulder|Weekday':'$4,800',
+ 'Winter|Fri':'$5,400','Winter|Sat':'$6,400','Winter|Sun':'$5,100','Winter|Weekday':'$4,200'}}
+ peak={[['Peak (Jun–Sep)','Sat'],['Peak (Jun–Sep)','Fri']]}/></div>
+<div><p className="lbl">Spec table</p><DataTable columns={[{key:'a',label:'Spec'},{key:'b',label:'Value',numeric:true}]}
+ rows={[{a:'Glasshouse floor',b:'6,000 sq ft'},{a:'Seated capacity',b:'160'},{a:'Standing capacity',b:'250'},{a:'Backup generator',b:'60 kW'},{a:'Parking stalls',b:'100'}]}/></div>
+</div>
+<div className="col">
+<div><p className="lbl">Included / not included</p><IncludeExcludeTable
+ included={['Tables and chairs for 200','Glasshouse heat and power','On-site coordinator, 10 hrs','Parking and shuttle turnaround']}
+ excluded={['Catering and bar service','Linens and place settings','Décor teardown after 1 AM','Overnight accommodation']}/></div>
+<div><p className="lbl">Accordion</p><Accordion defaultOpen={['rain']} items={[
+ {id:'rain',q:'What happens if it rains?',a:'The glasshouse seats 160 with no reshuffle. Above that, the rain plan is standing-room.'},
+ {id:'caterer',q:'Can we bring our own caterer?',a:'Yes. Any licensed caterer, no kitchen fee.'},
+ {id:'noise',q:'When does music have to stop?',a:'Amplified sound ends at 1 AM by county bylaw.'}]}/></div>
+</div></div>;}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script></body></html>

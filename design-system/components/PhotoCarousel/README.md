@@ -1,0 +1,1 @@
+Shows one photograph at a time with its neighbours at the sides. Used on Home and Gallery. The large photograph is 720 px wide on the widest screens and 300 px on mobile. Give every photograph its own alt text.

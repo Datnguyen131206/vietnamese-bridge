@@ -1,0 +1,67 @@
+:root{
+  /* ── SKY — the single brand accent (v1.1: Sky is the ONLY accent) ─────────── */
+  --sky-50:#F2FBFF; --sky-100:#DFF7FF; --sky-200:#BFEDFF; --sky-300:#7FCDFF;
+  --sky-400:#3FAEE8; --sky-500:#1B8FCC; --sky-600:#0B6E99; --sky-700:#085572;
+  --sky-800:#073F55; --sky-900:#0A2E3D;
+
+  /* ── N — cool neutral (v1.1 replaced the warm `stone` ramp; warmth now comes
+        from golden-hour photography, never from UI colour) ───────────────────── */
+  --n-50:#F8FAFB; --n-100:#EEF2F4; --n-200:#DFE5E9; --n-300:#C8D1D7;
+  --n-400:#9AA7B0; --n-500:#6E7C87; --n-600:#55636E; --n-700:#3E4B55;
+  --n-800:#2A343C; --n-900:#192127;
+
+  /* ── INK — text ───────────────────────────────────────────────────────────── */
+  --ink:#14202B;      /* 16.52:1 on white — all headings + body */
+  --ink-soft:#3C4A57; /* 9.09:1 — secondary text on light sky surfaces */
+
+  /* ── EMBER — legacy v1.0 warm accent. RETIRED as a UI colour in v1.1.
+        Retained only as the Photoshoots service-line marker (--line-c). ──────── */
+  --ember-100:#F7E4D2; --ember-300:#E8A76B; --ember-600:#A15A2E; --ember-700:#80441F;
+
+  /* ── SEMANTIC — never colour-only; always paired with a text label + icon ─── */
+  --available:#1E7A54; --available-bg:#E3F3EB;
+  --holding:#A15A2E;   --holding-bg:#F7E4D2;
+  --booked:#6E7C87;    --booked-bg:#DFE5E9;
+  --closed:#9AA7B0;
+  --error:#B0261C;     --error-bg:#FBEAE8;
+  --success:#1E7A54;   --success-bg:#E3F3EB;
+  --warning:#A15A2E;   --warning-bg:#F7E4D2;
+
+  /* ── SERVICE LINES — badges, page-title rules, card edge marks only.
+        Never buttons, never large fills. ─────────────────────────────────────── */
+  --line-a:#7FCDFF; /* A · Weddings   */
+  --line-b:#1E7A54; /* B · Glamping   */
+  --line-c:#E8A76B; /* C · Photoshoots */
+  --line-d:#085572; /* D · Corporate  */
+
+  /* ── ROLES ────────────────────────────────────────────────────────────────── */
+  --bg:#E9E8F8;      /* 2026-12-18: soft lavender page background (was --n-50) */
+  --bg-alt:#DEDCF2;  /* one step deeper than --bg for banded sections */
+  --bg-sky:var(--sky-100);
+  --bg-dark:var(--sky-800);
+  --bg-darkest:var(--sky-900);
+  --surface:#FFFFFF;
+
+  --fg:var(--ink);
+  --fg-muted:#4C5965;           /* 5.94:1 on --bg, 7.18:1 on white */
+  --fg-subtle:#5D6A76;          /* 4.58:1 on --bg — passes AA for small text */
+  --fg-on-dark:#FFFFFF;
+  --fg-on-dark-muted:rgba(255,255,255,.72);
+
+  --border:#D4D2EA;             /* hairlines, dividers — lavender-tinted to sit on --bg */
+  --border-strong:var(--n-500); /* v1.1: interactive component borders — 3.9:1 */
+  --border-on-dark:rgba(255,255,255,.55);
+
+  --action:var(--sky-600);      /* white on it = 5.67:1 */
+  --action-hover:var(--sky-700);/* white on it = 8.23:1 */
+  --action-on-dark:var(--sky-300);
+  --focus-ring:var(--sky-400);
+
+  /* ── OVERLAYS — v1.1 corrected: a flat 52% scrim measures only 1.90:1 over the
+        white sky / snow that dominates Edmonton imagery. Gradients must reach
+        >=88% behind the text band, or use an opaque plate. ────────────────────── */
+  --ov-scrim-bottom:linear-gradient(180deg,rgba(10,46,61,0) 28%,rgba(10,46,61,.62) 62%,rgba(10,46,61,.90) 100%); /* @kind color */
+  --ov-scrim-side:linear-gradient(90deg,rgba(10,46,61,.92) 0%,rgba(10,46,61,.70) 38%,rgba(10,46,61,0) 72%); /* @kind color */
+  --ov-scrim-full:rgba(10,46,61,.72); /* @kind color */
+  --ov-plate-bg:rgba(233,232,248,.96); /* @kind color */
+}

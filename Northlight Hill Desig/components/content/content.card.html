@@ -1,0 +1,37 @@
+<!-- @dsCard group="Components" viewport="1280x760" name="Page sections" subtitle="Split hero, facts card, trust bar, stats, service cards, process, CTA" -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<style>body{margin:0;padding:22px;background:var(--bg);font-family:var(--font-body)}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.col{display:flex;flex-direction:column;gap:14px}.lbl{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-subtle);margin:0 0 8px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.dark{background:var(--bg-dark);padding:18px;border-radius:20px}</style></head><body><div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/lucide@0.544.0/dist/umd/lucide.min.js"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const {Hero, TrustBar, StatBlock, ServiceCard, ProcessSteps, Timeline, CTABlock, Eyebrow} = window.NorthlightHillDesignSystem_507c24;
+function Demo(){return <div className="col" style={{gap:26}}>
+<div><p className="lbl">HeroSplit — copy on the light field, photograph behind the arc</p>
+<HeroSplit src="../../assets/images/hero-meadow.png" minHeight="380px" alt="The ridge in early summer" style={{marginBottom:0}}>
+<Eyebrow glyph="✦">Sturgeon County · 22 min from downtown</Eyebrow>
+<h1 style={{margin:'10px 0 0',fontSize:'2.2rem',lineHeight:1.04}}>Edmonton's hilltop venue for <span style={{fontWeight:300,fontVariationSettings:"'opsz' 96,'wdth' 76",color:'var(--sky-700)'}}>long northern evenings.</span></h1>
+<div className="row" style={{marginTop:16}}><Button>Book a tour</Button><MediaButton>See the rain plan</MediaButton></div>
+</HeroSplit></div>
+<div className="grid2" style={{alignItems:'start'}}>
+<div><p className="lbl">FactsCard — one card, hairline dividers</p><FactsCard items={[{value:'250',label:'Guests outdoors',icon:'users'},{value:'6,000',label:'Sq ft glasshouse',icon:'sun'},{value:'22',label:'Min from downtown',icon:'car'}]}/></div>
+<div><p className="lbl">TrustBar — dark pill</p><TrustBar tone="dark" items={[{label:'One event per day',icon:'calendar-check'},{label:'Rain-proof',icon:'cloud-rain'},{label:'Any caterer',icon:'utensils'}]}/>
+<div style={{marginTop:14}}><TrustBar items={[{label:'22 min from downtown',icon:'car'},{label:'15 acres',icon:'map-pin'}]}/></div></div></div>
+<div><Hero overlay="bottom" minHeight="220px">
+<Eyebrow onDark glyph="✦">Hero — copy ON the photograph, scrim mandatory</Eyebrow>
+<h1 style={{margin:'8px 0 0',color:'#fff',fontSize:'2rem'}}>Open vendors. Rain-proof. Yours for the day.</h1>
+</Hero></div>
+<div className="row" style={{justifyContent:'space-between'}}>
+<StatBlock value="250" label="guests seated"/><StatBlock value="6,000" label="sq ft glasshouse"/><StatBlock value="100" label="parking stalls"/><StatBlock value="22" label="min from downtown"/></div>
+<div className="grid3">
+<ServiceCard line="a" tag="Weddings" title="The whole hill, one day" blurb="Ceremony outdoors, dinner under glass." from="$6,400 +GST"/>
+<ServiceCard line="b" tag="Glamping" title="Stay the night" blurb="Ten bell tents along the ridge." from="$180 / tent"/>
+<ServiceCard line="c" tag="Photoshoots" title="Golden hour, booked by the hour" blurb="Two-hour blocks, weekdays." from="$220 / 2 hrs"/></div>
+<div className="grid2"><ProcessSteps steps={[{title:'Tour',text:'45 minutes, any weekday.'},{title:'Hold',text:'We hold a date 10 days, free.'}]}/>
+<Timeline items={[{time:'2:00 PM',title:'Vendor access opens'},{time:'4:30 PM',title:'Ceremony on the ridge'},{time:'10:08 PM',title:'Sunset, June 21'}]}/></div>
+<CTABlock eyebrow="Next step" title="Come see the hill." text="Tours run any weekday, and we will tell you if a date is already spoken for." secondary="Call 780 555 0148"/>
+</div>;}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script></body></html>

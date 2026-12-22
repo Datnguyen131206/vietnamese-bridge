@@ -1,0 +1,30 @@
+:root{
+  --w-prose:68ch; /* @kind spacing */
+  --w-content:1120px; /* @kind spacing */
+  --w-wide:1400px; /* @kind spacing */
+  --gutter:clamp(1.25rem,5vw,3rem); /* @kind spacing */
+
+  --bp-sm:480px; /* @kind spacing */ --bp-md:768px; /* @kind spacing */ --bp-lg:1024px; /* @kind spacing */ --bp-xl:1280px; /* @kind spacing */ --bp-2xl:1536px; /* @kind spacing */
+
+  /* Every image frame locks one of these. Primary CLS defence. */
+  --ar-hero:16/9; /* @kind other */ --ar-wide:3/2; /* @kind other */ --ar-square:1/1; /* @kind other */
+  --ar-portrait:4/5; /* @kind other */ --ar-tall:2/3; /* @kind other */ --ar-pano:21/9; /* @kind other */
+
+  /* Controls are chunky (reference board + older guests). */
+  --ctl-h-sm:44px; /* @kind spacing */ --ctl-h:56px; /* @kind spacing */ --ctl-h-lg:68px; /* @kind spacing */
+  --ctl-px:2rem; /* @kind spacing */
+  --badge-ratio:.64; /* @kind other */   /* trailing disc = .64 × control height */
+  --burger:52px; /* @kind spacing */
+  --tap-min:44px; /* @kind spacing */
+
+  /* v2.0 FLOAT — the offsets a card is allowed to hang off the edge of the block
+     behind it. Three sizes, nothing freehand. A float always breaks INTO the
+     photograph, never out into the page margin. */
+  --float-sm:clamp(1rem,2vw,2rem); /* @kind spacing */
+  --float-md:clamp(2rem,4vw,4rem); /* @kind spacing */
+  --float-lg:clamp(3rem,7vw,7rem); /* @kind spacing */
+  --float-card-w:clamp(300px,26vw,380px); /* @kind spacing */
+}
+@media (max-width:768px){ :root{ --ar-hero:4/5; /* @kind other */ } }
+/* phones: lighter controls (still >= 40px tap height) */
+@media (max-width:760px){ :root{ --ctl-h-sm:40px; --ctl-h:46px; --ctl-h-lg:54px; --ctl-px:1.375rem; } }

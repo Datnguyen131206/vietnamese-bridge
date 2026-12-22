@@ -1,0 +1,1 @@
+Changes the page between English, French, Vietnamese and Simplified Chinese. Write each language in its own name and never use a flag, because a flag names a country. The choice is kept for the next visit.

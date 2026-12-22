@@ -1,0 +1,1 @@
+The Contact page form, from first field to confirmation. Only name and email are required. Keep the privacy sentence in view above Send. The live page shows its success sentence as small grey text under the message box and does not yet send the message anywhere, so connect it before launch.

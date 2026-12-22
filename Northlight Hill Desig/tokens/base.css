@@ -1,0 +1,15 @@
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:var(--t-body);line-height:var(--lh-body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4{font-family:var(--font-display);color:var(--fg);margin:0;text-wrap:balance;font-weight:var(--w-display)}
+h1{font-size:var(--t-h1);line-height:var(--lh-h1);letter-spacing:var(--tr-h1);font-variation-settings:var(--vf-display)}
+h2{font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display)}
+h3{font-size:var(--t-h3);line-height:var(--lh-h3);letter-spacing:var(--tr-h3);font-weight:var(--w-h3);font-variation-settings:var(--vf-heading)}
+h4{font-size:var(--t-h4);line-height:var(--lh-tight);font-weight:var(--w-bold);font-family:var(--font-body)}
+p{margin:0;text-wrap:pretty}
+a{color:var(--action);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px;transition:color var(--d-fast) var(--e-out)}
+a:hover{color:var(--action-hover);text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--focus-ring);outline-offset:2px;border-radius:inherit}
+img{display:block;max-width:100%}
+table{border-collapse:collapse}
+[data-numeric],.tabular{font-variant-numeric:tabular-nums}

@@ -1,0 +1,1 @@
+Shows the column grid at the three working sizes. Start text blocks on column 1 and let photographs fill the other half. Below 760 px, content takes both columns; only the footer link lists stay two-up. The pages are built with CSS Grid and `auto-fit`, so this overlay describes where edges land rather than a class to apply.

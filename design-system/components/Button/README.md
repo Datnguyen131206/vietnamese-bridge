@@ -1,0 +1,1 @@
+Starts an action or goes to the page where it happens. Use one primary button per section, and pair Light with Outline on a photograph. Name the result in two or three words: "Come visit", "Open in Maps". Buttons carry no arrow icons. The live primary button has no hover change yet.

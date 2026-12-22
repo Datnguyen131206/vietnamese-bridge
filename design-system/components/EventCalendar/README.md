@@ -1,0 +1,1 @@
+Shows what is on, by month. A day can be today, selected, outside the month or empty, and each looks different by shape as well as colour. When a whole month is empty, say so and offer a way to write in.

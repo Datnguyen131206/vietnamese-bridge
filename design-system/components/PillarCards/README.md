@@ -1,0 +1,1 @@
+Presents the five pillars on Home: Belonging, Culture, Spirituality, Opportunity, Community. Use it for four to six equal ideas, each with its own photograph. Every card links to the objectives on About.

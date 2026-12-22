@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Camping" description="Whole-site group camping page — bring-your-own-tent hero, site anatomy, mosquito plan, fire ban policy, packing checklist, night safety, season band, live per-site estimator and FAQ" -->
+<helmet>
+<script src="./ds-base.js"></script>
+<script src="./image-slot.js"></script>
+<style>#vbe-evt-btn{letter-spacing:inherit;line-height:inherit}#vbe-evt-btn svg{transition:transform 220ms var(--e-arc)}#vbe-evt-btn[aria-expanded="true"] svg{transform:rotate(180deg)}#vbe-evt-btn:hover{color:var(--action)}#vbe-evt-menu{opacity:0;visibility:hidden;transform:translate(-50%,-8px);transition:opacity 180ms var(--e-arc),transform 220ms var(--e-arc),visibility 0s linear 220ms}#vbe-evt-menu[data-open="true"]{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity 180ms var(--e-arc),transform 220ms var(--e-arc)}#vbe-evt-menu a{display:block;padding:.55rem .7rem;border-radius:10px;color:var(--fg);text-decoration:none;white-space:nowrap;transition:background 150ms var(--e-arc),color 150ms var(--e-arc)}#vbe-evt-menu a:hover{background:var(--n-100);color:var(--action)}#vbe-evt-menu a[aria-current="page"]{background:var(--sky-50);color:var(--sky-700);font-weight:var(--w-semibold)}@media (prefers-reduced-motion:reduce){#vbe-evt-menu,#vbe-evt-btn svg{transition:none!important}}body{margin:0;background:var(--bg)}::selection{background:var(--sky-200)}a{color:var(--action)}a:hover{color:var(--action-hover)}#nlh-sticky{display:none}@media(max-width:860px){#nlh-sticky{display:grid}}#vbe-header[data-open="true"]{position:relative!important;z-index:95!important}#vbe-burger{position:relative;z-index:96}#vbe-burger [data-t],#vbe-burger [data-r]{transform-box:view-box;transform-origin:12px 12px;transition:transform 240ms var(--e-arc)}#vbe-burger [data-t]{transition-delay:220ms}#vbe-burger [data-r]{transition-delay:0ms}#vbe-burger [data-r="1"]{transform-origin:12px 7px!important}#vbe-burger [data-r="3"]{transform-origin:12px 17px!important}#vbe-burger [data-t="2"]{transition:transform 200ms var(--e-arc) 0ms,opacity 150ms linear 120ms}#vbe-burger[aria-expanded="true"] [data-t]{transition-delay:0ms}#vbe-burger[aria-expanded="true"] [data-r]{transition-delay:220ms}#vbe-burger[aria-expanded="true"] [data-t="1"]{transform:translateY(5px)}#vbe-burger[aria-expanded="true"] [data-t="3"]{transform:translateY(-5px)}#vbe-burger[aria-expanded="true"] [data-r="1"]{transform:rotate(45deg)}#vbe-burger[aria-expanded="true"] [data-r="3"]{transform:rotate(-45deg)}#vbe-burger[aria-expanded="true"] [data-t="2"]{opacity:0;transform:scaleX(.12);transition:transform 180ms var(--e-arc),opacity 120ms linear}#vbe-burger [data-lbl="close"]{display:none}#vbe-burger[aria-expanded="true"] [data-lbl="menu"]{display:none}#vbe-burger[aria-expanded="true"] [data-lbl="close"]{display:inline}@media (prefers-reduced-motion:reduce){#vbe-burger [data-t],#vbe-burger [data-r]{transition:none!important}}#vbe-nav{opacity:0;visibility:hidden;transition:opacity 420ms var(--e-arc),visibility 0s linear 420ms}#vbe-nav[data-open="true"]{opacity:1;visibility:visible;transition:opacity 420ms var(--e-arc)}#vbe-nav a,#vbe-events{transition:color 220ms var(--e-arc)}#vbe-nav [data-i]{opacity:0;transform:translateY(-14px);filter:blur(3px);transition:opacity 620ms var(--e-arc),transform 620ms var(--e-arc),filter 620ms var(--e-arc)}#vbe-nav[data-open="true"] [data-i="1"]{opacity:1;transform:none;filter:none;transition-delay:110ms}#vbe-nav[data-open="true"] [data-i="2"]{opacity:1;transform:none;filter:none;transition-delay:250ms}#vbe-nav[data-open="true"] [data-i="3"]{opacity:1;transform:none;filter:none;transition-delay:390ms}#vbe-nav[data-open="true"] [data-i="4"]{opacity:1;transform:none;filter:none;transition-delay:530ms}#vbe-nav::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to left,rgba(7,22,31,.62) 0%,rgba(7,22,31,.58) 22%,rgba(7,22,31,.34) 36%,rgba(7,22,31,.12) 48%,rgba(7,22,31,0) 60%)}#vbe-events-list{visibility:hidden;transition:grid-template-rows 320ms var(--e-arc),visibility 0s linear 320ms}#vbe-events-list[data-open="true"]{grid-template-rows:1fr!important;visibility:visible;transition:grid-template-rows 320ms var(--e-arc)}#vbe-nav nav{scrollbar-width:none;-ms-overflow-style:none}#vbe-nav a,#vbe-events{margin-right:-.055em}#vbe-events-list a{margin-right:-.085em}#vbe-nav nav::-webkit-scrollbar{width:0;height:0}#vbe-events[aria-expanded="true"] [data-caret]{transform:rotate(180deg)}#vbe-nav a:hover,#vbe-events:hover{color:var(--sky-300)}@media (prefers-reduced-motion:reduce){#vbe-nav,#vbe-nav [data-i],#vbe-events-list,[data-caret]{transition:none!important}}#nlh-lang button[aria-current="true"]{background:var(--sky-600)!important;color:#fff!important;font-weight:var(--w-semibold)!important}#cmp-days button[aria-pressed="true"]{background:var(--sky-600)!important;color:#fff!important;border-color:var(--sky-600)!important}[data-reveal]{opacity:0;transform:translateY(26px) scale(.985);transition:opacity 720ms var(--e-arc),transform 720ms var(--e-arc)}[data-reveal][data-in="1"]{opacity:1;transform:none}.cmp-hero-img{transform:scale(1.09);transition:transform 1600ms var(--e-arc);will-change:transform}[data-hero="1"] .cmp-hero-img{transform:scale(1)}.cmp-rise{opacity:0;transform:translateY(30px);transition:opacity 820ms var(--e-arc),transform 820ms var(--e-arc)}[data-hero="1"] .cmp-rise{opacity:1;transform:none}[data-hero="1"] .cmp-rise-2{transition-delay:150ms}[data-hero="1"] .cmp-rise-3{transition-delay:300ms}[data-hero="1"] .cmp-rise-4{transition-delay:450ms}.cmp-rule{transform:scaleX(0);transform-origin:left;transition:transform 900ms var(--e-arc) 260ms}[data-hero="1"] .cmp-rule{transform:scaleX(1)}summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}summary .cmp-plus{transition:transform var(--d-fast) var(--e-out)}details[open] summary .cmp-plus{transform:rotate(45deg)}details[open] summary{color:var(--sky-800)}.cmp-quiet .cmp-arrow{transition:transform var(--d-fast) var(--e-out)}.cmp-quiet:hover .cmp-arrow{transform:translateX(3px)}input[type=range]{accent-color:var(--sky-600)}@media (prefers-reduced-motion:reduce){[data-reveal],.cmp-rise{opacity:1;transform:none;transition:none}.cmp-hero-img{transform:none;transition:none}.cmp-rule{transform:scaleX(1);transition:none}}</style>
+</helmet>
+<div style="background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:var(--t-body);line-height:var(--lh-body);overflow-x:hidden">
+
+<div id="vbe-header" data-open="{{ menuOpen }}" style="display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-4) var(--s-5);max-width:var(--w-wide);margin:0 auto;padding:var(--s-5) var(--gutter)">
+  <div data-menu-hide="" style="font-family:var(--font-brand);font-variation-settings:var(--vf-wordmark);font-weight:var(--w-semibold);font-size:.8125rem;letter-spacing:var(--tr-wordmark);text-transform:uppercase;line-height:1.2;white-space:nowrap">Vietnamese Bridge Edmonton<span style="display:block;margin-top:.25rem;font-family:var(--font-body);font-size:.625rem;font-weight:var(--w-medium);letter-spacing:var(--tr-eyebrow);color:var(--fg-subtle);text-transform:uppercase">Sturgeon County · AB</span></div>
+  <nav data-menu-hide="" style="display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-6);margin:0 auto;font-size:var(--t-body-sm);font-weight:var(--w-medium)">
+    <a href="./../home/Home.dc.html" style="color:var(--fg);text-decoration:none">Home</a>
+    <a href="./../about/About.dc.html" style="color:var(--fg);text-decoration:none">About</a>
+    <a href="./../gallery/Gallery.dc.html" style="color:var(--fg);text-decoration:none">Gallery</a>
+    <span id="vbe-evt" style="position:relative;z-index:120;display:inline-flex;align-items:center">
+      <button type="button" id="vbe-evt-btn" aria-haspopup="true" aria-expanded="{{ navEvtOpen }}" aria-controls="vbe-evt-menu" onClick="{{ toggleNavEvt }}" style="display:inline-flex;align-items:center;gap:.4rem;margin:0;padding:0 0 .35rem;border:0;border-bottom:2px solid var(--sky-600);background:none;font:inherit;color:var(--fg);cursor:pointer">Events<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" style="width:.72em;height:.72em;flex:0 0 auto"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path></svg></button>
+      <div id="vbe-evt-menu" role="menu" aria-label="Events" data-open="{{ navEvtOpen }}" style="position:absolute;top:calc(100% + .7rem);left:50%;z-index:120;display:grid;gap:.1rem;min-width:12.5rem;padding:.35rem;background:var(--surface);border:1px solid var(--border);border-radius:14px;box-shadow:var(--sh-md);text-align:left">
+        <a role="menuitem" href="./../weddings/Weddings.dc.html" onClick="{{ closeNavEvt }}" style="font-size:var(--t-body-sm)">Weddings</a>
+        <a role="menuitem" href="#top" aria-current="page" onClick="{{ closeNavEvt }}" style="font-size:var(--t-body-sm)">Camping</a>
+        <a role="menuitem" href="./../community/Community.dc.html" onClick="{{ closeNavEvt }}" style="font-size:var(--t-body-sm)">Community</a>
+      </div>
+    </span>
+    <a href="./../contact/Contact.dc.html#form" style="color:var(--fg);text-decoration:none">Contact</a>
+  </nav>
+  <div data-menu-keep="" style="display:flex;align-items:center;gap:var(--s-4)">
+    <div id="nlh-lang" style="display:flex;align-items:center;height:var(--ctl-h-sm);gap:2px;padding:3px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-pill);box-shadow:var(--sh-xs)">
+      <sc-for list="{{ langs }}" as="l" hint-placeholder-count="4"><button type="button" onClick="{{ l.onClick }}" aria-current="{{ l.active }}" style="border:none;cursor:pointer;white-space:nowrap;padding:.45rem .85rem;border-radius:var(--r-pill);font-family:var(--font-body);font-size:.75rem;font-weight:var(--w-medium);background:transparent;color:var(--fg-muted);transition:background var(--d-fast) var(--e-out),color var(--d-fast) var(--e-out)">{{ l.label }}</button></sc-for>
+    </div>
+    <a href="./../contact/Contact.dc.html#form" style="display:inline-flex;align-items:center;gap:.75rem;height:var(--ctl-h-sm);padding-left:1.375rem;padding-right:.3125rem;background:var(--sky-600);color:#fff;border:1.5px solid var(--sky-600);border-radius:var(--r-pill);font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap">Contact now<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:var(--r-pill);background:#fff;color:var(--sky-600);font-size:.9rem"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" style="width:.95em;height:.95em;flex:0 0 auto;vertical-align:-.1em"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"></path></svg></span></a>
+    <button type="button" id="vbe-burger" aria-label="Menu" aria-controls="vbe-nav" aria-expanded="{{ menuOpen }}" onClick="{{ toggleMenu }}" style="display:inline-flex;align-items:center;gap:.7rem;height:var(--ctl-h-sm);padding:0 1.1rem;border-radius:var(--r-pill);border:1px solid var(--border);background:var(--surface);box-shadow:var(--sh-xs);cursor:pointer;font-family:var(--font-body);font-size:.6875rem;font-weight:var(--w-semibold);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--ink);white-space:nowrap"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:0 0 auto;overflow:visible"><g data-t="1"><line data-r="1" x1="3.5" y1="7" x2="20.5" y2="7" style="stroke:currentColor;stroke-width:1.7;stroke-linecap:round"></line></g><g data-t="2"><line x1="3.5" y1="12" x2="20.5" y2="12" style="stroke:currentColor;stroke-width:1.7;stroke-linecap:round"></line></g><g data-t="3"><line data-r="3" x1="3.5" y1="17" x2="20.5" y2="17" style="stroke:currentColor;stroke-width:1.7;stroke-linecap:round"></line></g></svg><span data-lbl="menu">Menu</span><span data-lbl="close">Close</span></button>
+  </div>
+</div>
+<div id="vbe-nav" data-open="{{ menuOpen }}" role="dialog" aria-label="Site menu" style="position:fixed;inset:0;z-index:90;pointer-events:none;display:flex;justify-content:flex-end;align-items:flex-start;padding:9.75rem var(--gutter) var(--s-7)">
+  <nav aria-label="Pages" style="position:relative;z-index:1;pointer-events:auto;max-height:100%;overflow-y:auto;display:flex;flex-direction:column;align-items:flex-end;gap:var(--s-3);text-align:right">
+    <a data-i="1" href="./../home/Home.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Home</a>
+    <div data-i="2" style="display:flex;flex-direction:column;align-items:flex-end">
+      <button type="button" id="vbe-events" aria-expanded="{{ eventsOpen }}" aria-controls="vbe-events-list" onClick="{{ toggleEvents }}" style="display:flex;align-items:center;gap:.6rem;padding:0;border:0;background:none;cursor:pointer;display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)">Events<span data-caret="" aria-hidden="true" style="display:inline-block;font-size:.42em;line-height:1;transition:transform 260ms var(--e-arc)">▼</span></button>
+      <div id="vbe-events-list" data-open="{{ eventsOpen }}" style="display:grid;grid-template-rows:0fr;transition:grid-template-rows 320ms var(--e-arc)">
+        <div style="overflow:hidden">
+          <div style="display:flex;flex-direction:column;align-items:flex-end;gap:.35rem;padding:.5rem 0 .35rem">
+            <a href="./../weddings/Weddings.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(.9375rem,1.35vw,1.0625rem);line-height:1.6;letter-spacing:.085em;font-weight:var(--w-body);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 18px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Weddings</a>
+            <a href="./../camping/Camping.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(.9375rem,1.35vw,1.0625rem);line-height:1.6;letter-spacing:.085em;font-weight:var(--w-body);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 18px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Camping</a>
+            <a href="./../community/Community.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(.9375rem,1.35vw,1.0625rem);line-height:1.6;letter-spacing:.085em;font-weight:var(--w-body);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 18px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Community</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a data-i="3" href="./../about/About.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">About</a>
+    <a data-i="4" href="./../contact/Contact.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Contact</a>
+  </nav>
+</div>
+
+<section id="top" ref="{{ heroRef }}" data-screen-label="Hero" style="position:relative;min-height:min(88vh,900px);display:flex;align-items:flex-end;overflow:hidden;background:var(--bg-darkest)">
+  <div class="cmp-hero-img" aria-hidden="true" style="position:absolute;inset:0"><image-slot id="cmp-hero" shape="rect" fit="cover" src="./img/hero-camp.png" placeholder="Guest tents on the hill at dusk, cars beside them, firelight"></image-slot></div>
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(11,26,38,.68) 0%,rgba(11,26,38,.5) 34%,rgba(11,26,38,.84) 68%,rgba(11,26,38,.97) 100%)"></div>
+  <div style="position:relative;z-index:3;width:100%;max-width:var(--w-content);margin:0 auto;padding:clamp(6rem,22vh,12rem) var(--gutter) clamp(6.5rem,10vh,8rem);pointer-events:none">
+    <p class="cmp-rise" style="display:flex;align-items:center;gap:.7rem;margin:0 0 var(--s-5);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-eyebrow);text-transform:uppercase;color:var(--sky-300)"><span aria-hidden="true">✦</span>Group camping · May 1 – October 15</p>
+    <h1 class="cmp-rise cmp-rise-2" style="margin:0;max-width:17ch;font-family:var(--font-display);font-size:var(--t-display);line-height:var(--lh-display);letter-spacing:var(--tr-display);font-weight:var(--w-display);font-variation-settings:var(--vf-display);color:#fff">Bring your tents. Take the whole <span style="font-weight:var(--w-display-accent);font-style:italic;font-variation-settings:var(--vf-display-accent);color:var(--sky-300)">hill</span>.</h1>
+    <div class="cmp-rule" aria-hidden="true" style="height:1px;background:rgba(255,255,255,.34);margin:var(--s-6) 0"></div>
+    <div class="cmp-rise cmp-rise-3" style="display:flex;flex-wrap:wrap;gap:var(--s-6) var(--s-8);align-items:flex-end;justify-content:space-between">
+      <p style="margin:0;max-width:36ch;font-size:1.0625rem;line-height:1.6;color:rgba(255,255,255,.86)">One group at a time, May through mid-October. Level sites, permanent washrooms, legal fire — and nobody camping beside you that you didn't invite.</p>
+      <div class="cmp-rise cmp-rise-4" style="display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-5);pointer-events:auto">
+        <a href="./../contact/Contact.dc.html#form" style="display:inline-flex;align-items:center;gap:1rem;height:var(--ctl-h);padding-left:1.75rem;padding-right:calc(var(--ctl-h) * .16);background:#fff;color:var(--sky-900);border:1.5px solid #fff;border-radius:var(--r-pill);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap">Book now<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:calc(var(--ctl-h) * var(--badge-ratio));height:calc(var(--ctl-h) * var(--badge-ratio));border-radius:var(--r-pill);background:var(--sky-900);color:#fff"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" style="width:.95em;height:.95em;flex:0 0 auto;vertical-align:-.1em"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"></path></svg></span></a>
+        <a href="#estimate" style="display:inline-flex;align-items:center;height:var(--ctl-h);padding:0 var(--ctl-px);border:1.5px solid rgba(255,255,255,.5);color:#fff;border-radius:var(--r-pill);font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none">Price my night</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div style="background:var(--bg-dark);color:#fff">
+  <div style="max-width:var(--w-content);margin:0 auto;padding:var(--s-5) var(--gutter);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:var(--s-4) var(--s-6)">
+    <span style="font-size:var(--t-body-sm);font-weight:var(--w-semibold);color:#fff">Permanent washrooms</span>
+    <span aria-hidden="true" style="color:rgba(255,255,255,.45)">·</span>
+    <span style="font-size:var(--t-body-sm);font-weight:var(--w-semibold);color:#fff">40 level sites</span>
+    <span aria-hidden="true" style="color:rgba(255,255,255,.45)">·</span>
+    <span style="font-size:var(--t-body-sm);font-weight:var(--w-semibold);color:#fff">Park at your site</span>
+    <span aria-hidden="true" style="color:rgba(255,255,255,.45)">·</span>
+    <span style="font-size:var(--t-body-sm);font-weight:var(--w-semibold);color:#fff">One group a night</span>
+  </div>
+</div>
+
+<section id="how" data-screen-label="How it works" style="background:var(--sky-100)">
+  <div style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y-tight) var(--gutter)">
+    <p style="display:flex;align-items:center;gap:.7rem;margin:0 0 var(--s-5);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-eyebrow);text-transform:uppercase;color:var(--sky-700)"><span aria-hidden="true">✦</span>How it works</p>
+    <h2 style="margin:0;max-width:26ch;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">This is not a campground. You rent the whole field.</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--s-6);margin-top:var(--s-7)">
+      <div style="border-top:2px solid var(--sky-600);padding-top:var(--s-5)"><div style="font-family:var(--font-display);font-size:var(--t-data-lg);font-weight:var(--w-display);font-variation-settings:var(--vf-display);line-height:.95;color:var(--sky-700)">1</div><h3 style="margin:var(--s-4) 0 0;font-family:var(--font-display);font-size:var(--t-h3);line-height:var(--lh-h3);letter-spacing:var(--tr-h3);font-weight:var(--w-h3);font-variation-settings:var(--vf-heading)">Pick a free date</h3><p style="margin:var(--s-3) 0 0;font-size:var(--t-body-sm);color:var(--fg-muted)">Send us the night you want. We hold it for 72 hours while your group decides.</p></div>
+      <div style="border-top:2px solid var(--sky-600);padding-top:var(--s-5)"><div style="font-family:var(--font-display);font-size:var(--t-data-lg);font-weight:var(--w-display);font-variation-settings:var(--vf-display);line-height:.95;color:var(--sky-700)">2</div><h3 style="margin:var(--s-4) 0 0;font-family:var(--font-display);font-size:var(--t-h3);line-height:var(--lh-h3);letter-spacing:var(--tr-h3);font-weight:var(--w-h3);font-variation-settings:var(--vf-heading)">Tell us how many sites</h3><p style="margin:var(--s-3) 0 0;font-size:var(--t-body-sm);color:var(--fg-muted)">You pay per site, per night — not per person. Six people and one car per site.</p></div>
+      <div style="border-top:2px solid var(--sky-600);padding-top:var(--s-5)"><div style="font-family:var(--font-display);font-size:var(--t-data-lg);font-weight:var(--w-display);font-variation-settings:var(--vf-display);line-height:.95;color:var(--sky-700)">3</div><h3 style="margin:var(--s-4) 0 0;font-family:var(--font-display);font-size:var(--t-h3);line-height:var(--lh-h3);letter-spacing:var(--tr-h3);font-weight:var(--w-h3);font-variation-settings:var(--vf-heading)">The field is yours</h3><p style="margin:var(--s-3) 0 0;font-size:var(--t-body-sm);color:var(--fg-muted)">No other group is booked that night. Ever. It's written into how we sell the property.</p></div>
+    </div>
+    <p style="margin:var(--s-6) 0 0;font-size:var(--t-body-sm);color:var(--sky-800);max-width:62ch"><strong style="font-weight:var(--w-semibold)">Minimum booking is $350 a night.</strong> Below that the field can't be taken off the market — book about six sites and you're there.</p>
+  </div>
+</section>
+
+<section id="sites" data-screen-label="Sites" style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y) var(--gutter) 0">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--s-7) var(--s-8);align-items:start">
+    <div>
+      <p style="display:flex;align-items:center;gap:.7rem;margin:0 0 var(--s-5);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-eyebrow);text-transform:uppercase;color:var(--sky-700)"><span aria-hidden="true">✦</span>What one site looks like</p>
+      <h2 style="margin:0;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">Flat ground, and your car parks on it.</h2>
+      <p style="margin:var(--s-6) 0 0;color:var(--fg-muted);max-width:46ch">Every site is graded level — no hunting for a flat patch at 9 PM with a four-person tent half up. The pull-in is beside the pad, so coolers, firewood and folding chairs move about four metres, not four hundred.</p>
+      <dl style="margin:var(--s-6) 0 0;display:grid;gap:0;max-width:46ch">
+        <div style="display:flex;justify-content:space-between;gap:var(--s-5);padding:var(--s-4) 0;border-top:1px solid var(--border)"><dt style="color:var(--fg-muted)">Site size</dt><dd style="margin:0;font-weight:var(--w-semibold)">10 × 12 m graded pad</dd></div>
+        <div style="display:flex;justify-content:space-between;gap:var(--s-5);padding:var(--s-4) 0;border-top:1px solid var(--border)"><dt style="color:var(--fg-muted)">Per site</dt><dd style="margin:0;font-weight:var(--w-semibold)">Up to 6 people, 1 vehicle</dd></div>
+        <div style="display:flex;justify-content:space-between;gap:var(--s-5);padding:var(--s-4) 0;border-top:1px solid var(--border)"><dt style="color:var(--fg-muted)">Sites on the hill</dt><dd style="margin:0;font-weight:var(--w-semibold)">40</dd></div>
+        <div style="display:flex;justify-content:space-between;gap:var(--s-5);padding:var(--s-4) 0;border-top:1px solid var(--border)"><dt style="color:var(--fg-muted)">Power</dt><dd style="margin:0;font-weight:var(--w-semibold)">Unserviced — bring batteries</dd></div>
+        <div style="display:flex;justify-content:space-between;gap:var(--s-5);padding:var(--s-4) 0;border-top:1px solid var(--border)"><dt style="color:var(--fg-muted)">Washrooms</dt><dd style="margin:0;font-weight:var(--w-semibold)">6 permanent stalls, lit at night</dd></div>
+      </dl>
+    </div>
+    <div data-reveal="" style="width:92%;margin-left:auto;margin-right:-2%;align-self:stretch;min-height:24rem"><image-slot id="cmp-site" radius="20" fit="cover" src="./img/site-flat.png" placeholder="One site: 4-person tent, car parked beside it, scale visible"></image-slot></div>
+  </div>
+</section>
+
+<section id="mosquitoes" data-screen-label="Mosquitoes" style="margin-top:var(--section-y);background:var(--bg-dark);color:var(--fg-on-dark)">
+  <div style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y-tight) var(--gutter)">
+    <p style="display:flex;align-items:center;gap:.7rem;margin:0 0 var(--s-5);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-eyebrow);text-transform:uppercase;color:var(--sky-300)"><span aria-hidden="true">✦</span>Mosquitoes</p>
+    <h2 style="margin:0;max-width:22ch;font-family:var(--font-display);font-size:var(--t-display-sm);line-height:var(--lh-display);letter-spacing:var(--tr-display);font-weight:var(--w-display);font-variation-settings:var(--vf-display);color:var(--fg-on-dark)">It's Alberta in July. Here is what we <span style="font-weight:var(--w-display-accent);font-style:italic;font-variation-settings:var(--vf-display-accent);color:var(--sky-300)">actually</span> do about it.</h2>
+    <p style="margin:var(--s-6) 0 0;max-width:52ch;color:var(--fg-on-dark-muted)">Any venue that doesn't mention mosquitoes hasn't thought about them. We can't promise none. We can tell you exactly what runs on the property from June through August.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--s-6);margin-top:var(--s-7)">
+      <div style="border-top:1.5px solid var(--sky-300);padding-top:var(--s-5)"><div style="font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);color:var(--sky-300)">CO₂ TRAPS</div><p style="margin:var(--s-3) 0 0;font-size:var(--t-body-sm);color:var(--fg-on-dark-muted)">Four propane traps run on the perimeter from dusk, emptied every morning.</p></div>
+      <div style="border-top:1.5px solid rgba(255,255,255,.28);padding-top:var(--s-5)"><div style="font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);color:var(--sky-300)">MOVING AIR</div><p style="margin:var(--s-3) 0 0;font-size:var(--t-body-sm);color:var(--fg-on-dark-muted)">Fans over the common area and fire pit. Mosquitoes are poor fliers — this works better than spray.</p></div>
+      <div style="border-top:1.5px solid rgba(255,255,255,.28);padding-top:var(--s-5)"><div style="font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);color:var(--sky-300)">CUT GRASS</div><p style="margin:var(--s-3) 0 0;font-size:var(--t-body-sm);color:var(--fg-on-dark-muted)">Tall grass around every pad is cut back the week of your booking. No standing water on site.</p></div>
+      <div style="border-top:1.5px solid rgba(255,255,255,.28);padding-top:var(--s-5)"><div style="font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);color:var(--sky-300)">CITRONELLA</div><p style="margin:var(--s-3) 0 0;font-size:var(--t-body-sm);color:var(--fg-on-dark-muted)">Provided at the common tables. Bring your own repellent too — that part is on you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="fire" data-screen-label="Fire" style="background:var(--bg-darkest);color:var(--fg-on-dark)">
+  <div style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y-tight) var(--gutter);display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--s-7) var(--s-8);align-items:center">
+    <div>
+      <p style="display:flex;align-items:center;gap:.7rem;margin:0 0 var(--s-5);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-eyebrow);text-transform:uppercase;color:var(--sky-300)"><span aria-hidden="true">✦</span>Fire pit &amp; fire ban</p>
+      <h2 style="margin:0;max-width:20ch;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:var(--fg-on-dark)">A fire ban does not cancel your night.</h2>
+      <p style="margin:var(--s-6) 0 0;max-width:46ch;color:var(--fg-on-dark-muted)">We follow every Sturgeon County restriction to the letter. When a ban is on, the fire pit stays cold and everything else — the field, the stars, the morning — happens exactly as booked. No refund fight, no rebooking scramble.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:var(--s-4);margin-top:var(--s-6)">
+        <span style="padding:.4rem 1rem;border:1px solid var(--border-on-dark);border-radius:var(--r-pill);font-size:var(--t-body-sm);font-weight:var(--w-medium);color:#fff;flex:0 0 auto;white-space:nowrap">Steel-ringed central pit</span>
+        <span style="padding:.4rem 1rem;border:1px solid var(--border-on-dark);border-radius:var(--r-pill);font-size:var(--t-body-sm);font-weight:var(--w-medium);color:#fff;flex:0 0 auto;white-space:nowrap">Firewood $95 / bundle</span>
+        <span style="padding:.4rem 1rem;border:1px solid var(--border-on-dark);border-radius:var(--r-pill);font-size:var(--t-body-sm);font-weight:var(--w-medium);color:#fff;flex:0 0 auto;white-space:nowrap">Water &amp; extinguisher on the pad</span>
+      </div>
+      <p style="margin:var(--s-6) 0 0;font-size:var(--t-body-sm);color:var(--sky-300)">We check the county ban status the morning of your arrival and text you either way.</p>
+    </div>
+    <div data-reveal="" style="aspect-ratio:var(--ar-wide)"><image-slot id="cmp-fire" radius="20" fit="cover" src="./img/fire-pit.png" placeholder="Fire pit alight at dusk, people around it"></image-slot></div>
+  </div>
+</section>
+
+<section id="pack" data-screen-label="Packing list" style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y) var(--gutter) 0">
+  <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:var(--s-5)">
+    <div>
+      <p style="display:flex;align-items:center;gap:.7rem;margin:0 0 var(--s-5);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-eyebrow);text-transform:uppercase;color:var(--sky-700)"><span aria-hidden="true">✦</span>Bring / don't bring</p>
+      <h2 style="margin:0;max-width:24ch;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">The list you can forward to the whole group.</h2>
+    </div>
+    <a class="cmp-quiet" href="#cta" style="flex:0 0 auto;display:inline-flex;align-items:center;gap:.5rem;height:var(--ctl-h);padding:0 var(--ctl-px);border:1.5px solid var(--border-strong);border-radius:var(--r-pill);color:var(--fg);font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none">Download the PDF<span class="cmp-arrow" aria-hidden="true" style="display:inline-flex"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" style="width:.95em;height:.95em;flex:0 0 auto;vertical-align:-.1em"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"></path></svg></span></a>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--s-6);margin-top:var(--s-7)">
+    <div style="background:var(--bg-sky);border-radius:var(--r-card);padding:clamp(1.5rem,3vw,2rem)">
+      <h3 style="margin:0;font-family:var(--font-display);font-size:var(--t-h3);line-height:var(--lh-h3);letter-spacing:var(--tr-h3);font-weight:var(--w-h3);font-variation-settings:var(--vf-heading)">Bring</h3>
+      <ul style="margin:var(--s-5) 0 0;padding:0;list-style:none;display:grid;gap:var(--s-3);font-size:var(--t-body-sm)">
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--sky-600)">✓</span>Tent, pegs and a mallet — the ground is firm</li>
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--sky-600)">✓</span>Sleeping bags rated to 5 °C — nights drop</li>
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--sky-600)">✓</span>Headlamps or lanterns, spare batteries</li>
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--sky-600)">✓</span>Insect repellent and long sleeves</li>
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--sky-600)">✓</span>Cooler with ice — no fridge on site</li>
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--sky-600)">✓</span>Camp chairs, a tarp, and rain layers</li>
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--sky-600)">✓</span>Rubbish bags — you pack out what you bring in</li>
+      </ul>
+    </div>
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--r-card);padding:clamp(1.5rem,3vw,2rem)">
+      <h3 style="margin:0;font-family:var(--font-display);font-size:var(--t-h3);line-height:var(--lh-h3);letter-spacing:var(--tr-h3);font-weight:var(--w-h3);font-variation-settings:var(--vf-heading)">Leave at home</h3>
+      <ul style="margin:var(--s-5) 0 0;padding:0;list-style:none;display:grid;gap:var(--s-3);font-size:var(--t-body-sm)">
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--fg-subtle)">✕</span><span><strong style="font-weight:var(--w-semibold)">Sky lanterns — absolutely prohibited.</strong> Grassland, no exceptions.</span></li>
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--fg-subtle)">✕</span>Fireworks of any kind</li>
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--fg-subtle)">✕</span>Balloons and confetti</li>
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--fg-subtle)">✕</span>Your own firewood — county rules, ours is certified</li>
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--fg-subtle)">✕</span>Generators after 10 PM</li>
+        <li style="display:flex;gap:.7rem"><span aria-hidden="true" style="color:var(--fg-subtle)">✕</span>Anything you'd rather not carry back up the hill</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="night" data-screen-label="Night safety" style="margin-top:var(--section-y);background:var(--bg-dark);color:var(--fg-on-dark)">
+  <div style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y-tight) var(--gutter)">
+    <p style="display:flex;align-items:center;gap:.7rem;margin:0 0 var(--s-5);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-eyebrow);text-transform:uppercase;color:var(--sky-300)"><span aria-hidden="true">✦</span>After dark</p>
+    <h2 style="margin:0;max-width:24ch;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:var(--fg-on-dark)">One of you is responsible for everyone. Here's what you need.</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:var(--s-6);margin-top:var(--s-7)">
+      <div style="border-top:1.5px solid rgba(255,255,255,.28);padding-top:var(--s-5)"><h3 style="margin:0;font-size:var(--t-body);font-weight:var(--w-semibold);color:#fff">Someone is awake</h3><p style="margin:var(--s-3) 0 0;font-size:var(--t-body-sm);color:var(--fg-on-dark-muted)">An overnight phone line, answered by a person on the property until 7 AM.</p></div>
+      <div style="border-top:1.5px solid rgba(255,255,255,.28);padding-top:var(--s-5)"><h3 style="margin:0;font-size:var(--t-body);font-weight:var(--w-semibold);color:#fff">The path is lit</h3><p style="margin:var(--s-3) 0 0;font-size:var(--t-body-sm);color:var(--fg-on-dark-muted)">Low bollards from the field to the washroom block. Bring a headlamp anyway.</p></div>
+      <div style="border-top:1.5px solid rgba(255,255,255,.28);padding-top:var(--s-5)"><h3 style="margin:0;font-size:var(--t-body);font-weight:var(--w-semibold);color:#fff">Where not to go</h3><p style="margin:var(--s-3) 0 0;font-size:var(--t-body-sm);color:var(--fg-on-dark-muted)">The owners' house and everything marked Private sit outside the camping map. The dugout is fenced.</p></div>
+      <div style="border-top:1.5px solid rgba(255,255,255,.28);padding-top:var(--s-5)"><h3 style="margin:0;font-size:var(--t-body);font-weight:var(--w-semibold);color:#fff">Children stay with an adult</h3><p style="margin:var(--s-3) 0 0;font-size:var(--t-body-sm);color:var(--fg-on-dark-muted)">It's an open working property at night, not a fenced resort. Fire rules apply to everyone.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="season" data-screen-label="Season &amp; rates" style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y) var(--gutter) 0">
+  <p style="display:flex;align-items:center;gap:.7rem;margin:0 0 var(--s-5);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-eyebrow);text-transform:uppercase;color:var(--sky-700)"><span aria-hidden="true">✦</span>Season &amp; rates</p>
+  <h2 style="margin:0;max-width:24ch;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">Open May 1 to October 15. Closed the rest of the year.</h2>
+  <div aria-hidden="true" style="display:flex;margin-top:var(--s-7);border-radius:var(--r-pill);overflow:hidden;border:1px solid var(--border)">
+    <div style="flex:2;background:var(--surface);padding:var(--s-4) var(--s-5);font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);color:var(--fg-subtle)">JAN–APR · CLOSED</div>
+    <div style="flex:5.5;background:var(--sky-600);padding:var(--s-4) var(--s-5);font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);color:#fff">MAY 1 – OCT 15 · OPEN</div>
+    <div style="flex:1.5;background:var(--surface);padding:var(--s-4) var(--s-5);font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);color:var(--fg-subtle)">OCT–DEC</div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--s-4);margin-top:var(--s-7)">
+    <div style="border:1px solid var(--border);border-radius:var(--r-card);padding:clamp(1.25rem,3vw,1.75rem);background:var(--surface)">
+      <div style="font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--fg-subtle)">Monday – Thursday</div>
+      <div style="margin-top:var(--s-4);font-family:var(--font-display);font-size:var(--t-data-lg);font-weight:var(--w-display);font-variation-settings:var(--vf-display);line-height:.95;letter-spacing:var(--tr-display);font-variant-numeric:tabular-nums">$55</div>
+      <div style="margin-top:var(--s-3);font-size:var(--t-body-sm);color:var(--fg-muted);font-family:var(--font-body)">per site, per night</div>
+    </div>
+    <div style="border:1.5px solid var(--sky-600);border-radius:var(--r-card);padding:clamp(1.25rem,3vw,1.75rem);background:var(--bg-sky)">
+      <div style="font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--sky-700)">Friday – Sunday</div>
+      <div style="margin-top:var(--s-4);font-family:var(--font-display);font-size:var(--t-data-lg);font-weight:var(--w-display);font-variation-settings:var(--vf-display);line-height:.95;letter-spacing:var(--tr-display);font-variant-numeric:tabular-nums">$70</div>
+      <div style="margin-top:var(--s-3);font-size:var(--t-body-sm);color:var(--fg-muted);font-family:var(--font-body)">per site, per night</div>
+    </div>
+    <div style="border:1px solid var(--border);border-radius:var(--r-card);padding:clamp(1.25rem,3vw,1.75rem);background:var(--surface)">
+      <div style="font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--fg-subtle)">Also billed</div>
+      <ul style="margin:var(--s-4) 0 0;padding:0;list-style:none;display:grid;gap:var(--s-3);font-size:var(--t-body-sm)">
+        <li style="display:flex;justify-content:space-between;gap:var(--s-4)"><span style="color:var(--fg-muted)">Dogs</span><span style="font-weight:var(--w-semibold)">$50 / night</span></li>
+        <li style="display:flex;justify-content:space-between;gap:var(--s-4)"><span style="color:var(--fg-muted)">Damage deposit</span><span style="font-weight:var(--w-semibold)">$250 refundable</span></li>
+        <li style="display:flex;justify-content:space-between;gap:var(--s-4)"><span style="color:var(--fg-muted)">Firewood</span><span style="font-weight:var(--w-semibold)">$95 / bundle</span></li>
+      </ul>
+    </div>
+  </div>
+  <p style="margin:var(--s-6) 0 0;padding-top:var(--s-5);border-top:1px solid var(--border);font-size:var(--t-body-sm);color:var(--fg-muted);max-width:64ch"><strong style="font-weight:var(--w-semibold);color:var(--fg)">Minimum $350 per night.</strong> 40 sites on the hill, up to six people and one vehicle each. Deposit of 25% holds the date; the balance is due on arrival.</p>
+</section>
+
+<section id="estimate" data-screen-label="Estimator" style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y) var(--gutter) 0">
+  <div style="background:var(--bg-sky);border:1px solid var(--border);border-radius:var(--r-card);padding:clamp(1.75rem,4vw,3rem)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--s-7) var(--s-8);align-items:start">
+      <div>
+        <p style="display:flex;align-items:center;gap:.7rem;margin:0 0 var(--s-5);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-eyebrow);text-transform:uppercase;color:var(--sky-700)"><span aria-hidden="true">✦</span>Price your night</p>
+        <h2 style="margin:0;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">Sites, nights, and which days.</h2>
+        <div style="margin-top:var(--s-7);display:grid;gap:var(--s-6)">
+          <div><span style="display:block;margin-bottom:var(--s-3);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--fg-subtle)">Days of the week</span><div id="cmp-days" style="display:flex;flex-wrap:wrap;gap:var(--s-3)"><sc-for list="{{ days }}" as="d" hint-placeholder-count="2"><button type="button" onClick="{{ d.onClick }}" aria-pressed="{{ d.active }}" style="cursor:pointer;height:var(--ctl-h);padding:0 1.25rem;border:1px solid var(--border-strong);border-radius:var(--r-pill);background:var(--surface);color:var(--fg);font-family:var(--font-body);font-size:var(--t-body-sm);font-weight:var(--w-medium);transition:background var(--d-fast) var(--e-out),color var(--d-fast) var(--e-out)">{{ d.label }}</button></sc-for></div></div>
+          <label style="display:block"><span style="display:flex;justify-content:space-between;margin-bottom:var(--s-3);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--fg-subtle)">Sites<span style="font-family:var(--font-mono);color:var(--sky-800);font-variant-numeric:tabular-nums">{{ sites }}</span></span><input type="range" min="2" max="40" step="1" value="{{ sites }}" onInput="{{ onSites }}" style="width:100%;height:1.5rem;margin:0;display:block;cursor:pointer"></label>
+          <label style="display:block"><span style="display:flex;justify-content:space-between;margin-bottom:var(--s-3);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--fg-subtle)">Nights<span style="font-family:var(--font-mono);color:var(--sky-800);font-variant-numeric:tabular-nums">{{ nights }}</span></span><input type="range" min="1" max="4" step="1" value="{{ nights }}" onInput="{{ onNights }}" style="width:100%;height:1.5rem;margin:0;display:block;cursor:pointer"></label>
+          <p style="margin:0;font-size:var(--t-body-sm);color:var(--fg-muted)">{{ peopleLine }}</p>
+        </div>
+      </div>
+      <div style="background:var(--surface);border-radius:var(--r-card);padding:clamp(1.5rem,3vw,2.25rem);box-shadow:var(--sh-float)">
+        <div style="font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--fg-subtle)">{{ rateLabel }}</div>
+        <div style="margin-top:var(--s-4);font-family:var(--font-display);font-size:clamp(2rem,4.4vw,3rem);line-height:1.05;letter-spacing:var(--tr-h2);font-weight:var(--w-display);font-variation-settings:var(--vf-display);font-variant-numeric:tabular-nums">{{ total }}</div>
+        <div style="margin-top:var(--s-3);font-size:var(--t-body-sm);color:var(--fg-subtle)">site fees, before GST</div>
+        <dl style="margin:var(--s-6) 0 0;display:grid;gap:var(--s-3);font-size:var(--t-body-sm);border-top:1px solid var(--border);padding-top:var(--s-5)">
+          <div style="display:flex;justify-content:space-between;gap:var(--s-4)"><dt style="color:var(--fg-muted)">{{ lineLabel }}</dt><dd style="margin:0;font-variant-numeric:tabular-nums;font-weight:var(--w-medium)">{{ subtotal }}</dd></div>
+          <div style="display:flex;justify-content:space-between;gap:var(--s-4)"><dt style="color:var(--fg-muted)">{{ floorLabel }}</dt><dd style="margin:0;font-variant-numeric:tabular-nums;font-weight:var(--w-medium)">{{ floorAmt }}</dd></div>
+          <div style="display:flex;justify-content:space-between;gap:var(--s-4)"><dt style="color:var(--fg-muted)">GST 5%</dt><dd style="margin:0;font-variant-numeric:tabular-nums;font-weight:var(--w-medium)">{{ gst }}</dd></div>
+        </dl>
+        <p style="margin:var(--s-5) 0 0;font-size:var(--t-body-sm);color:var(--fg-muted)">Firewood, dogs and the $250 refundable deposit are billed separately. Peak Friday to Sunday dates open closer in — see below.</p>
+        <a href="./../contact/Contact.dc.html#form" style="display:inline-flex;align-items:center;gap:1rem;margin-top:var(--s-6);height:var(--ctl-h);padding-left:1.75rem;padding-right:calc(var(--ctl-h) * .16);background:var(--sky-600);color:#fff;border:1.5px solid var(--sky-600);border-radius:var(--r-pill);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap">Book now<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:calc(var(--ctl-h) * var(--badge-ratio));height:calc(var(--ctl-h) * var(--badge-ratio));border-radius:var(--r-pill);background:#fff;color:var(--sky-600)"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" style="width:.95em;height:.95em;flex:0 0 auto;vertical-align:-.1em"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"></path></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="priority" data-screen-label="Wedding priority" style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y) var(--gutter) 0">
+  <div style="display:flex;gap:var(--s-5);background:var(--sky-100);border-left:4px solid var(--sky-600);border-radius:var(--r-card);padding:clamp(1.5rem,3vw,2rem)">
+    <span aria-hidden="true" style="flex:0 0 auto;font-size:1.15rem;color:var(--sky-700);line-height:1.4">⚠</span>
+    <div>
+      <div style="font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--sky-700)">Peak summer weekends</div>
+      <h3 style="margin:var(--s-4) 0 0;font-family:var(--font-display);font-size:var(--t-h3);line-height:var(--lh-h3);letter-spacing:var(--tr-h3);font-weight:var(--w-h3);font-variation-settings:var(--vf-heading)">Weddings get first claim on Friday to Sunday, June through August.</h3>
+      <p style="margin:var(--s-4) 0 0;max-width:60ch;color:var(--fg-muted)">Those dates open for camping <strong style="font-weight:var(--w-semibold);color:var(--fg)">45 days out</strong>, once we know they haven't gone to a wedding. Monday to Thursday, and the whole of May, September and October, are yours to book any time. We'd rather tell you this now than take your deposit and call you back.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-screen-label="FAQ" style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y) var(--gutter) 0">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--s-7) var(--s-8);align-items:start">
+    <div>
+      <p style="display:flex;align-items:center;gap:.7rem;margin:0 0 var(--s-5);font-size:var(--t-label);font-weight:var(--w-semibold);letter-spacing:var(--tr-eyebrow);text-transform:uppercase;color:var(--sky-700)"><span aria-hidden="true">✦</span>Questions</p>
+      <h2 style="margin:0;max-width:16ch;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">Asked before every booking.</h2>
+      <p style="margin:var(--s-6) 0 0;color:var(--fg-muted);max-width:36ch">Anything not here, call us. We answer within four working hours, 9 AM to 8 PM, seven days.</p>
+    </div>
+    <div style="display:grid">
+      <details style="border-top:1px solid var(--border)"><summary style="display:flex;justify-content:space-between;gap:var(--s-5);padding:var(--s-5) 0;font-weight:var(--w-semibold)">What if it rains all night?<span class="cmp-plus" aria-hidden="true" style="color:var(--sky-600)">+</span></summary><p style="margin:0 0 var(--s-5);padding-right:var(--s-6);font-size:var(--t-body-sm);color:var(--fg-muted)">The sites are graded and drain — you won't wake up in a puddle. There's a covered common shelter with tables if the weather turns. We don't refund for rain, but we'll move your date once, free, if the forecast is severe.</p></details>
+      <details style="border-top:1px solid var(--border)"><summary style="display:flex;justify-content:space-between;gap:var(--s-5);padding:var(--s-5) 0;font-weight:var(--w-semibold)">Is there phone signal?<span class="cmp-plus" aria-hidden="true" style="color:var(--sky-600)">+</span></summary><p style="margin:0 0 var(--s-5);padding-right:var(--s-6);font-size:var(--t-body-sm);color:var(--fg-muted)">Yes — full LTE on all three major carriers. You're 25 minutes from Edmonton, not in the backcountry. There is no guest wifi.</p></details>
+      <details style="border-top:1px solid var(--border)"><summary style="display:flex;justify-content:space-between;gap:var(--s-5);padding:var(--s-5) 0;font-weight:var(--w-semibold)">Can we bring dogs?<span class="cmp-plus" aria-hidden="true" style="color:var(--sky-600)">+</span></summary><p style="margin:0 0 var(--s-5);padding-right:var(--s-6);font-size:var(--t-body-sm);color:var(--fg-muted)">Yes, $50 per dog per night, on a leash at all times and never left alone at a site. There are cattle on neighbouring land, so a loose dog is a real problem.</p></details>
+      <details style="border-top:1px solid var(--border)"><summary style="display:flex;justify-content:space-between;gap:var(--s-5);padding:var(--s-5) 0;font-weight:var(--w-semibold)">How far are the washrooms?<span class="cmp-plus" aria-hidden="true" style="color:var(--sky-600)">+</span></summary><p style="margin:0 0 var(--s-5);padding-right:var(--s-6);font-size:var(--t-body-sm);color:var(--fg-muted)">Between 20 and 90 metres depending on your site, on a lit gravel path — six permanent stalls, not portable toilets. If someone in your group needs to be close, tell us and we’ll place your tents at the near end.</p></details>
+      
+      <details style="border-top:1px solid var(--border)"><summary style="display:flex;justify-content:space-between;gap:var(--s-5);padding:var(--s-5) 0;font-weight:var(--w-semibold)">Are children allowed?<span class="cmp-plus" aria-hidden="true" style="color:var(--sky-600)">+</span></summary><p style="margin:0 0 var(--s-5);padding-right:var(--s-6);font-size:var(--t-body-sm);color:var(--fg-muted)">Very much so — most of our groups are families. Children stay with an adult after dark, and the fire pit rules apply to everyone. There's no fence around the property.</p></details>
+      <details style="border-top:1px solid var(--border);border-bottom:1px solid var(--border)"><summary style="display:flex;justify-content:space-between;gap:var(--s-5);padding:var(--s-5) 0;font-weight:var(--w-semibold)">What happens if there's a fire ban?<span class="cmp-plus" aria-hidden="true" style="color:var(--sky-600)">+</span></summary><p style="margin:0 0 var(--s-5);padding-right:var(--s-6);font-size:var(--t-body-sm);color:var(--fg-muted)">Your night goes ahead — only the fire pit closes. We check the county status the morning you arrive and text you either way. Firewood already paid for is refunded in full.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="cta" data-screen-label="Final CTA" style="margin-top:var(--section-y);background:var(--bg-dark);color:var(--fg-on-dark)">
+  <div style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y-tight) var(--gutter);display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--s-7) var(--s-8);align-items:center">
+    <h2 style="margin:0;font-family:var(--font-display);font-size:var(--t-display-sm);line-height:var(--lh-display);letter-spacing:var(--tr-display);font-weight:var(--w-display);font-variation-settings:var(--vf-display);color:var(--fg-on-dark)">Pick a night. The <span style="font-weight:var(--w-display-accent);font-style:italic;font-variation-settings:var(--vf-display-accent);color:var(--sky-300)">hill</span> is yours.</h2>
+    <div>
+      <p style="margin:0;color:var(--fg-on-dark-muted);max-width:42ch">Tell us the date and roughly how many tents. We'll confirm availability, hold it 72 hours, and send the site map and the packing list to forward to your group.</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-5);margin-top:var(--s-6)">
+        <a href="./../contact/Contact.dc.html#form" style="display:inline-flex;align-items:center;gap:1rem;height:var(--ctl-h);padding-left:var(--ctl-px);padding-right:calc(var(--ctl-h) * .18);background:#fff;color:var(--sky-900);border:1.5px solid #fff;border-radius:var(--r-pill);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap">Book now<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:calc(var(--ctl-h) * var(--badge-ratio));height:calc(var(--ctl-h) * var(--badge-ratio));border-radius:var(--r-pill);background:var(--sky-900);color:#fff"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" style="width:.95em;height:.95em;flex:0 0 auto;vertical-align:-.1em"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"></path></svg></span></a>
+        <a href="#estimate" style="display:inline-flex;align-items:center;height:var(--ctl-h);padding:0 var(--ctl-px);border:1.5px solid var(--border-on-dark);color:#fff;border-radius:var(--r-pill);font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none">Price my night</a>
+        <a href="#pack" style="display:inline-flex;align-items:center;height:var(--ctl-h);color:#fff;font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none">Download packing list</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer style="background:var(--bg-darkest);color:var(--fg-on-dark-muted);font-size:var(--t-body-sm)">
+  <div style="max-width:var(--w-content);margin:0 auto;padding:var(--s-8) var(--gutter);display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:var(--s-7) var(--s-8);align-items:start">
+    <div>
+      <h2 style="margin:0 0 var(--s-5);font-family:var(--font-display);font-size:1.375rem;line-height:1.2;letter-spacing:var(--tr-h3);font-weight:var(--w-h3);font-variation-settings:var(--vf-heading);color:var(--fg-on-dark)">Explore</h2>
+      <nav style="display:grid;gap:var(--s-3);justify-items:start">
+        <a href="./../home/Home.dc.html" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">Home</a>
+        <a href="./../weddings/Weddings.dc.html" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">Weddings</a>
+        <a href="./../camping/Camping.dc.html" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">Camping</a>
+        <a href="./../community/Community.dc.html" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">Community</a>
+        <a href="./../about/About.dc.html" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">About</a>
+        <a href="./../contact/Contact.dc.html#form" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">Contact</a>
+      </nav>
+    </div>
+    <div>
+      <h2 style="margin:0 0 var(--s-5);font-family:var(--font-display);font-size:1.375rem;line-height:1.2;letter-spacing:var(--tr-h3);font-weight:var(--w-h3);font-variation-settings:var(--vf-heading);color:var(--fg-on-dark)">Visit</h2>
+      <p style="margin:0;line-height:1.7">Vietnamese Community Bridge Society of Edmonton<br>#4 24311 Twp Rd 552<br>Sturgeon County, AB</p>
+      <p style="margin:var(--s-5) 0 0;line-height:1.7">Site visits by appointment — <a href="./../contact/Contact.dc.html#form" style="color:inherit" style-hover="color:var(--fg-on-dark)">book a time</a>.</p>
+    </div>
+    <div>
+      <h2 style="margin:0 0 var(--s-5);font-family:var(--font-display);font-size:1.375rem;line-height:1.2;letter-spacing:var(--tr-h3);font-weight:var(--w-h3);font-variation-settings:var(--vf-heading);color:var(--fg-on-dark)">Good to Know</h2>
+      <nav style="display:grid;gap:var(--s-3);justify-items:start">
+        <a href="./../contact/Contact.dc.html" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">Booking &amp; Deposits</a>
+        <a href="./../contact/Contact.dc.html" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">Cancellation &amp; Weather</a>
+        <a href="./../contact/Contact.dc.html" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">Accessibility</a>
+        <a href="./../contact/Contact.dc.html" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">Privacy</a>
+        <a href="./../camping/Camping.dc.html#faq" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">FAQ</a>
+      </nav>
+    </div>
+    <div>
+      <h2 style="margin:0 0 var(--s-5);font-family:var(--font-display);font-size:1.375rem;line-height:1.2;letter-spacing:var(--tr-h3);font-weight:var(--w-h3);font-variation-settings:var(--vf-heading);color:var(--fg-on-dark)">Contact</h2>
+      <a href="mailto:hello@vbedmonton.ca" style="color:inherit;text-decoration:none" style-hover="color:var(--fg-on-dark)">hello@vbedmonton.ca</a>
+      <div style="display:flex;gap:var(--s-4);margin-top:var(--s-5)">
+        <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook" style="display:inline-flex;align-items:center;justify-content:center;width:var(--tap-min);height:var(--tap-min);margin:calc(var(--tap-min) / -4);color:var(--fg-on-dark)"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.9c0-.7.2-1.1 1.2-1.1H16.5V3.1A16 16 0 0 0 14.6 3c-2 0-3.4 1.2-3.4 3.5v2H9v3h2.2V21h3V11.5h2.3l.4-3H14z"></path></svg></a>
+      </div>
+      <p style="margin:var(--s-6) 0 0;color:var(--fg-on-dark-muted);line-height:1.7">© 2026 Vietnamese Community Bridge Society of Edmonton</p>
+    </div>
+  </div>
+</footer>
+
+<div id="nlh-sticky" style="position:sticky;bottom:0;z-index:40;grid-template-columns:1fr 1fr 1fr;background:var(--surface);border-top:1px solid var(--border);box-shadow:var(--sh-sticky)">
+  <a href="./../contact/Contact.dc.html#form" style="min-height:var(--tap-min);display:flex;align-items:center;justify-content:center;padding:var(--s-4) var(--s-2);color:var(--fg);font-weight:var(--w-semibold);text-decoration:none">Message</a>
+  <a href="tel:+17805550142" style="min-height:var(--tap-min);display:flex;align-items:center;justify-content:center;padding:var(--s-4) var(--s-2);color:var(--fg);font-weight:var(--w-semibold);text-decoration:none;border-left:1px solid var(--border)">Call</a>
+  <a href="./../contact/Contact.dc.html#form" style="min-height:var(--tap-min);display:flex;align-items:center;justify-content:center;padding:var(--s-4) var(--s-2);background:var(--sky-600);color:#fff;font-weight:var(--w-semibold);text-decoration:none">Book now</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:900}}">
+class Component extends DCLogic {
+  state = { menuOpen: 'false', navEvt: 'false', eventsOpen: 'false', lang: 'English', day: 'frisun', sites: 12, nights: 1 };
+  hero = React.createRef();
+
+  RATES = { weekday: 55, frisun: 70 };
+  FLOOR = 350;
+
+  componentDidMount(){
+    document.addEventListener('keydown', this._onKey);
+    document.addEventListener('pointerdown', this._onDocDown, true);
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+    const scan = () => {
+      document.querySelectorAll('[data-reveal]:not([data-in])').forEach(n => {
+        const r = n.getBoundingClientRect();
+        if(r.bottom <= 0 || r.top < (window.innerHeight || 0) * 0.94) n.dataset.in = '1';
+      });
+    };
+    scan();
+    const rescan = setInterval(scan, 300);
+    window.addEventListener('scroll', scan, { passive: true });
+    const t = setTimeout(() => { const h = this.hero.current; if(h) h.dataset.hero = '1'; }, 90);
+    (this.teardowns = this.teardowns || []).push(() => {
+      clearInterval(rescan); clearTimeout(t);
+      window.removeEventListener('scroll', scan);
+    });
+  }
+  componentWillUnmount(){
+    document.removeEventListener('keydown', this._onKey);
+    document.removeEventListener('pointerdown', this._onDocDown, true);
+    window.removeEventListener('scroll', this._onScroll);
+    if(this.teardowns && this.teardowns.length) this.teardowns.shift()();
+  }
+
+  money(n){ return '$' + Math.round(n).toLocaleString('en-CA'); }
+
+  toggleMenu = () => this.setState(s => {
+    return { menuOpen: s.menuOpen === 'true' ? 'false' : 'true' };
+  });
+  closeMenu = () => this.setState({ menuOpen: 'false' });
+  toggleNavEvt = (e) => { if(e && e.preventDefault){ e.preventDefault(); e.stopPropagation(); } this.setState(s => ({ navEvt: s.navEvt === 'true' ? 'false' : 'true' })); };
+  closeNavEvt = () => this.setState({ navEvt: 'false' });
+  _onDocDown = (e) => { if(this.state.navEvt === 'true' && !(e.target.closest && e.target.closest('#vbe-evt'))) this.closeNavEvt(); };
+  toggleEvents = () => this.setState(s => ({ eventsOpen: s.eventsOpen === 'true' ? 'false' : 'true' }));
+  _onKey = (e) => { if (e.key !== 'Escape') return; if (this.state.menuOpen === 'true') this.closeMenu(); if (this.state.navEvt === 'true') this.closeNavEvt(); };
+  _onScroll = () => { if (this.state.menuOpen === 'true') this.closeMenu(); };
+
+  renderVals(){
+    const { lang, day, sites, nights } = this.state;
+    const rate = this.RATES[day];
+    const perNight = rate * sites;
+    const billedNight = Math.max(perNight, this.FLOOR);
+    const topUp = billedNight - perNight;
+    const subtotal = billedNight * nights;
+    const gst = subtotal * 0.05;
+
+    return {
+      menuOpen: this.state.menuOpen,
+      navEvtOpen: this.state.navEvt,
+      toggleNavEvt: this.toggleNavEvt,
+      closeNavEvt: this.closeNavEvt,
+      eventsOpen: this.state.eventsOpen,
+      toggleMenu: this.toggleMenu,
+      toggleEvents: this.toggleEvents,
+      closeMenu: this.closeMenu,
+      sites, nights,
+      rateLabel: day === 'frisun' ? 'Friday – Sunday · $70 a site' : 'Monday – Thursday · $55 a site',
+      total: this.money(subtotal),
+      lineLabel: sites + ' sites × ' + nights + (nights === 1 ? ' night' : ' nights'),
+      subtotal: this.money(perNight * nights),
+      floorLabel: topUp > 0 ? 'Minimum top-up to $350/night' : 'Above the $350 minimum',
+      floorAmt: topUp > 0 ? this.money(topUp * nights) : '—',
+      gst: this.money(gst),
+      peopleLine: 'Room for up to ' + (sites * 6) + ' people and ' + sites + ' vehicles.'
+        + (sites * rate < this.FLOOR ? ' Below the $350 nightly minimum — the top-up is shown on the right.' : ''),
+      days: [
+        { key: 'weekday', label: 'Mon – Thu' },
+        { key: 'frisun', label: 'Fri – Sun' }
+      ].map(d => ({
+        label: d.label,
+        active: day === d.key ? 'true' : 'false',
+        onClick: () => this.setState({ day: d.key })
+      })),
+      onSites: (e) => this.setState({ sites: Number(e.target.value) }),
+      onNights: (e) => this.setState({ nights: Number(e.target.value) }),
+      langs: ['English','Français','Tiếng Việt','中文'].map(label => ({
+        label,
+        active: lang === label ? 'true' : 'false',
+        onClick: () => this.setState({ lang: label })
+      })),
+      heroRef: this.hero
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events · Vietnamese Community Bridge Society of Edmonton</title>
+<meta name="description" content="Music nights, shared meals, youth fundraisers and cultural celebrations — open to everyone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="../../assets/images/community-hero-poster.webp">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Events" description="Events page for Vietnamese Community Bridge Society of Edmonton" -->
+<helmet>
+<script src="./ds-base.js"></script>
+<script src="../../assets/i18n/i18n.js" defer></script>
+<style>#vbe-cal{position:relative;margin-top:var(--s-7);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-card)}.cal-bar{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-4) var(--s-5);padding:var(--s-5);border-bottom:1px solid var(--border)}.cal-today{min-height:44px;padding:0 1.25rem;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--fg);font:inherit;font-size:var(--t-body-sm);cursor:pointer}.cal-today:hover{border-color:var(--sky-600);color:var(--sky-700)}.cal-arrows{display:flex;gap:var(--s-2)}.cal-nav{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:none;border-radius:var(--r-pill);background:transparent;color:var(--fg);cursor:pointer}.cal-nav:hover{background:var(--n-100);color:var(--sky-700)}.cal-month{margin:0;font-family:var(--font-display);font-size:1.375rem;line-height:1.2;font-weight:var(--w-h3);letter-spacing:-.01em}.cal-pick{position:relative;margin-left:auto}.cal-field{display:inline-flex;align-items:center;justify-content:space-between;gap:var(--s-5);min-width:13rem;min-height:48px;padding:0 1rem 0 1.25rem;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--fg);font:inherit;font-size:var(--t-body-sm);font-variant-numeric:tabular-nums;cursor:pointer}.cal-field:hover,.cal-field[aria-expanded="true"]{border-color:var(--sky-600)}.cal-pop{position:absolute;z-index:30;right:0;top:calc(100% + .5rem);width:min(320px,86vw);padding:var(--s-5);background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:var(--sh-float)}.cal-pop-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--s-3)}.cal-pop-month{font-weight:var(--w-semibold)}.cal-pop-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center}.cal-pop-wd{padding:.4rem 0;font-size:.75rem;font-weight:var(--w-semibold);color:var(--fg-subtle)}.cal-pop-day{aspect-ratio:1;border:none;border-radius:10px;background:transparent;color:var(--fg);font:inherit;font-size:var(--t-body-sm);font-variant-numeric:tabular-nums;cursor:pointer}.cal-pop-day:hover{background:var(--n-100)}.cal-pop-day[data-out="true"]{color:var(--fg-subtle)}.cal-pop-day[data-today="true"]{box-shadow:inset 0 0 0 1.5px var(--sky-600)}.cal-pop-day[data-sel="true"]{background:var(--sky-900);color:#fff}.cal-head{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-bottom:1px solid var(--border)}.cal-head>span{padding:var(--s-3) 0;text-align:center;font-size:.75rem;font-weight:var(--w-semibold);letter-spacing:.08em;text-transform:uppercase;color:var(--fg-muted)}.cal-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}.cal-week+.cal-week{border-top:1px solid var(--border)}.cal-day{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0;min-height:9.5rem;padding:var(--s-3) 6px var(--s-4)}.cal-day+.cal-day{border-left:1px solid var(--border)}.cal-num{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:none;border-radius:var(--r-pill);background:transparent;color:var(--fg);font:inherit;font-size:var(--t-body-sm);font-variant-numeric:tabular-nums;cursor:pointer}.cal-num:hover{background:var(--n-100)}.cal-day[data-out="true"] .cal-num{color:var(--fg-subtle)}.cal-day[data-sel="true"] .cal-num{box-shadow:inset 0 0 0 2px var(--sky-600)}.cal-day[data-today="true"] .cal-num{background:var(--sky-900);color:#fff;font-weight:var(--w-semibold)}.cal-evs{display:flex;flex-direction:column;gap:4px;width:100%;min-width:0}.cal-ev{display:block;width:100%;min-height:28px;padding:4px 8px;border:none;border-left:3px solid var(--sky-900);border-radius:4px;background:var(--sky-100);color:var(--sky-900);font:inherit;font-size:.8125rem;line-height:1.5;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}.cal-ev:hover{background:var(--sky-200)}.cal-ev-time{font-variant-numeric:tabular-nums}.cal-more{align-self:center;min-height:28px;padding:0 .5rem;border:none;background:transparent;color:var(--fg-muted);font:inherit;font-size:.8125rem;cursor:pointer}.cal-more:hover{color:var(--sky-700);text-decoration:underline}.cal-dot{display:none}.cal-list{display:none}.cal-empty{margin:var(--s-5) 0 0;font-size:var(--t-body-sm);color:var(--fg-muted)}.cal-modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:var(--gutter);background:rgba(10,46,61,.45)}.cal-dlg{width:min(520px,100%);max-height:min(80vh,720px);overflow:auto;padding:var(--s-6);background:var(--surface);border-radius:var(--r-card);box-shadow:var(--sh-float)}.cal-dlg-head{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--s-4);margin-bottom:var(--s-4)}.cal-dlg-head h3{margin:0;font-family:var(--font-display);font-size:var(--t-h3);line-height:var(--lh-h3);font-weight:var(--w-h3)}.cal-close{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:44px;height:44px;margin:-8px -8px 0 0;border:none;border-radius:var(--r-pill);background:transparent;color:var(--fg);cursor:pointer}.cal-close:hover{background:var(--n-100)}.cal-item{padding:var(--s-4) 0;border-top:1px solid var(--border)}.cal-item-time{margin:0;font-size:.8125rem;font-weight:var(--w-semibold);color:var(--sky-700);font-variant-numeric:tabular-nums}.cal-item-title{margin:var(--s-1) 0 0;font-size:1.0625rem;font-weight:var(--w-semibold)}.cal-item-loc{margin:var(--s-1) 0 0;font-size:var(--t-body-sm);color:var(--fg-muted)}.cal-item-desc{margin:var(--s-2) 0 0;font-size:var(--t-body-sm);line-height:1.65;color:var(--fg-muted)}.cal-today:focus-visible,.cal-nav:focus-visible,.cal-field:focus-visible,.cal-pop-day:focus-visible,.cal-num:focus-visible,.cal-ev:focus-visible,.cal-more:focus-visible,.cal-close:focus-visible{outline:3px solid var(--focus-ring);outline-offset:2px}@media(max-width:760px){.cal-bar{padding:var(--s-4)}.cal-month{order:-1;flex:1 0 100%;font-size:1.25rem}.cal-pick{margin-left:auto}.cal-field{min-width:0}.cal-head>span{font-size:.6875rem;letter-spacing:.02em}.cal-day{min-height:0;padding:6px 0 10px;gap:2px}.cal-day+.cal-day{border-left:none}.cal-week+.cal-week{border-top:none}.cal-evs{display:none}.cal-dot{display:block;width:6px;height:6px;border-radius:50%;background:transparent}.cal-dot[data-has="true"]{background:var(--sky-700)}.cal-list{display:block;margin-top:var(--s-6)}.cal-list-date{margin:0;font-family:var(--font-display);font-size:var(--t-h3);font-weight:var(--w-h3)}.cal-none{margin:var(--s-3) 0 0;color:var(--fg-muted);font-size:var(--t-body-sm)}}body{margin:0;background:var(--bg)}::selection{background:var(--sky-200)}a{color:var(--action)}a:hover{color:var(--action-hover)}#nlh-sticky{display:none}@media(max-width:860px){#nlh-sticky{display:grid}}#vbe-header[data-open="true"]{position:relative!important;z-index:95!important}#vbe-burger{position:relative;z-index:96}#vbe-burger [data-t],#vbe-burger [data-r]{transform-box:view-box;transform-origin:12px 12px;transition:transform 240ms var(--e-arc)}#vbe-burger [data-t]{transition-delay:220ms}#vbe-burger [data-r]{transition-delay:0ms}#vbe-burger [data-r="1"]{transform-origin:12px 7px!important}#vbe-burger [data-r="3"]{transform-origin:12px 17px!important}#vbe-burger [data-t="2"]{transition:transform 200ms var(--e-arc) 0ms,opacity 150ms linear 120ms}#vbe-burger[aria-expanded="true"] [data-t]{transition-delay:0ms}#vbe-burger[aria-expanded="true"] [data-r]{transition-delay:220ms}#vbe-burger[aria-expanded="true"] [data-t="1"]{transform:translateY(5px)}#vbe-burger[aria-expanded="true"] [data-t="3"]{transform:translateY(-5px)}#vbe-burger[aria-expanded="true"] [data-r="1"]{transform:rotate(45deg)}#vbe-burger[aria-expanded="true"] [data-r="3"]{transform:rotate(-45deg)}#vbe-burger[aria-expanded="true"] [data-t="2"]{opacity:0;transform:scaleX(.12);transition:transform 180ms var(--e-arc),opacity 120ms linear}#vbe-burger [data-lbl="close"]{display:none}#vbe-burger[aria-expanded="true"] [data-lbl="menu"]{display:none}#vbe-burger[aria-expanded="true"] [data-lbl="close"]{display:inline}@media (prefers-reduced-motion:reduce){#vbe-burger [data-t],#vbe-burger [data-r]{transition:none!important}}#vbe-nav{opacity:0;visibility:hidden;transition:opacity 420ms var(--e-arc),visibility 0s linear 420ms}#vbe-nav[data-open="true"]{opacity:1;visibility:visible;transition:opacity 420ms var(--e-arc)}#vbe-nav a{transition:color 220ms var(--e-arc)}#vbe-nav [data-i]{opacity:0;transform:translateY(-14px);filter:blur(3px);transition:opacity 620ms var(--e-arc),transform 620ms var(--e-arc),filter 620ms var(--e-arc)}#vbe-nav[data-open="true"] [data-i="1"]{opacity:1;transform:none;filter:none;transition-delay:110ms}#vbe-nav[data-open="true"] [data-i="2"]{opacity:1;transform:none;filter:none;transition-delay:250ms}#vbe-nav[data-open="true"] [data-i="3"]{opacity:1;transform:none;filter:none;transition-delay:390ms}#vbe-nav[data-open="true"] [data-i="4"]{opacity:1;transform:none;filter:none;transition-delay:530ms}#vbe-nav[data-open="true"] [data-i="5"]{opacity:1;transform:none;filter:none;transition-delay:670ms}@media(max-width:1180px){#vbe-header nav[data-menu-hide]{display:none!important}#vbe-header [data-menu-hide]:not(nav){margin-right:auto}}@media(max-width:860px){#vbe-header [data-menu-keep]{display:contents!important}#vbe-header [data-menu-keep]>a{display:none!important}#vbe-burger{order:2}}@media(max-width:480px){#vbe-header,#vbe-header>div{column-gap:var(--s-4)!important}#vbe-burger{width:var(--ctl-h-sm);padding:0!important;justify-content:center}#vbe-burger [data-lbl]{display:none!important}}#vbe-header nav[data-menu-hide]{gap:clamp(1rem,1.4vw,1.5rem)!important}#nlh-lang button{padding:.45rem .65rem!important}@media(max-width:760px){.cal-today{min-height:40px;padding:0 1rem}.cal-field{min-height:40px}.cal-nav{width:40px;height:40px}}@media(max-width:760px){#top{min-height:min(39vh,390px)!important}#vbe-ev-hero-inner{padding:2.25rem var(--gutter) 2rem!important}}#nlh-lang-btn [data-code]::after{content:attr(data-code)}#nlh-lang-btn [data-chev]{transition:transform 240ms var(--e-arc)}#nlh-lang-wrap[data-open="true"] #nlh-lang-btn [data-chev]{transform:rotate(180deg)}@media(max-width:860px){#nlh-lang-btn{display:inline-flex!important}#nlh-lang{position:absolute;top:calc(100% + .5rem);right:0;z-index:97;flex-direction:column;align-items:stretch!important;height:auto!important;min-width:11.5rem;padding:.375rem!important;gap:2px!important;border-radius:1rem!important;box-shadow:var(--sh-md)!important;opacity:0;visibility:hidden;transform:translateY(-6px) scale(.98);transform-origin:top right;transition:opacity 200ms var(--e-arc),transform 200ms var(--e-arc),visibility 0s linear 200ms}#nlh-lang-wrap[data-open="true"] #nlh-lang{opacity:1;visibility:visible;transform:none;transition:opacity 200ms var(--e-arc),transform 200ms var(--e-arc)}#nlh-lang-wrap #nlh-lang button{min-height:44px;padding:.65rem .9rem!important;border-radius:.625rem!important;text-align:left;font-size:.875rem!important;color:var(--ink)!important}#nlh-lang-wrap #nlh-lang button:hover{background:var(--bg-alt)!important}#nlh-lang-wrap #nlh-lang button[aria-current="true"]{background:var(--sky-600)!important;color:#fff!important}}@media(max-width:480px){#nlh-lang-btn{width:var(--ctl-h-sm);padding:0!important}#nlh-lang-btn [data-globe],#nlh-lang-btn [data-chev]{display:none}}@media(max-width:860px){div#vbe-header,header#vbe-header>div{display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand menu" ". lang";align-items:center;row-gap:.5rem!important;column-gap:var(--s-4)!important}#vbe-header [data-menu-hide]:not(nav){grid-area:brand}#vbe-burger{grid-area:menu;justify-content:center}#nlh-lang-wrap{grid-area:lang}#nlh-lang-wrap>#nlh-lang-btn{width:100%}}@media(max-width:350px){#vbe-header [data-menu-hide]:not(nav){white-space:normal!important}}@media (prefers-reduced-motion:reduce){#nlh-lang,#nlh-lang-btn [data-chev]{transition:none!important}}@media(min-width:1181px){#vbe-burger{width:var(--ctl-h-sm);padding:0!important;justify-content:center}#vbe-burger [data-lbl]{display:none!important}}#vbe-nav::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to left,rgba(7,22,31,.62) 0%,rgba(7,22,31,.58) 22%,rgba(7,22,31,.34) 36%,rgba(7,22,31,.12) 48%,rgba(7,22,31,0) 60%)}#vbe-nav nav{scrollbar-width:none;-ms-overflow-style:none}#vbe-nav a{margin-right:-.055em}#vbe-nav nav::-webkit-scrollbar{width:0;height:0}#vbe-nav a:hover{color:var(--sky-300)}@media (prefers-reduced-motion:reduce){#vbe-nav,#vbe-nav [data-i]{transition:none!important}}#nlh-lang button[aria-current="true"]{background:var(--sky-600)!important;color:#fff!important;font-weight:var(--w-semibold)!important}[data-reveal]{opacity:0;transform:translateY(26px) scale(.985);transition:opacity 720ms var(--e-arc),transform 720ms var(--e-arc)}[data-reveal][data-in="1"]{opacity:1;transform:none}.cmy-rise{opacity:0;transform:translateY(30px);transition:opacity 820ms var(--e-arc),transform 820ms var(--e-arc)}[data-hero="1"] .cmy-rise{opacity:1;transform:none}[data-hero="1"] .cmy-rise-2{transition-delay:150ms}[data-hero="1"] .cmy-rise-3{transition-delay:300ms}[data-hero="1"] .cmy-rise-4{transition-delay:450ms}.cmy-rule{transform:scaleX(0);transform-origin:left;transition:transform 900ms var(--e-arc) 260ms}[data-hero="1"] .cmy-rule{transform:scaleX(1)}summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}input[type=range]{accent-color:var(--sky-600)}@media (prefers-reduced-motion:reduce){[data-reveal],.cmy-rise{opacity:1;transform:none;transition:none}.cmy-rule{transform:scaleX(1);transition:none}}</style>
+</helmet>
+<div style="background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:var(--t-body);line-height:var(--lh-body);overflow-x:hidden">
+
+<div id="vbe-header" data-open="{{ menuOpen }}" style="display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-4) var(--s-5);max-width:var(--w-wide);margin:0 auto;padding:var(--s-5) var(--gutter)">
+  <div data-menu-hide="" style="font-family:var(--font-brand);font-variation-settings:var(--vf-wordmark);font-weight:var(--w-semibold);font-size:.8125rem;letter-spacing:var(--tr-wordmark);text-transform:uppercase;line-height:1.2;white-space:nowrap">Vietnamese Bridge Edmonton<span style="display:block;margin-top:.25rem;font-family:var(--font-body);font-size:.625rem;font-weight:var(--w-medium);letter-spacing:var(--tr-eyebrow);color:var(--fg-subtle);text-transform:uppercase">Sturgeon County · AB</span></div>
+  <nav data-menu-hide="" style="display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-6);margin:0 auto;font-size:var(--t-body-sm);font-weight:var(--w-medium)">
+    <a href="./../home/Home.dc.html" style="color:var(--fg);text-decoration:none">Home</a>
+    <a href="./../about/About.dc.html" style="color:var(--fg);text-decoration:none">About</a>
+    <a href="./../gallery/Gallery.dc.html" style="color:var(--fg);text-decoration:none">Gallery</a>
+    <a href="#top" style="color:var(--fg);text-decoration:none;padding-bottom:.35rem;border-bottom:2px solid var(--sky-600)">Events</a>
+    <a href="./../contact/Contact.dc.html#form" style="color:var(--fg);text-decoration:none">Contact</a>
+  </nav>
+  <div data-menu-keep="" style="display:flex;align-items:center;gap:var(--s-4)">
+    <div id="nlh-lang-wrap" data-open="false" style="position:relative;display:flex;align-items:center"><button type="button" id="nlh-lang-btn" aria-label="Language" aria-haspopup="true" aria-expanded="false" aria-controls="nlh-lang" style="display:none;align-items:center;justify-content:center;gap:.5rem;height:var(--ctl-h-sm);padding:0 1rem;border-radius:var(--r-pill);border:1px solid var(--border);background:var(--bg);box-shadow:var(--sh-xs);cursor:pointer;font-family:var(--font-body);font-size:.6875rem;font-weight:var(--w-semibold);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--ink);white-space:nowrap"><svg data-globe="" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round"><circle cx="12" cy="12" r="8.5"></circle><path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.2 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.2-3.6-8.5S9.6 5.8 12 3.5Z"></path></svg><span data-code="EN" aria-hidden="true"></span><svg data-chev="" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" style="flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><path d="m6 9 6 6 6-6"></path></svg></button><div id="nlh-lang" style="display:flex;align-items:center;height:var(--ctl-h-sm);gap:2px;padding:3px;background:var(--bg);border:1px solid var(--border);border-radius:var(--r-pill);box-shadow:var(--sh-xs)">
+      <button type="button" data-lang="en" lang="en" aria-current="true" style="border:none;cursor:pointer;white-space:nowrap;padding:.45rem .85rem;border-radius:var(--r-pill);font-family:var(--font-body);font-size:.75rem;font-weight:var(--w-medium);background:transparent;color:var(--fg-muted);transition:background var(--d-fast) var(--e-out),color var(--d-fast) var(--e-out)">English</button><button type="button" data-lang="fr" lang="fr" aria-current="false" style="border:none;cursor:pointer;white-space:nowrap;padding:.45rem .85rem;border-radius:var(--r-pill);font-family:var(--font-body);font-size:.75rem;font-weight:var(--w-medium);background:transparent;color:var(--fg-muted);transition:background var(--d-fast) var(--e-out),color var(--d-fast) var(--e-out)">Français</button><button type="button" data-lang="vi" lang="vi" aria-current="false" style="border:none;cursor:pointer;white-space:nowrap;padding:.45rem .85rem;border-radius:var(--r-pill);font-family:var(--font-body);font-size:.75rem;font-weight:var(--w-medium);background:transparent;color:var(--fg-muted);transition:background var(--d-fast) var(--e-out),color var(--d-fast) var(--e-out)">Tiếng Việt</button><button type="button" data-lang="zh" lang="zh" aria-current="false" style="border:none;cursor:pointer;white-space:nowrap;padding:.45rem .85rem;border-radius:var(--r-pill);font-family:var(--font-body);font-size:.75rem;font-weight:var(--w-medium);background:transparent;color:var(--fg-muted);transition:background var(--d-fast) var(--e-out),color var(--d-fast) var(--e-out)">中文</button>
+    </div></div>
+    <a href="./../contact/Contact.dc.html#form" style="display:inline-flex;align-items:center;height:var(--ctl-h-sm);padding:0 1.375rem;background:var(--sky-600);color:#fff;border:1.5px solid var(--sky-600);border-radius:var(--r-pill);font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap">Contact now</a>
+    <button type="button" id="vbe-burger" aria-label="Menu" aria-controls="vbe-nav" aria-expanded="{{ menuOpen }}" onClick="{{ toggleMenu }}" style="display:inline-flex;align-items:center;gap:.7rem;height:var(--ctl-h-sm);padding:0 1.1rem;border-radius:var(--r-pill);border:1px solid var(--border);background:var(--bg);box-shadow:var(--sh-xs);cursor:pointer;font-family:var(--font-body);font-size:.6875rem;font-weight:var(--w-semibold);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--ink);white-space:nowrap"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:0 0 auto;overflow:visible"><g data-t="1"><line data-r="1" x1="3.5" y1="7" x2="20.5" y2="7" style="stroke:currentColor;stroke-width:1.7;stroke-linecap:round"></line></g><g data-t="2"><line x1="3.5" y1="12" x2="20.5" y2="12" style="stroke:currentColor;stroke-width:1.7;stroke-linecap:round"></line></g><g data-t="3"><line data-r="3" x1="3.5" y1="17" x2="20.5" y2="17" style="stroke:currentColor;stroke-width:1.7;stroke-linecap:round"></line></g></svg><span data-lbl="menu">Menu</span><span data-lbl="close">Close</span></button>
+  </div>
+</div>
+<div id="vbe-nav" data-open="{{ menuOpen }}" role="dialog" aria-label="Site menu" style="position:fixed;inset:0;z-index:90;pointer-events:none;display:flex;justify-content:flex-end;align-items:flex-start;padding:9.75rem var(--gutter) var(--s-7)">
+  <nav aria-label="Pages" style="position:relative;z-index:1;pointer-events:auto;max-height:100%;overflow-y:auto;display:flex;flex-direction:column;align-items:flex-end;gap:var(--s-3);text-align:right">
+    <a data-i="1" href="./../home/Home.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Home</a>
+    <a data-i="2" href="./../about/About.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">About</a>
+    <a data-i="3" href="./../gallery/Gallery.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Gallery</a>
+    <a data-i="4" href="#top" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Events</a>
+    <a data-i="5" href="./../contact/Contact.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Contact</a>
+  </nav>
+</div>
+
+<section id="top" ref="{{ heroRef }}" data-screen-label="Hero" style="position:relative;min-height:min(78vh,780px);display:flex;align-items:flex-end;overflow:hidden;background:var(--bg-dark)">
+  <div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;background:var(--bg-dark)"><video id="vbe-hero-video" src="../../assets/video/community-hero.mp4" poster="../../assets/images/community-hero-poster.webp" autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline" webkit-playsinline="true" preload="auto" disablepictureinpicture="" tabindex="-1" style="width:100%;height:100%;object-fit:cover;object-position:50% 58%;display:block"></video></div>
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(11,26,38,.55) 0%,rgba(11,26,38,.5) 30%,rgba(11,26,38,.74) 62%,rgba(11,26,38,.92) 100%)"></div>
+  <div id="vbe-ev-hero-inner" style="position:relative;z-index:3;width:100%;max-width:var(--w-content);margin:0 auto;padding:clamp(6rem,20vh,11rem) var(--gutter) clamp(5rem,8vh,6.5rem);pointer-events:none">
+    <h1 class="cmy-rise cmy-rise-2" style="margin:0;max-width:17ch;font-family:var(--font-display);font-size:var(--t-h1);line-height:var(--lh-display);letter-spacing:var(--tr-display);font-weight:var(--w-display);font-variation-settings:var(--vf-display);color:#fff">Events</h1>
+    <div class="cmy-rule" aria-hidden="true" style="height:1px;background:rgba(255,255,255,.34);margin:var(--s-6) 0"></div>
+    <div class="cmy-rise cmy-rise-3" style="display:flex;flex-wrap:wrap;gap:var(--s-6) var(--s-8);align-items:flex-end;justify-content:space-between">
+      <p style="margin:0;max-width:44ch;font-size:1.0625rem;line-height:1.65;color:rgba(255,255,255,.86)">Music nights, shared meals, youth fundraisers, quiet evenings and the big cultural celebrations. Everything on this page is open — come once, come every week, or bring your own group and use the space.</p>
+    </div>
+  </div>
+</section>
+
+<section id="calendar" data-screen-label="Calendar" style="max-width:var(--w-wide);margin:0 auto;padding:var(--section-y-tight) var(--gutter) var(--section-y)">
+  <h2 style="margin:0;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">Our calendar</h2>
+  <div id="vbe-cal" ref="{{ calRef }}">
+    <div class="cal-bar">
+      <button type="button" class="cal-today" onClick="{{ goToday }}">Today</button>
+      <div class="cal-arrows">
+        <button type="button" class="cal-nav" aria-label="Previous month" onClick="{{ prevMonth }}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+        <button type="button" class="cal-nav" aria-label="Next month" onClick="{{ nextMonth }}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
+      </div>
+      <h3 class="cal-month" aria-live="polite" data-i18n-skip="">{{ monthLabel }}</h3>
+      <div class="cal-pick">
+        <button type="button" class="cal-field" aria-haspopup="dialog" aria-expanded="{{ pickOpen }}" aria-label="Choose a date" onClick="{{ togglePick }}"><span data-i18n-skip="">{{ selShort }}</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+        <sc-if value="{{ pickShown }}" hint-placeholder-val="{{ false }}">
+          <div class="cal-pop" role="dialog" aria-label="Choose a date">
+            <div class="cal-pop-head">
+              <button type="button" class="cal-nav" aria-label="Previous month" onClick="{{ pickPrev }}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+              <span class="cal-pop-month" data-i18n-skip="">{{ pickLabel }}</span>
+              <button type="button" class="cal-nav" aria-label="Next month" onClick="{{ pickNext }}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
+            </div>
+            <div class="cal-pop-grid" data-i18n-skip="">
+              <sc-for list="{{ pickWeekdays }}" as="wd" hint-placeholder-count="7"><span class="cal-pop-wd">{{ wd }}</span></sc-for>
+              <sc-for list="{{ pickDays }}" as="p" hint-placeholder-count="35"><button type="button" class="cal-pop-day" data-out="{{ p.out }}" data-today="{{ p.today }}" data-sel="{{ p.sel }}" aria-label="{{ p.aria }}" onClick="{{ p.pick }}">{{ p.n }}</button></sc-for>
+            </div>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+    <div class="cal-head" data-i18n-skip="">
+      <sc-for list="{{ weekdays }}" as="wd" hint-placeholder-count="7"><span>{{ wd }}</span></sc-for>
+    </div>
+    <div class="cal-weeks">
+      <sc-for list="{{ weeks }}" as="w" hint-placeholder-count="5"><div class="cal-week">
+        <sc-for list="{{ w.days }}" as="d" hint-placeholder-count="7"><div class="cal-day" data-out="{{ d.out }}" data-today="{{ d.today }}" data-sel="{{ d.sel }}">
+          <button type="button" class="cal-num" aria-label="{{ d.aria }}" onClick="{{ d.pick }}" data-i18n-skip="">{{ d.n }}</button>
+          <span class="cal-dot" data-has="{{ d.has }}" aria-hidden="true"></span>
+          <div class="cal-evs">
+            <sc-for list="{{ d.shown }}" as="e" hint-placeholder-count="0"><button type="button" class="cal-ev" title="{{ e.full }}" onClick="{{ e.open }}" data-i18n-skip=""><span class="cal-ev-time">{{ e.time }}</span> {{ e.title }}</button></sc-for>
+            <sc-if value="{{ d.hasMore }}" hint-placeholder-val="{{ false }}"><button type="button" class="cal-more" onClick="{{ d.open }}" data-i18n-skip="">{{ d.more }}</button></sc-if>
+          </div>
+        </div></sc-for>
+      </div></sc-for>
+    </div>
+  </div>
+
+  <div class="cal-list">
+    <h3 class="cal-list-date" data-i18n-skip="">{{ selLong }}</h3>
+    <sc-for list="{{ selEvents }}" as="e" hint-placeholder-count="0"><article class="cal-item" data-i18n-skip="">
+      <p class="cal-item-time">{{ e.range }}</p>
+      <h4 class="cal-item-title">{{ e.title }}</h4>
+      <sc-if value="{{ e.hasLoc }}" hint-placeholder-val="{{ false }}"><p class="cal-item-loc">{{ e.location }}</p></sc-if>
+      <sc-if value="{{ e.hasDesc }}" hint-placeholder-val="{{ false }}"><p class="cal-item-desc">{{ e.description }}</p></sc-if>
+    </article></sc-for>
+    <sc-if value="{{ selNone }}" hint-placeholder-val="{{ true }}"><p class="cal-none">No events on this day.</p></sc-if>
+  </div>
+
+  <sc-if value="{{ monthEmpty }}" hint-placeholder-val="{{ true }}">
+    <p class="cal-empty">No events scheduled this month yet. <a href="./../contact/Contact.dc.html#form">Write to us</a> and we'll tell you what's coming up.</p>
+  </sc-if>
+
+  <sc-if value="{{ detailShown }}" hint-placeholder-val="{{ false }}">
+    <div class="cal-modal" onClick="{{ closeDetailBg }}">
+      <div class="cal-dlg" role="dialog" aria-modal="true" aria-labelledby="cal-dlg-title">
+        <div class="cal-dlg-head">
+          <h3 id="cal-dlg-title" data-i18n-skip="">{{ detailLabel }}</h3>
+          <button type="button" class="cal-close" aria-label="Close" onClick="{{ closeDetail }}" ref="{{ closeRef }}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+        </div>
+        <sc-for list="{{ detailEvents }}" as="e" hint-placeholder-count="0"><article class="cal-item" data-i18n-skip="">
+          <p class="cal-item-time">{{ e.range }}</p>
+          <h4 class="cal-item-title">{{ e.title }}</h4>
+          <sc-if value="{{ e.hasLoc }}" hint-placeholder-val="{{ false }}"><p class="cal-item-loc">{{ e.location }}</p></sc-if>
+          <sc-if value="{{ e.hasDesc }}" hint-placeholder-val="{{ false }}"><p class="cal-item-desc">{{ e.description }}</p></sc-if>
+        </article></sc-for>
+      </div>
+    </div>
+  </sc-if>
+</section>
+
+<footer id="nlh-footer">
+  <div class="ft-in">
+    <div class="ft-explore">
+      <h2>Explore</h2>
+      <nav aria-label="Explore">
+        <a href="./../home/Home.dc.html">Home</a>
+        <a href="./../about/About.dc.html">About</a>
+        <a href="./../gallery/Gallery.dc.html">Gallery</a>
+        <a href="./../events/Events.dc.html">Events</a>
+        <a href="./../contact/Contact.dc.html#form">Contact</a>
+      </nav>
+    </div>
+    <div class="ft-visit">
+      <h2>Visit</h2>
+      <p>Vietnamese Community Bridge Society of Edmonton<br>#4 24311 Twp Rd 552<br>Sturgeon County, AB</p>
+      <p>Everyone is welcome — <a href="./../contact/Contact.dc.html#form">write to us first</a> so we know to expect you.</p>
+    </div>
+    <div class="ft-know">
+      <h2>Good to Know</h2>
+      <nav aria-label="Good to Know">
+        <a href="./../events/Events.dc.html">Get involved</a>
+        <a href="./../contact/Contact.dc.html">Privacy</a>
+        <a href="./../contact/Contact.dc.html#faq">FAQ</a>
+      </nav>
+    </div>
+    <div class="ft-contact">
+      <h2>Contact</h2>
+      <div class="ft-lines">
+        <div><span>Phone</span>: <a href="tel:+17805550142">780 555 0142</a></div>
+        <div><span>Email</span>: <a href="mailto:hello@vbedmonton.ca">hello@vbedmonton.ca</a></div>
+      </div>
+      <div class="ft-social">
+        <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.9c0-.7.2-1.1 1.2-1.1H16.5V3.1A16 16 0 0 0 14.6 3c-2 0-3.4 1.2-3.4 3.5v2H9v3h2.2V21h3V11.5h2.3l.4-3H14z"></path></svg></a>
+      </div>
+    </div>
+  </div>
+  <p class="ft-copy"><span>© 2026 Vietnamese Community Bridge Society of Edmonton</span>. <span>All rights reserved.</span></p>
+</footer>
+
+<div id="nlh-sticky" style="position:sticky;bottom:0;z-index:40;grid-template-columns:1fr 1fr 1fr;background:var(--surface);border-top:1px solid var(--border);box-shadow:var(--sh-sticky)">
+  <a href="./../contact/Contact.dc.html#form" style="min-height:var(--tap-min);display:flex;align-items:center;justify-content:center;padding:var(--s-4) var(--s-2);color:var(--fg);font-weight:var(--w-semibold);text-decoration:none">Message</a>
+  <a href="tel:+17805550142" style="min-height:var(--tap-min);display:flex;align-items:center;justify-content:center;padding:var(--s-4) var(--s-2);color:var(--fg);font-weight:var(--w-semibold);text-decoration:none;border-left:1px solid var(--border)">Call</a>
+  <a href="./../contact/Contact.dc.html#form" style="min-height:var(--tap-min);display:flex;align-items:center;justify-content:center;padding:var(--s-4) var(--s-2);background:var(--sky-600);color:#fff;font-weight:var(--w-semibold);text-decoration:none">Visit us</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:900}}">
+class Component extends DCLogic {
+  state = (() => {
+    const t = new Date(), y = t.getFullYear(), m = t.getMonth();
+    const sel = y + '-' + String(m + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0');
+    return { menuOpen: 'false', events: [], y, m, sel, pickOpen: false, py: y, pm: m, detail: '', lang: 'en' };
+  })();
+  hero = React.createRef();
+  cal = React.createRef();
+  closeBtn = React.createRef();
+  EVENTS_URL = '../../assets/events/events.json';
+  MAX_PER_DAY = 4;
+  LOCALES = { en: 'en-US', fr: 'fr-CA', vi: 'vi-VN', zh: 'zh-CN' };
+
+  iso(d){ return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  parse(s){ const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); }
+  loc(){ return this.LOCALES[this.state.lang] || 'en-US'; }
+  fmt(d, o){ try { return new Intl.DateTimeFormat(this.loc(), o).format(d); } catch(e){ return d.toDateString(); } }
+  t(s){ return window.vbeT ? window.vbeT(s) : s; }
+  time(hm){ const [h, mi] = hm.split(':').map(Number); return this.fmt(new Date(2000, 0, 1, h, mi), { hour: 'numeric', minute: '2-digit' }); }
+
+  toggleMenu = () => this.setState(s => ({ menuOpen: s.menuOpen === 'true' ? 'false' : 'true' }));
+  closeMenu = () => this.setState({ menuOpen: 'false' });
+  _onKey = (e) => {
+    if (e.key !== 'Escape') return;
+    if (this.state.detail) { this.closeDetail(); return; }
+    if (this.state.pickOpen) { this.setState({ pickOpen: false }); return; }
+    if (this.state.menuOpen === 'true') this.closeMenu();
+  };
+  _onScroll = () => { if (this.state.menuOpen === 'true') this.closeMenu(); };
+  _onDocDown = (e) => {
+    if (!this.state.pickOpen) return;
+    const box = this.cal.current && this.cal.current.querySelector('.cal-pick');
+    if (box && !box.contains(e.target)) this.setState({ pickOpen: false });
+  };
+
+  componentDidMount(){
+    document.addEventListener('keydown', this._onKey);
+    document.addEventListener('pointerdown', this._onDocDown);
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+    const scan = () => {
+      document.querySelectorAll('[data-reveal]:not([data-in])').forEach(n => {
+        const r = n.getBoundingClientRect();
+        if(r.bottom <= 0 || r.top < (window.innerHeight || 0) * 0.94) n.dataset.in = '1';
+      });
+    };
+    scan();
+    const rescan = setInterval(scan, 300);
+    window.addEventListener('scroll', scan, { passive: true });
+    const t = setTimeout(() => { const h = this.hero.current; if(h) h.dataset.hero = '1'; }, 90);
+    // month and weekday names follow the language picked in the header (i18n.js sets <html lang>)
+    const readLang = () => this.setState({ lang: (document.documentElement.getAttribute('lang') || 'en').slice(0, 2) });
+    readLang();
+    this.langObs = new MutationObserver(readLang);
+    this.langObs.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    fetch(this.EVENTS_URL, { cache: 'no-cache' })
+      .then(r => r.ok ? r.json() : [])
+      .then(list => this.setState({ events: Array.isArray(list) ? list.filter(e => e && /^\d{4}-\d{2}-\d{2}$/.test(e.date || '') && e.title) : [] }))
+      .catch(() => {});
+    (this.teardowns = this.teardowns || []).push(() => {
+      clearInterval(rescan); clearTimeout(t);
+      window.removeEventListener('scroll', scan);
+    });
+  }
+  componentWillUnmount(){
+    document.removeEventListener('keydown', this._onKey);
+    document.removeEventListener('pointerdown', this._onDocDown);
+    window.removeEventListener('scroll', this._onScroll);
+    if (this.langObs) this.langObs.disconnect();
+    if(this.teardowns && this.teardowns.length) this.teardowns.shift()();
+  }
+  // the DC runtime calls componentDidUpdate without prevState, so remember the last value here
+  componentDidUpdate(){
+    const was = this._detailWas || '', now = this.state.detail || '';
+    this._detailWas = now;
+    if (now && !was && this.closeBtn.current) this.closeBtn.current.focus();
+    if (!now && was && this.lastFocus && this.lastFocus.focus) this.lastFocus.focus();
+  }
+
+  shift(y, m, d){ const x = new Date(y, m + d, 1); return [x.getFullYear(), x.getMonth()]; }
+  prevMonth = () => { const [y, m] = this.shift(this.state.y, this.state.m, -1); this.setState({ y, m }); };
+  nextMonth = () => { const [y, m] = this.shift(this.state.y, this.state.m, 1); this.setState({ y, m }); };
+  goToday = () => { const t = new Date(); this.setState({ y: t.getFullYear(), m: t.getMonth(), sel: this.iso(t), pickOpen: false }); };
+  togglePick = () => this.setState(s => ({ pickOpen: !s.pickOpen, py: s.y, pm: s.m }));
+  pickPrev = () => { const [py, pm] = this.shift(this.state.py, this.state.pm, -1); this.setState({ py, pm }); };
+  pickNext = () => { const [py, pm] = this.shift(this.state.py, this.state.pm, 1); this.setState({ py, pm }); };
+  pickDate = (d) => this.setState({ sel: this.iso(d), y: d.getFullYear(), m: d.getMonth(), pickOpen: false });
+  openDay = (key) => { this.lastFocus = document.activeElement; this.setState({ detail: key, sel: key }); };
+  closeDetail = () => this.setState({ detail: '' });
+  closeDetailBg = (e) => { if (e.target === e.currentTarget) this.closeDetail(); };
+  isMobile(){ return window.matchMedia && window.matchMedia('(max-width: 760px)').matches; }
+
+  byDay(){
+    const map = {};
+    this.state.events.forEach(e => { (map[e.date] = map[e.date] || []).push(e); });
+    Object.values(map).forEach(l => l.sort((a, b) => (a.start || '').localeCompare(b.start || '')));
+    return map;
+  }
+  item(e){
+    const allDay = !e.start;
+    const range = allDay ? this.t('All day') : this.time(e.start) + (e.end ? ' – ' + this.time(e.end) : '');
+    return { title: e.title, time: allDay ? this.t('All day') : this.time(e.start), range,
+      location: e.location || '', description: e.description || '', hasLoc: !!e.location, hasDesc: !!e.description };
+  }
+  monthCells(y, m){
+    const first = new Date(y, m, 1), start = new Date(y, m, 1 - first.getDay());
+    const last = new Date(y, m + 1, 0), cells = Math.ceil((first.getDay() + last.getDate()) / 7) * 7;
+    return Array.from({ length: cells }, (_, i) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + i));
+  }
+  weekdayNames(style){
+    return Array.from({ length: 7 }, (_, i) => this.fmt(new Date(2023, 0, 1 + i), { weekday: style }));
+  }
+
+  renderVals(){
+    const { y, m, sel, py, pm, detail, pickOpen } = this.state;
+    const today = this.iso(new Date()), map = this.byDay();
+    const days = this.monthCells(y, m).map(d => {
+      const key = this.iso(d), list = map[key] || [];
+      const shown = list.slice(0, this.MAX_PER_DAY).map(e => {
+        const it = this.item(e);
+        return { ...it, full: it.time + ' ' + it.title, open: () => this.openDay(key) };
+      });
+      const extra = list.length - shown.length;
+      return {
+        n: d.getDate(), out: d.getMonth() !== m ? 'true' : 'false', today: key === today ? 'true' : 'false', sel: key === sel ? 'true' : 'false',
+        has: list.length ? 'true' : 'false', shown, hasMore: extra > 0, more: '+ ' + extra,
+        aria: this.fmt(d, { weekday: 'long', month: 'long', day: 'numeric' }) + (list.length ? ' · ' + list.length : ''),
+        pick: () => { if (list.length && !this.isMobile()) this.openDay(key); else this.setState({ sel: key }); },
+        open: () => this.openDay(key)
+      };
+    });
+    const weeks = [];
+    for (let i = 0; i < days.length; i += 7) weeks.push({ days: days.slice(i, i + 7) });
+    const pickDays = this.monthCells(py, pm).map(d => ({
+      n: d.getDate(), out: d.getMonth() !== pm ? 'true' : 'false', today: this.iso(d) === today ? 'true' : 'false',
+      sel: this.iso(d) === sel ? 'true' : 'false', aria: this.fmt(d, { dateStyle: 'full' }), pick: () => this.pickDate(d)
+    }));
+    const selDate = this.parse(sel), selList = (map[sel] || []).map(e => this.item(e));
+    const monthKey = y + '-' + String(m + 1).padStart(2, '0');
+    const monthEmpty = !this.state.events.some(e => e.date.slice(0, 7) === monthKey);
+    return {
+      menuOpen: this.state.menuOpen, toggleMenu: this.toggleMenu, closeMenu: this.closeMenu, heroRef: this.hero,
+      calRef: this.cal, closeRef: this.closeBtn,
+      monthLabel: this.fmt(new Date(y, m, 1), { month: 'long', year: 'numeric' }),
+      selShort: this.fmt(selDate, { year: 'numeric', month: '2-digit', day: '2-digit' }),
+      selLong: this.fmt(selDate, { weekday: 'long', month: 'long', day: 'numeric' }),
+      weekdays: this.weekdayNames('short'), pickWeekdays: this.weekdayNames('narrow'),
+      weeks, pickDays, pickLabel: this.fmt(new Date(py, pm, 1), { month: 'long', year: 'numeric' }),
+      pickOpen: pickOpen ? 'true' : 'false', pickShown: pickOpen,
+      goToday: this.goToday, prevMonth: this.prevMonth, nextMonth: this.nextMonth, togglePick: this.togglePick, pickPrev: this.pickPrev, pickNext: this.pickNext,
+      selEvents: selList, selNone: selList.length === 0, monthEmpty,
+      detailShown: !!detail, detailLabel: detail ? this.fmt(this.parse(detail), { dateStyle: 'full' }) : '',
+      detailEvents: detail ? (map[detail] || []).map(e => this.item(e)) : [],
+      closeDetail: this.closeDetail, closeDetailBg: this.closeDetailBg
+    };
+  }
+}
+</script>
+</body>
+</html>

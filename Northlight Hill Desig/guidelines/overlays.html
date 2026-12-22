@@ -1,0 +1,16 @@
+<!-- @dsCard group="Brand" viewport="700x220" name="Overlay system" subtitle="Text on photography — the single most failed requirement" -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>body{margin:0;padding:20px;background:var(--bg);font-family:var(--font-body);color:var(--fg)}
+.sw{display:flex;gap:0;border-radius:12px;overflow:hidden}
+.sw>div{flex:1;height:64px;display:flex;align-items:flex-end;padding:6px;font-size:10px;letter-spacing:.06em}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--fg-muted)}
+.dot{width:30px;height:30px;border-radius:999px;flex:0 0 auto}
+.mono{font-family:var(--font-mono);font-size:11px;color:var(--fg-subtle)}
+.r{display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap}
+</style></head><body><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+<div style="position:relative;height:120px;border-radius:12px;overflow:hidden;background:linear-gradient(160deg,#cfe6f2,#eef4f7)"><span style="position:absolute;inset:0;background:var(--ov-scrim-bottom)"></span><span style="position:absolute;left:10px;bottom:10px;color:#fff;font-size:12px;font-weight:600">scrim-bottom</span></div>
+<div style="position:relative;height:120px;border-radius:12px;overflow:hidden;background:linear-gradient(160deg,#cfe6f2,#eef4f7)"><span style="position:absolute;inset:0;background:var(--ov-scrim-side)"></span><span style="position:absolute;left:10px;bottom:10px;color:#fff;font-size:12px;font-weight:600">scrim-side</span></div>
+<div style="position:relative;height:120px;border-radius:12px;overflow:hidden;background:linear-gradient(160deg,#cfe6f2,#eef4f7)"><span style="position:absolute;inset:0;background:var(--ov-scrim-full)"></span><span style="position:absolute;left:10px;bottom:10px;color:#fff;font-size:12px;font-weight:600">scrim-full</span></div>
+<div style="position:relative;height:120px;border-radius:12px;overflow:hidden;background:#f2f7fa"><span style="position:absolute;left:10px;right:10px;bottom:10px;background:var(--ov-plate-bg);border-radius:12px;padding:8px;color:var(--ink);font-size:12px;font-weight:600;box-shadow:var(--sh-sm)">plate — snow & white sky</span></div></div>
+<p class="mono" style="margin:14px 0 0">Gradients reach ≥88% behind the text band. A flat 52% scrim measures 1.90:1 over snow — it fails AA badly.</p></body></html>

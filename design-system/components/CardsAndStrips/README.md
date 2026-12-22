@@ -1,0 +1,1 @@
+Four small blocks that answer worries and give facts. Use Question for one short answer, the strip for two promises, the contact card beside the form, and the motto bar once, under the Home hero. White on the light end of the motto bar is 3.59:1, so end its gradient at `sky-600`.

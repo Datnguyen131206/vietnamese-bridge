@@ -1,0 +1,1 @@
+The top bar on every page: name, pages, language, main action and menu. Use the light version on the page background and the white version only over the scrimmed Home photograph. Between 861 and 1180 px the text links hide but the language pills and Contact now stay. Provide the current page so one link gets `aria-current="page"`.

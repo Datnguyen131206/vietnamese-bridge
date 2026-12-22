@@ -1,0 +1,1 @@
+Shows every text style at its desktop size with its mobile size beside it. Headings are upright, one colour and one weight. Use heading levels in order, and never choose a level for its size. H5 and H6 describe text sizes the site sets without those tags today.

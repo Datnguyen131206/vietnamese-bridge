@@ -1,0 +1,23 @@
+/* Site footer — deep blue, four content-width columns. Shared by every page. */
+#nlh-footer{background:var(--bg-darkest);color:#fff;font-size:var(--t-body-sm);line-height:1.6}
+#nlh-footer .ft-in{max-width:calc(var(--w-content) + 2*var(--gutter));margin:0 auto;padding:clamp(4rem,9vw,8.5rem) var(--gutter) var(--s-8);display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s-7) var(--s-6)}
+#nlh-footer h2{margin:0 0 var(--s-5);font-size:1.625rem;line-height:1.2;font-weight:var(--w-bold);color:#fff}
+#nlh-footer nav{display:grid;gap:var(--s-2);justify-items:start}
+#nlh-footer a{color:#fff;text-decoration:none}
+#nlh-footer a:hover{color:#fff;text-decoration:underline;text-decoration-thickness:1px}
+#nlh-footer p a{text-decoration:underline}
+#nlh-footer .ft-visit,#nlh-footer .ft-contact{max-width:17rem}
+#nlh-footer .ft-visit p+p{margin-top:var(--s-5)}
+#nlh-footer .ft-lines{display:grid;gap:var(--s-2)}
+#nlh-footer .ft-social{display:flex;margin:var(--s-5) 0 0 -12px}
+#nlh-footer .ft-social a{display:inline-flex;align-items:center;justify-content:center;width:var(--tap-min);height:var(--tap-min)}
+#nlh-footer .ft-copy{max-width:calc(var(--w-content) + 2*var(--gutter));margin:0 auto;padding:0 var(--gutter) var(--s-6)}
+@media(max-width:1080px){#nlh-footer .ft-in{display:grid;grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  #nlh-footer .ft-in{padding-bottom:var(--s-7)}
+  #nlh-footer h2{font-size:1.375rem;margin-bottom:var(--s-4)}
+  #nlh-footer .ft-visit,#nlh-footer .ft-contact{grid-column:1/-1;max-width:none}
+  #nlh-footer .ft-explore{order:1}#nlh-footer .ft-know{order:2}#nlh-footer .ft-visit{order:3}#nlh-footer .ft-contact{order:4}
+  #nlh-footer nav{gap:0}
+  #nlh-footer nav a{display:inline-flex;align-items:center;min-height:var(--tap-min)}
+}

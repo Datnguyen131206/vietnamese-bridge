@@ -1,0 +1,1 @@
+Lets a visitor suggest a date without typing one. Opens under the date field and closes on choice, on Escape or on a click outside. A taken date is struck through as well as grey, so it does not rely on colour.

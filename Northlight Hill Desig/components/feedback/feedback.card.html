@@ -1,0 +1,22 @@
+<!-- @dsCard group="Components" viewport="700x400" name="Feedback" subtitle="Alerts, empty state, modal" -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<style>body{margin:0;padding:22px;background:var(--bg);font-family:var(--font-body)}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.col{display:flex;flex-direction:column;gap:14px}.lbl{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-subtle);margin:0 0 8px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.dark{background:var(--bg-dark);padding:18px;border-radius:20px}</style></head><body><div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const {Alert, EmptyState, Modal, Button} = window.NorthlightHillDesignSystem_507c24;
+function Demo(){const [open,setOpen]=React.useState(false);return <div className="col">
+<Alert kind="info" title="Two Saturdays left in June 2026.">We hold a date for ten days at no cost.</Alert>
+<Alert kind="success" title="Tour booked — Thursday, 2 PM."/>
+<Alert kind="warning" title="Above 160 guests the rain plan is standing-room only."/>
+<Alert kind="error" title="That date is already booked." onDismiss={()=>{}}>Sat 21 Jun is taken. Fri 20 Jun is open.</Alert>
+<div className="grid2" style={{alignItems:'start'}}>
+<EmptyState title="No Saturdays left in June." text="July has four open." action="Show July"/>
+<div><Button onClick={()=>setOpen(true)}>Open modal</Button>
+<Modal open={open} title="Request a tour" onClose={()=>setOpen(false)} footer={<Button size="sm">Send request</Button>}>
+<p style={{margin:0,color:'var(--fg-muted)'}}>Tours take 45 minutes and run any weekday between 10 AM and 4 PM.</p></Modal></div>
+</div></div>;}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script></body></html>

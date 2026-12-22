@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vietnamese Community Bridge Society of Edmonton</title>
+<meta name="description" content="A Vietnamese-rooted community hub just north of Edmonton, open to people of every background.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="../../assets/images/hero-prairie-sunset.webp">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Home" description="Vietnamese Bridge Edmonton homepage — S-curve photograph sweeping in over the right half, trust bar, three-service hover accordion, rain slider, stats and CTA" -->
+<helmet>
+<script src="./ds-base.js"></script>
+<script src="../../assets/i18n/i18n.js" defer></script>
+<style>#nlh-hero-scrim{background:linear-gradient(180deg,rgba(7,22,31,.55) 0%,rgba(7,22,31,0) 26%),linear-gradient(90deg,rgba(7,22,31,.78) 0%,rgba(7,22,31,.62) 36%,rgba(7,22,31,.28) 62%,rgba(7,22,31,.12) 100%)}@media(max-width:760px){#nlh-hero-copy{max-width:none!important}#nlh-hero-scrim{background:linear-gradient(180deg,rgba(7,22,31,.72) 0%,rgba(7,22,31,.6) 55%,rgba(7,22,31,.72) 100%)}}#nlh-motto{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;justify-items:center;gap:clamp(1rem,2.5vw,3rem);font-size:1.125rem;line-height:1.3}@media(max-width:760px){#top{min-height:0!important}#nlh-hero-inner{padding:clamp(1.5rem,6vw,2.5rem) var(--gutter) 3.75rem!important}#nlh-motto{gap:clamp(.375rem,1.8vw,1rem);font-size:clamp(.625rem,3vw,1rem);white-space:nowrap;width:calc(100% - var(--gutter) * .5)!important;padding:.75rem clamp(.625rem,3.5vw,2rem) .75rem clamp(1.25rem,5vw,2.5rem)!important}}#nlh-cf{--aw:720px;--ah:440px;--rw:180px;--rh:300px;--x1:476px;--x2:682px;height:460px}@media(max-width:1560px){#nlh-cf{--aw:560px;--ah:360px;--rw:130px;--rh:230px;--x1:365px;--x2:515px;height:380px}}@media(max-width:1180px){#nlh-cf{--aw:440px;--ah:290px;--rw:100px;--rh:190px;--x1:286px;--x2:402px;height:310px}}@media(max-width:920px){#nlh-cf{--aw:300px;--ah:200px;--rw:44px;--rh:110px;--x1:182px;--x2:236px;height:210px}}#nlh-cf>div{cursor:pointer;position:absolute;left:50%;top:50%;width:var(--rw);height:var(--rh);box-shadow:var(--sh-sm);z-index:1;transition:transform 420ms var(--e-arc),width 420ms var(--e-arc),height 420ms var(--e-arc),box-shadow 420ms var(--e-arc)}@media (prefers-reduced-motion:reduce){#nlh-cf>div{transition:none}}#nlh-cf>div:nth-child(1){transform:translate(-50%,-50%) translateX(calc(var(--x2) * -1))}#nlh-cf>div:nth-child(2){transform:translate(-50%,-50%) translateX(calc(var(--x1) * -1))}#nlh-cf>div:nth-child(3){width:var(--aw);height:var(--ah);box-shadow:var(--sh-float);z-index:10;transform:translate(-50%,-50%)}#nlh-cf>div:nth-child(4){transform:translate(-50%,-50%) translateX(var(--x1))}#nlh-cf>div:nth-child(5){transform:translate(-50%,-50%) translateX(var(--x2))}#nlh-cf>div[data-pos="-2"]{width:var(--rw);height:var(--rh);box-shadow:var(--sh-sm);z-index:1;transform:translate(-50%,-50%) translateX(calc(var(--x2) * -1))}#nlh-cf>div[data-pos="-1"]{width:var(--rw);height:var(--rh);box-shadow:var(--sh-sm);z-index:2;transform:translate(-50%,-50%) translateX(calc(var(--x1) * -1))}#nlh-cf>div[data-pos="0"]{cursor:default;width:var(--aw);height:var(--ah);box-shadow:var(--sh-float);z-index:10;transform:translate(-50%,-50%)}#nlh-cf>div[data-pos="1"]{width:var(--rw);height:var(--rh);box-shadow:var(--sh-sm);z-index:2;transform:translate(-50%,-50%) translateX(var(--x1))}#nlh-cf>div[data-pos="2"]{width:var(--rw);height:var(--rh);box-shadow:var(--sh-sm);z-index:1;transform:translate(-50%,-50%) translateX(var(--x2))}#vbe-acc>a{flex:1 1 0;min-width:0;clip-path:inset(100% 0 0 0);transform:translateY(28px);transition:flex-grow var(--acc-dur,600ms) var(--acc-ease,cubic-bezier(.65,0,.35,1));transition-delay:0ms}#vbe-acc:hover>a,#vbe-acc:focus-within>a{flex-grow:.78;transition-delay:var(--acc-hold,30ms)}#vbe-acc>a:hover,#vbe-acc>a:focus-visible{flex-grow:1.95}#vbe-acc [data-acc-media]{transform:scale(1.06);filter:grayscale(.35) brightness(.82);transition:transform 900ms var(--acc-ease,cubic-bezier(.65,0,.35,1)),filter var(--acc-dur,600ms) var(--acc-ease,cubic-bezier(.65,0,.35,1));transition-delay:0ms}#vbe-acc:hover [data-acc-media]{transition-delay:var(--acc-hold,30ms)}#vbe-acc>a:hover [data-acc-media],#vbe-acc>a:focus-visible [data-acc-media]{transform:scale(1);filter:grayscale(0) brightness(1)}#vbe-acc [data-acc-label]{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 2.75rem),rgba(0,0,0,.05) 100%);mask-image:linear-gradient(90deg,#000 calc(100% - 2.75rem),rgba(0,0,0,.05) 100%)}#vbe-acc>a:hover [data-acc-label],#vbe-acc>a:focus-visible [data-acc-label]{-webkit-mask-image:none;mask-image:none}#vbe-acc [data-acc-reveal]{grid-template-rows:0fr;transition:grid-template-rows var(--acc-dur,600ms) var(--acc-ease,cubic-bezier(.65,0,.35,1));transition-delay:0ms}#vbe-acc:hover [data-acc-reveal]{transition-delay:var(--acc-hold,30ms)}#vbe-acc>a:hover [data-acc-reveal],#vbe-acc>a:focus-visible [data-acc-reveal]{grid-template-rows:1fr}#vbe-acc [data-acc-text]{opacity:0;transform:translateY(14px);transition:opacity 380ms var(--e-arc),transform 380ms var(--e-arc)}#vbe-acc>a:hover [data-acc-text],#vbe-acc>a:focus-visible [data-acc-text]{opacity:1;transform:none;transition-delay:calc(var(--acc-hold,30ms) + 70ms)}@keyframes vbeAccUp{from{clip-path:inset(100% 0 0 0);transform:translateY(28px)}to{clip-path:inset(0 0 0 0);transform:none}}#vbe-acc[data-in]>a{animation:vbeAccUp 1000ms cubic-bezier(.22,1,.36,1) calc(var(--i,0) * 110ms) both}@media(max-width:860px){#vbe-acc{flex-direction:column;height:auto!important;padding:0 var(--gutter)!important}#vbe-acc [data-acc-label]{-webkit-mask-image:none!important;mask-image:none!important}#vbe-acc>a{flex:none!important;height:clamp(260px,52vw,340px)}#vbe-acc [data-acc-reveal]{grid-template-rows:1fr!important}#vbe-acc [data-acc-text]{opacity:1!important;transform:none!important}#vbe-acc [data-acc-media]{transform:scale(1);filter:grayscale(.2) brightness(.85)}}@media (prefers-reduced-motion:reduce){#vbe-acc>a,#vbe-acc [data-acc-media],#vbe-acc [data-acc-reveal],#vbe-acc [data-acc-text]{transition-duration:.01ms!important;transition-delay:0ms!important}#vbe-acc>a{animation:none!important;clip-path:none!important;transform:none!important}}body{margin:0;background:var(--bg)}::selection{background:var(--sky-200)}a{color:var(--action)}a:hover{color:var(--action-hover)}#nlh-sticky{display:none}@media(max-width:860px){#nlh-sticky{display:grid}}#vbe-header[data-open="true"]{position:relative!important;z-index:95!important}#vbe-burger{position:relative;z-index:96}#vbe-burger [data-t],#vbe-burger [data-r]{transform-box:view-box;transform-origin:12px 12px;transition:transform 240ms var(--e-arc)}#vbe-burger [data-t]{transition-delay:220ms}#vbe-burger [data-r]{transition-delay:0ms}#vbe-burger [data-r="1"]{transform-origin:12px 7px!important}#vbe-burger [data-r="3"]{transform-origin:12px 17px!important}#vbe-burger [data-t="2"]{transition:transform 200ms var(--e-arc) 0ms,opacity 150ms linear 120ms}#vbe-burger[aria-expanded="true"] [data-t]{transition-delay:0ms}#vbe-burger[aria-expanded="true"] [data-r]{transition-delay:220ms}#vbe-burger[aria-expanded="true"] [data-t="1"]{transform:translateY(5px)}#vbe-burger[aria-expanded="true"] [data-t="3"]{transform:translateY(-5px)}#vbe-burger[aria-expanded="true"] [data-r="1"]{transform:rotate(45deg)}#vbe-burger[aria-expanded="true"] [data-r="3"]{transform:rotate(-45deg)}#vbe-burger[aria-expanded="true"] [data-t="2"]{opacity:0;transform:scaleX(.12);transition:transform 180ms var(--e-arc),opacity 120ms linear}#vbe-burger [data-lbl="close"]{display:none}#vbe-burger[aria-expanded="true"] [data-lbl="menu"]{display:none}#vbe-burger[aria-expanded="true"] [data-lbl="close"]{display:inline}@media (prefers-reduced-motion:reduce){#vbe-burger [data-t],#vbe-burger [data-r]{transition:none!important}}#vbe-nav{opacity:0;visibility:hidden;transition:opacity 420ms var(--e-arc),visibility 0s linear 420ms}#vbe-nav[data-open="true"]{opacity:1;visibility:visible;transition:opacity 420ms var(--e-arc)}#vbe-nav a{transition:color 220ms var(--e-arc)}#vbe-nav [data-i]{opacity:0;transform:translateY(-14px);filter:blur(3px);transition:opacity 620ms var(--e-arc),transform 620ms var(--e-arc),filter 620ms var(--e-arc)}#vbe-nav[data-open="true"] [data-i="1"]{opacity:1;transform:none;filter:none;transition-delay:110ms}#vbe-nav[data-open="true"] [data-i="2"]{opacity:1;transform:none;filter:none;transition-delay:250ms}#vbe-nav[data-open="true"] [data-i="3"]{opacity:1;transform:none;filter:none;transition-delay:390ms}#vbe-nav[data-open="true"] [data-i="4"]{opacity:1;transform:none;filter:none;transition-delay:530ms}#vbe-nav[data-open="true"] [data-i="5"]{opacity:1;transform:none;filter:none;transition-delay:670ms}@media(max-width:1180px){#vbe-header nav[data-menu-hide]{display:none!important}#vbe-header [data-menu-hide]:not(nav){margin-right:auto}}@media(max-width:860px){#vbe-header [data-menu-keep]{display:contents!important}#vbe-header [data-menu-keep]>a{display:none!important}#vbe-burger{order:2}}@media(max-width:480px){#vbe-header,#vbe-header>div{column-gap:var(--s-4)!important}#vbe-burger{width:var(--ctl-h-sm);padding:0!important;justify-content:center}#vbe-burger [data-lbl]{display:none!important}}#vbe-header nav[data-menu-hide]{gap:clamp(1rem,1.4vw,1.5rem)!important}#nlh-lang button{padding:.45rem .65rem!important}#nlh-lang-btn [data-code]::after{content:attr(data-code)}#nlh-lang-btn [data-chev]{transition:transform 240ms var(--e-arc)}#nlh-lang-wrap[data-open="true"] #nlh-lang-btn [data-chev]{transform:rotate(180deg)}@media(max-width:860px){#nlh-lang-btn{display:inline-flex!important}#nlh-lang{position:absolute;top:calc(100% + .5rem);right:0;z-index:97;flex-direction:column;align-items:stretch!important;height:auto!important;min-width:11.5rem;padding:.375rem!important;gap:2px!important;border-radius:1rem!important;box-shadow:var(--sh-md)!important;opacity:0;visibility:hidden;transform:translateY(-6px) scale(.98);transform-origin:top right;transition:opacity 200ms var(--e-arc),transform 200ms var(--e-arc),visibility 0s linear 200ms}#nlh-lang-wrap[data-open="true"] #nlh-lang{opacity:1;visibility:visible;transform:none;transition:opacity 200ms var(--e-arc),transform 200ms var(--e-arc)}#nlh-lang-wrap #nlh-lang button{min-height:44px;padding:.65rem .9rem!important;border-radius:.625rem!important;text-align:left;font-size:.875rem!important;color:var(--ink)!important}#nlh-lang-wrap #nlh-lang button:hover{background:var(--bg-alt)!important}#nlh-lang-wrap #nlh-lang button[aria-current="true"]{background:var(--sky-600)!important;color:#fff!important}}@media(max-width:480px){#nlh-lang-btn{width:var(--ctl-h-sm);padding:0!important}#nlh-lang-btn [data-globe],#nlh-lang-btn [data-chev]{display:none}}@media(max-width:860px){div#vbe-header,header#vbe-header>div{display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand menu" ". lang";align-items:center;row-gap:.5rem!important;column-gap:var(--s-4)!important}#vbe-header [data-menu-hide]:not(nav){grid-area:brand}#vbe-burger{grid-area:menu;justify-content:center}#nlh-lang-wrap{grid-area:lang}#nlh-lang-wrap>#nlh-lang-btn{width:100%}}@media(max-width:350px){#vbe-header [data-menu-hide]:not(nav){white-space:normal!important}}@media (prefers-reduced-motion:reduce){#nlh-lang,#nlh-lang-btn [data-chev]{transition:none!important}}@media(min-width:1181px){#vbe-burger{width:var(--ctl-h-sm);padding:0!important;justify-content:center}#vbe-burger [data-lbl]{display:none!important}}#vbe-nav::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to left,rgba(7,22,31,.62) 0%,rgba(7,22,31,.58) 22%,rgba(7,22,31,.34) 36%,rgba(7,22,31,.12) 48%,rgba(7,22,31,0) 60%)}#vbe-nav nav{scrollbar-width:none;-ms-overflow-style:none}#vbe-nav a{margin-right:-.055em}#vbe-nav nav::-webkit-scrollbar{width:0;height:0}#vbe-nav a:hover{color:var(--sky-300)}@media (prefers-reduced-motion:reduce){#vbe-nav,#vbe-nav [data-i]{transition:none!important}}#nlh-lang button[aria-current="true"]{background:var(--sky-600)!important;color:#fff!important;font-weight:var(--w-semibold)!important}[data-reveal]{opacity:0;transform:translateY(26px) scale(.985);transition:opacity 720ms var(--e-arc),transform 720ms var(--e-arc)}[data-reveal][data-in="1"]{opacity:1;transform:none}@media (prefers-reduced-motion:reduce){[data-reveal]{opacity:1;transform:none;transition:none}}#about,#about>div{perspective:1400px}#about .nlh-slab,#about .nlh-bleed{transition:transform 800ms var(--e-arc),opacity 800ms var(--e-arc)}#about .nlh-bleed{transform:translateX(150px);opacity:0;box-shadow:var(--sh-md)}#about .nlh-slab{transform:translateX(-190px);opacity:0}#about .nlh-copy{opacity:0;transform:translateY(14px);transition:opacity 380ms var(--e-out) 260ms,transform 380ms var(--e-out) 260ms}#about[data-split="1"] .nlh-bleed{transform:rotateY(10deg);opacity:1}#about[data-split="1"] .nlh-slab{transform:rotateY(-10deg);opacity:1}#about[data-split="1"] .nlh-copy{transform:none;opacity:1}@media (prefers-reduced-motion:reduce){#about .nlh-bleed{transform:rotateY(10deg);opacity:1;transition:none}#about .nlh-slab{transform:rotateY(-10deg);opacity:1;transition:none}#about .nlh-copy{transform:none;opacity:1;transition:none}}#about .nlh-figure img{transform:scale(1.14);transition:transform 1400ms var(--e-arc)}#about[data-split="1"] .nlh-figure img{transform:scale(1)}#about .nlh-figure:hover img{transform:scale(1.05)}@media (prefers-reduced-motion:reduce){#about .nlh-figure img,#about[data-split="1"] .nlh-figure img,#about .nlh-figure:hover img{transform:none;transition:none}}@media(max-width:860px){.nlh-slab{left:0!important;right:0!important;bottom:0!important}.nlh-bleed{margin-left:0!important}#about,#about>div{perspective:none}#about .nlh-bleed,#about .nlh-slab,#about[data-split="1"] .nlh-bleed,#about[data-split="1"] .nlh-slab{transform:none}}/*cta-fixed*/#cta a{transition:background-color 220ms var(--e-arc),color 220ms var(--e-arc)}#cta a[href*="Contact"]:hover{background:var(--sky-900)!important;color:#fff!important}#cta a[href*="Events"]:hover{background:#fff!important;color:var(--sky-900)!important}@supports (height:100lvh){#cta [data-cta-bg]{height:100lvh!important}}@media (prefers-reduced-motion:reduce){#cta [data-cta-bg]{position:absolute!important;height:100%!important}}/*/cta-fixed*/</style>
+</helmet>
+<div style="background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:var(--t-body);line-height:var(--lh-body);overflow-x:hidden">
+
+<section id="top" ref="{{ heroRef }}" style="position:relative;min-height:min(88vh,880px)">
+  <div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;background:var(--sky-900)">
+    <img src="../../assets/images/hero-prairie-sunset.webp" alt="" fetchpriority="high" style="width:100%;height:112%;object-fit:cover;object-position:50% 55%;transform:translate3d(0,var(--nlh-py,0px),0);will-change:transform">
+    <span id="nlh-hero-scrim" style="position:absolute;inset:0"></span>
+  </div>
+
+  <div id="vbe-header" data-open="{{ menuOpen }}" style="position:relative;z-index:4;display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-4) var(--s-5);max-width:var(--w-wide);margin:0 auto;padding:var(--s-5) var(--gutter)">
+    <div data-menu-hide="" style="font-family:var(--font-brand);font-variation-settings:var(--vf-wordmark);font-weight:var(--w-semibold);font-size:.8125rem;letter-spacing:var(--tr-wordmark);text-transform:uppercase;line-height:1.2;white-space:nowrap;color:#fff">Vietnamese Bridge Edmonton<span style="display:block;margin-top:.25rem;font-family:var(--font-body);font-size:.625rem;font-weight:var(--w-medium);letter-spacing:var(--tr-eyebrow);color:rgba(255,255,255,.8);text-transform:uppercase">Sturgeon County · AB</span></div>
+    <nav data-menu-hide="" style="display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-6);margin:0 auto;font-size:var(--t-body-sm);font-weight:var(--w-medium)">
+      <a href="#top" aria-current="page" style="color:#fff;text-decoration:none;padding-bottom:.35rem;border-bottom:2px solid var(--sky-300)">Home</a>
+      <a href="./../about/About.dc.html" style="color:#fff;text-decoration:none">About</a>
+      <a href="./../gallery/Gallery.dc.html" style="color:#fff;text-decoration:none">Gallery</a>
+      <a href="./../events/Events.dc.html" style="color:#fff;text-decoration:none">Events</a>
+      <a href="./../contact/Contact.dc.html#form" style="color:#fff;text-decoration:none">Contact</a>
+    </nav>
+    <div data-menu-keep="" style="display:flex;align-items:center;gap:var(--s-4)">
+      <div id="nlh-lang-wrap" data-open="false" style="position:relative;display:flex;align-items:center"><button type="button" id="nlh-lang-btn" aria-label="Language" aria-haspopup="true" aria-expanded="false" aria-controls="nlh-lang" style="display:none;align-items:center;justify-content:center;gap:.5rem;height:var(--ctl-h-sm);padding:0 1rem;border-radius:var(--r-pill);border:1px solid var(--border);background:var(--bg);box-shadow:var(--sh-xs);cursor:pointer;font-family:var(--font-body);font-size:.6875rem;font-weight:var(--w-semibold);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--ink);white-space:nowrap"><svg data-globe="" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round"><circle cx="12" cy="12" r="8.5"></circle><path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.2 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.2-3.6-8.5S9.6 5.8 12 3.5Z"></path></svg><span data-code="EN" aria-hidden="true"></span><svg data-chev="" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" style="flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><path d="m6 9 6 6 6-6"></path></svg></button><div id="nlh-lang" style="display:flex;align-items:center;height:var(--ctl-h-sm);gap:2px;padding:3px;background:var(--bg);border:1px solid var(--border);border-radius:var(--r-pill);box-shadow:var(--sh-xs)">
+        <button type="button" data-lang="en" lang="en" aria-current="true" style="border:none;cursor:pointer;white-space:nowrap;padding:.45rem .85rem;border-radius:var(--r-pill);font-family:var(--font-body);font-size:.75rem;font-weight:var(--w-medium);background:transparent;color:var(--fg-muted);transition:background var(--d-fast) var(--e-out),color var(--d-fast) var(--e-out)">English</button><button type="button" data-lang="fr" lang="fr" aria-current="false" style="border:none;cursor:pointer;white-space:nowrap;padding:.45rem .85rem;border-radius:var(--r-pill);font-family:var(--font-body);font-size:.75rem;font-weight:var(--w-medium);background:transparent;color:var(--fg-muted);transition:background var(--d-fast) var(--e-out),color var(--d-fast) var(--e-out)">Français</button><button type="button" data-lang="vi" lang="vi" aria-current="false" style="border:none;cursor:pointer;white-space:nowrap;padding:.45rem .85rem;border-radius:var(--r-pill);font-family:var(--font-body);font-size:.75rem;font-weight:var(--w-medium);background:transparent;color:var(--fg-muted);transition:background var(--d-fast) var(--e-out),color var(--d-fast) var(--e-out)">Tiếng Việt</button><button type="button" data-lang="zh" lang="zh" aria-current="false" style="border:none;cursor:pointer;white-space:nowrap;padding:.45rem .85rem;border-radius:var(--r-pill);font-family:var(--font-body);font-size:.75rem;font-weight:var(--w-medium);background:transparent;color:var(--fg-muted);transition:background var(--d-fast) var(--e-out),color var(--d-fast) var(--e-out)">中文</button>
+      </div></div>
+      <a href="./../contact/Contact.dc.html#form" style="display:inline-flex;align-items:center;height:var(--ctl-h-sm);padding:0 1.375rem;background:var(--sky-600);color:#fff;border:1.5px solid var(--sky-600);border-radius:var(--r-pill);font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap">Contact now</a>
+      <button type="button" id="vbe-burger" aria-label="Menu" aria-controls="vbe-nav" aria-expanded="{{ menuOpen }}" onClick="{{ toggleMenu }}" style="display:inline-flex;align-items:center;gap:.7rem;height:var(--ctl-h-sm);padding:0 1.1rem;border-radius:var(--r-pill);border:1px solid var(--border);background:var(--bg);box-shadow:var(--sh-xs);cursor:pointer;font-family:var(--font-body);font-size:.6875rem;font-weight:var(--w-semibold);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--ink);white-space:nowrap"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:0 0 auto;overflow:visible"><g data-t="1"><line data-r="1" x1="3.5" y1="7" x2="20.5" y2="7" style="stroke:currentColor;stroke-width:1.7;stroke-linecap:round"></line></g><g data-t="2"><line x1="3.5" y1="12" x2="20.5" y2="12" style="stroke:currentColor;stroke-width:1.7;stroke-linecap:round"></line></g><g data-t="3"><line data-r="3" x1="3.5" y1="17" x2="20.5" y2="17" style="stroke:currentColor;stroke-width:1.7;stroke-linecap:round"></line></g></svg><span data-lbl="menu">Menu</span><span data-lbl="close">Close</span></button>
+    </div>
+  </div>
+
+  <div id="nlh-hero-inner" style="position:relative;z-index:3;max-width:var(--w-wide);margin:0 auto;padding:clamp(3rem,9vh,7rem) var(--gutter) clamp(7rem,14vh,9rem)">
+    <div id="nlh-hero-copy" style="max-width:min(44rem,58%)">
+      <h1 style="margin:0;font-family:var(--font-display);font-size:var(--t-h1);line-height:var(--lh-display);letter-spacing:var(--tr-h1);font-weight:var(--w-display);font-variation-settings:var(--vf-display);text-wrap:balance;color:#fff">A place where you already belong.</h1>
+      <p style="margin:var(--s-6) 0 0;font-size:var(--t-body);line-height:1.6;color:rgba(255,255,255,.9);max-width:32ch">A Vietnamese-rooted community hub just north of Edmonton — where music, shared meals, mentorship and tranquility dinner bring every generation together.</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-6);margin-top:var(--s-7)">
+        <a href="./../contact/Contact.dc.html#form" style="display:inline-flex;align-items:center;height:var(--ctl-h);padding:0 1.75rem;background:var(--sky-600);color:#fff;border:1.5px solid var(--sky-600);border-radius:var(--r-pill);font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap">Come visit</a>
+        <a href="#place" style="display:inline-flex;align-items:center;gap:.85rem;color:#fff;font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap"><span aria-hidden="true" style="display: inline-flex; align-items: center; justify-content: center; width:calc(var(--ctl-h) * .79);height:calc(var(--ctl-h) * .79);border-radius:var(--r-pill);border:1.5px solid rgba(255,255,255,.75); font-size: 0.75rem;">▶</span>Watch video&nbsp;</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<div id="nlh-motto-wrap" style="position:relative;z-index:5;display:flex;justify-content:flex-end;height:0;margin:0 0 2.25rem;padding:0">
+  <div id="nlh-motto" style="transform:translateY(-50%);align-self:flex-start;width:max(62%,min(72rem,92%));background:linear-gradient(90deg,var(--sky-700) 0%,var(--sky-600) 48%,var(--sky-500) 100%);border-radius:var(--r-pill) 0 0 var(--r-pill);padding:var(--s-5) clamp(2rem,5vw,4.5rem);box-shadow:var(--sh-md)">
+    <span style="font-weight:var(--w-semibold);color:#fff">Building Bridges</span>
+    <span aria-hidden="true" style="color:rgba(255,255,255,.45)">·</span>
+    <span style="font-weight:var(--w-semibold);color:#fff">Nurturing Belonging</span>
+    <span aria-hidden="true" style="color:rgba(255,255,255,.45)">·</span>
+    <span style="font-weight:var(--w-semibold);color:#fff">Inspiring Growth</span>
+  </div>
+</div>
+<div id="vbe-nav" data-open="{{ menuOpen }}" role="dialog" aria-label="Site menu" style="position:fixed;inset:0;z-index:90;pointer-events:none;display:flex;justify-content:flex-end;align-items:flex-start;padding:9.75rem var(--gutter) var(--s-7)">
+  <nav aria-label="Pages" style="position:relative;z-index:1;pointer-events:auto;max-height:100%;overflow-y:auto;display:flex;flex-direction:column;align-items:flex-end;gap:var(--s-3);text-align:right">
+    <a data-i="1" href="./../home/Home.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Home</a>
+    <a data-i="2" href="./../about/About.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">About</a>
+    <a data-i="3" href="./../gallery/Gallery.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Gallery</a>
+    <a data-i="4" href="./../events/Events.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Events</a>
+    <a data-i="5" href="./../contact/Contact.dc.html" onClick="{{ closeMenu }}" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.5vw,1.875rem);line-height:1.3;letter-spacing:.055em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.5)" style-hover="color:var(--sky-300)">Contact</a>
+  </nav>
+</div>
+
+<section id="pillars" style="padding:var(--section-y) 0 0">
+  <div style="max-width:var(--w-content);margin:0 auto;padding:0 var(--gutter) var(--s-6);display:flex;flex-wrap:wrap;gap:var(--s-5) var(--s-8);align-items:flex-end;justify-content:space-between;border-bottom:1px solid var(--border)">
+    <div>
+      <h2 style="margin:0;max-width:18ch;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">What we're built on.</h2>
+    </div>
+  </div>
+  <div id="vbe-acc" ref="{{ accRef }}" data-reveal="" style="display:flex;gap:clamp(10px,1.4vw,20px);height:clamp(400px,60vh,640px);margin-top:clamp(2.25rem,5vw,4rem);padding:0 clamp(12px,1.1vw,26px)">
+    <a href="./../about/About.dc.html#objectives" data-screen-label="Belonging card" style="--i:0;position:relative;overflow:hidden;border-radius:var(--r-card);background:var(--bg-darkest);color:#fff;text-decoration:none">
+      <span data-acc-media="" aria-hidden="true" style="position:absolute;inset:0;display:block;background:radial-gradient(70% 55% at 50% 24%,rgba(255,255,255,.28),transparent 62%),linear-gradient(180deg,#3a4d5c,#16303f 62%,#0b1a26)"><img src="../../assets/images/pillars/pillar-belonging.webp" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+      <span aria-hidden="true" style="position:absolute;inset:0;display:block;pointer-events:none;background:linear-gradient(to top,rgba(11,26,38,.9) 0%,rgba(11,26,38,.42) 44%,rgba(11,26,38,.04) 74%)"></span>
+      <span style="position:absolute;inset:auto 0 0 0;display:block;padding:clamp(1.25rem,2.2vw,2rem)">
+        <span data-acc-label="" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.4vw,2.125rem);line-height:1.05;letter-spacing:.06em;text-transform:uppercase;font-weight:var(--w-h3);font-variation-settings:var(--vf-heading);color:#fff;white-space:nowrap">Belonging</span>
+        <span data-acc-reveal="" style="display:grid"><span style="display:block;overflow:hidden">
+          <span data-acc-text="" style="display:block;margin:.9rem 0 0;max-width:38ch;font-size:var(--t-body-sm);line-height:1.7;color:rgba(255,255,255,.8)">Safe, welcoming rooms where nobody has to earn their place. Come once and you're already one of us.</span>
+        </span></span>
+      </span>
+    </a>
+    <a href="./../about/About.dc.html#objectives" data-screen-label="Culture card" style="--i:1;position:relative;overflow:hidden;border-radius:var(--r-card);background:var(--bg-darkest);color:#fff;text-decoration:none">
+      <span data-acc-media="" aria-hidden="true" style="position:absolute;inset:0;display:block;background:radial-gradient(58% 46% at 50% 30%,rgba(197,227,247,.4),transparent 65%),linear-gradient(180deg,#5d7488,#20394a 68%,#0e1f2b)"><img src="../../assets/images/pillars/pillar-culture.webp" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+      <span aria-hidden="true" style="position:absolute;inset:0;display:block;pointer-events:none;background:linear-gradient(to top,rgba(11,26,38,.9) 0%,rgba(11,26,38,.42) 44%,rgba(11,26,38,.04) 74%)"></span>
+      <span style="position:absolute;inset:auto 0 0 0;display:block;padding:clamp(1.25rem,2.2vw,2rem)">
+        <span data-acc-label="" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.4vw,2.125rem);line-height:1.05;letter-spacing:.06em;text-transform:uppercase;font-weight:var(--w-h3);font-variation-settings:var(--vf-heading);color:#fff;white-space:nowrap">Culture</span>
+        <span data-acc-reveal="" style="display:grid"><span style="display:block;overflow:hidden">
+          <span data-acc-text="" style="display:block;margin:.9rem 0 0;max-width:38ch;font-size:var(--t-body-sm);line-height:1.7;color:rgba(255,255,255,.8)">Vietnamese heritage kept alive — the language, the food, the music and the stories the grandparents still tell better than anyone.</span>
+        </span></span>
+      </span>
+    </a>
+    <a href="./../about/About.dc.html#objectives" data-screen-label="Spirituality card" style="--i:2;position:relative;overflow:hidden;border-radius:var(--r-card);background:var(--bg-darkest);color:#fff;text-decoration:none">
+      <span data-acc-media="" aria-hidden="true" style="position:absolute;inset:0;display:block;background:radial-gradient(62% 48% at 52% 34%,rgba(168,214,245,.34),transparent 64%),linear-gradient(160deg,#2c4356,#0d1c26 72%)"><img src="../../assets/images/pillars/pillar-spirituality.webp" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+      <span aria-hidden="true" style="position:absolute;inset:0;display:block;pointer-events:none;background:linear-gradient(to top,rgba(11,26,38,.9) 0%,rgba(11,26,38,.42) 44%,rgba(11,26,38,.04) 74%)"></span>
+      <span style="position:absolute;inset:auto 0 0 0;display:block;padding:clamp(1.25rem,2.2vw,2rem)">
+        <span data-acc-label="" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.4vw,2.125rem);line-height:1.05;letter-spacing:.06em;text-transform:uppercase;font-weight:var(--w-h3);font-variation-settings:var(--vf-heading);color:#fff;white-space:nowrap">Spirituality</span>
+        <span data-acc-reveal="" style="display:grid"><span style="display:block;overflow:hidden">
+          <span data-acc-text="" style="display:block;margin:.9rem 0 0;max-width:38ch;font-size:var(--t-body-sm);line-height:1.7;color:rgba(255,255,255,.8)">Room for faith, music, reflection and the big questions — held gently, always voluntary, and open to all.</span>
+        </span></span>
+      </span>
+    </a>
+    <a href="./../about/About.dc.html#objectives" data-screen-label="Opportunity card" style="--i:3;position:relative;overflow:hidden;border-radius:var(--r-card);background:var(--bg-darkest);color:#fff;text-decoration:none">
+      <span data-acc-media="" aria-hidden="true" style="position:absolute;inset:0;display:block;background:radial-gradient(60% 46% at 50% 28%,rgba(255,255,255,.26),transparent 63%),linear-gradient(180deg,#4a5f70,#1b3243 66%,#0b1a26)"><img src="../../assets/images/pillars/pillar-opportunity.webp" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+      <span aria-hidden="true" style="position:absolute;inset:0;display:block;pointer-events:none;background:linear-gradient(to top,rgba(11,26,38,.9) 0%,rgba(11,26,38,.42) 44%,rgba(11,26,38,.04) 74%)"></span>
+      <span style="position:absolute;inset:auto 0 0 0;display:block;padding:clamp(1.25rem,2.2vw,2rem)">
+        <span data-acc-label="" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.4vw,2.125rem);line-height:1.05;letter-spacing:.06em;text-transform:uppercase;font-weight:var(--w-h3);font-variation-settings:var(--vf-heading);color:#fff;white-space:nowrap">Opportunity</span>
+        <span data-acc-reveal="" style="display:grid"><span style="display:block;overflow:hidden">
+          <span data-acc-text="" style="display:block;margin:.9rem 0 0;max-width:38ch;font-size:var(--t-body-sm);line-height:1.7;color:rgba(255,255,255,.8)">Mentors, volunteers, workshop and the nerve to lead something yourself — for young people finding place to learn and newcomers starting over.</span>
+        </span></span>
+      </span>
+    </a>
+    <a href="./../about/About.dc.html#objectives" data-screen-label="Community card" style="--i:4;position:relative;overflow:hidden;border-radius:var(--r-card);background:var(--bg-darkest);color:#fff;text-decoration:none">
+      <span data-acc-media="" aria-hidden="true" style="position:absolute;inset:0;display:block;background:radial-gradient(58% 46% at 66% 40%,rgba(168,214,245,.36),transparent 62%),linear-gradient(160deg,#0d1c26,#050c11 70%)"><img src="../../assets/images/pillars/pillar-community.webp" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+      <span aria-hidden="true" style="position:absolute;inset:0;display:block;pointer-events:none;background:linear-gradient(to top,rgba(11,26,38,.9) 0%,rgba(11,26,38,.42) 44%,rgba(11,26,38,.04) 74%)"></span>
+      <span style="position:absolute;inset:auto 0 0 0;display:block;padding:clamp(1.25rem,2.2vw,2rem)">
+        <span data-acc-label="" style="display:block;font-family:var(--font-display);font-size:clamp(1.375rem,2.4vw,2.125rem);line-height:1.05;letter-spacing:.06em;text-transform:uppercase;font-weight:var(--w-h3);font-variation-settings:var(--vf-heading);color:#fff;white-space:nowrap">Community</span>
+        <span data-acc-reveal="" style="display:grid"><span style="display:block;overflow:hidden">
+          <span data-acc-text="" style="display:block;margin:.9rem 0 0;max-width:38ch;font-size:var(--t-body-sm);line-height:1.7;color:rgba(255,255,255,.8)">Showing up for each other — volunteering, service days, and the ordinary unglamorous work of looking after your neighbours across every generation.</span>
+        </span></span>
+      </span>
+    </a>
+  </div>
+</section>
+
+<section id="place" style="max-width:var(--w-content);margin:0 auto;padding:var(--section-y) var(--gutter) 0">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--s-7) var(--s-8);align-items:center">
+    <div>
+      <h2 style="margin:0;max-width:16ch;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">The whole hill, seen from above.</h2>
+      <p style="margin:var(--s-6) 0 0;color:var(--fg-muted);max-width:44ch">On the hill of north of Edmonton. Enough space for every big events. Everything a community needs to be together.</p>
+    </div>
+    <div>
+      <div style="position:relative;border-radius:var(--r-card);overflow:hidden;background:var(--n-300);box-shadow:var(--sh-md);aspect-ratio:4/3">
+        <img src="../../assets/images/hero-prairie-fields.webp" alt="The property seen from the air" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+        <video ref="{{ vidRef }}" poster="../../assets/images/site-flyover-poster.webp" autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline" webkit-playsinline="true" preload="auto" disablepictureinpicture="" aria-label="Drone flight over the property" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="position:relative;margin-top:var(--section-y);overflow:hidden">
+  <div class="nlh-slab" aria-hidden="true" style="position:absolute;top:7%;bottom:7%;left:18%;right:9%;background:#8DB9F0;border-radius:var(--r-card)"></div>
+  <div style="position:relative;max-width:var(--w-content);margin:0 auto;padding:var(--section-y-tight) var(--gutter);display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--s-7) var(--s-8);align-items:center">
+    <div class="nlh-bleed nlh-figure" style="margin-left:calc(-1 * var(--gutter));aspect-ratio:4/3;border-radius:var(--r-card);background:var(--n-200);overflow:hidden">
+      <img src="../../assets/images/farmhouse-table.webp" alt="A long table of guests sharing a meal in the farmhouse at dusk." loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:50% 42%;display:block">
+    </div>
+    <div class="nlh-copy">
+      <h2 style="margin:0;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);letter-spacing:var(--tr-h2);font-weight:var(--w-display);font-variation-settings:var(--vf-display)">About Us</h2>
+      <p style="margin:var(--s-6) 0 0;color:var(--ink);max-width:46ch">The Vietnamese Community Bridge Society of Edmonton makes space for people of every background to connect, belong and thrive. Our foundation is Vietnamese heritage — the language, the food, the way three generations argue happily over one table. It's foundation rests on Vietnamese heritage, but it remains welcoming to the broader public through its inclusive mandate.</p>
+      <a href="./../about/About.dc.html" style="color:var(--sky-900);display:inline-flex;align-items:center;gap:.5rem;margin-top:var(--s-5);font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none">More about us</a>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" style="padding:var(--section-y) 0 0;overflow:hidden">
+  <div style="max-width:var(--w-content);margin:0 auto;padding:0 var(--gutter);display:flex;align-items:baseline;justify-content:space-between;gap:var(--s-5)">
+    <h2 style="margin:0;font-family:var(--font-display);font-size:var(--t-h2);line-height:var(--lh-h2);font-weight:var(--w-h2);font-variation-settings:var(--vf-display);text-transform:uppercase;letter-spacing:.08em">Gallery</h2>
+    <a href="./../gallery/Gallery.dc.html" style="flex:0 0 auto;font-size:var(--t-body-sm);font-weight:var(--w-semibold)">View all</a>
+  </div>
+  <div id="nlh-cf" data-reveal="" tabIndex="0" role="group" aria-roledescription="carousel" aria-label="Photographs of the hill" onKeyDown="{{ cfKey }}" onPointerDown="{{ cfDown }}" onPointerUp="{{ cfUp }}" onMouseEnter="{{ cfEnter }}" onMouseLeave="{{ cfLeave }}" style="position:relative;margin-top:var(--s-7);touch-action:pan-y;outline:none;cursor:grab">
+    <div data-cf="" data-pos="{{ cfp.p0 }}" onClick="{{ cfj.p0 }}" style="border-radius:var(--r-card);overflow:hidden;background:var(--n-200)"><img src="../../assets/gallery/cuc-quang.webp" alt="Aurora over the farmhouse roof at night" draggable="false" style="width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none"></div>
+    <div data-cf="" data-pos="{{ cfp.p1 }}" onClick="{{ cfj.p1 }}" style="border-radius:var(--r-card);overflow:hidden;background:var(--n-200)"><img src="../../assets/gallery/music-lawn-band.webp" alt="A band playing on the lawn under the trees on a summer evening" draggable="false" style="width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none"></div>
+    <div data-cf="" data-pos="{{ cfp.p2 }}" onClick="{{ cfj.p2 }}" style="border-radius:var(--r-card);overflow:hidden;background:var(--n-200)"><img src="../../assets/gallery/community-evening.webp" alt="An evening gathering on the grass, the whole community seated in front of the band" draggable="false" style="width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none"></div>
+    <div data-cf="" data-pos="{{ cfp.p3 }}" onClick="{{ cfj.p3 }}" style="border-radius:var(--r-card);overflow:hidden;background:var(--n-200)"><img src="../../assets/gallery/binh-minh.webp" alt="Sunrise across the meadow" draggable="false" style="width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none"></div>
+    <div data-cf="" data-pos="{{ cfp.p4 }}" onClick="{{ cfj.p4 }}" style="border-radius:var(--r-card);overflow:hidden;background:var(--n-200)"><img src="../../assets/gallery/singing-together.webp" alt="A room of young people standing arm in arm, singing together" draggable="false" style="width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none"></div>
+  </div>
+  <div style="max-width:var(--w-content);margin:var(--s-6) auto 0;padding:0 var(--gutter);display:flex;align-items:center;justify-content:center;gap:var(--s-4)">
+    <button type="button" aria-label="Previous photograph" onClick="{{ cfPrev }}" style="display:inline-flex;align-items:center;justify-content:center;width:var(--tap-min);height:var(--tap-min);border:1.5px solid var(--border);border-radius:var(--r-pill);background:var(--surface);color:var(--fg);cursor:pointer" style-hover="border-color:var(--sky-600);color:var(--sky-700)"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" style="width:1.1em;height:1.1em;transform:rotate(180deg)"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"></path></svg></button>
+    <div style="font-family:var(--font-mono);font-size:var(--t-label);letter-spacing:var(--tr-label);color:var(--fg-subtle);font-variant-numeric:tabular-nums;min-width:5ch;text-align:center">{{ cfCount }}</div>
+    <button type="button" aria-label="Next photograph" onClick="{{ cfNext }}" style="display:inline-flex;align-items:center;justify-content:center;width:var(--tap-min);height:var(--tap-min);border:1.5px solid var(--border);border-radius:var(--r-pill);background:var(--surface);color:var(--fg);cursor:pointer" style-hover="border-color:var(--sky-600);color:var(--sky-700)"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" style="width:1.1em;height:1.1em"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"></path></svg></button>
+  </div>
+</section>
+
+
+<section id="cta" data-screen-label="Final CTA" aria-labelledby="cta-title" style="position:relative;isolation:isolate;clip-path:inset(0);margin-top:var(--section-y);background:var(--bg-darkest);color:var(--fg-on-dark)">
+  <img data-cta-bg="" src="./../../assets/images/cta-worship-night.webp" alt="" decoding="async" style="position:fixed;left:0;top:0;width:100%;height:100vh;object-fit:cover;object-position:50% 50%;z-index:-2;display:block;filter:saturate(1.12);pointer-events:none">
+  <div aria-hidden="true" style="position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 60% 55% at 50% 50%,rgba(10,46,61,.46),rgba(10,46,61,0) 70%),linear-gradient(90deg,rgba(10,46,61,.5),rgba(10,46,61,0) 22%,rgba(10,46,61,0) 78%,rgba(10,46,61,.5)),linear-gradient(180deg,rgba(10,46,61,.62),rgba(10,46,61,.52) 45%,rgba(10,46,61,.68))"></div>
+  <div style="box-sizing:border-box;max-width:var(--w-content);min-height:clamp(320px,44vh,440px);margin:0 auto;padding:clamp(3rem,7vh,4.5rem) var(--gutter);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+    <h2 id="cta-title" style="margin:0;max-width:20ch;font-family:var(--font-display);font-size:var(--t-display-sm);line-height:var(--lh-display);letter-spacing:var(--tr-display);font-weight:var(--w-display);font-variation-settings:var(--vf-display);color:var(--fg-on-dark);text-wrap:balance;text-shadow:0 2px 24px rgba(10,46,61,.45)">Come and see</h2>
+    <p style="margin:var(--s-5) auto 0;max-width:44ch;color:var(--fg-on-dark);text-wrap:pretty;text-shadow:0 1px 14px rgba(10,46,61,.5)">Write to us and we'll write back. Tell us who you are, or don't — either way, we'll tell you what's coming up next and save you a seat.</p>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:var(--s-4);margin-top:var(--s-7)">
+      <a href="./../contact/Contact.dc.html#form" style="display:inline-flex;align-items:center;justify-content:center;height:var(--ctl-h);padding:0 var(--ctl-px);background:#fff;color:var(--sky-900);border:1.5px solid #fff;border-radius:var(--r-pill);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap">Get in touch</a>
+      <a href="./../events/Events.dc.html" style="display:inline-flex;align-items:center;justify-content:center;height:var(--ctl-h);padding:0 var(--ctl-px);background:transparent;color:#fff;border:1.5px solid #fff;border-radius:var(--r-pill);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap">See what's on</a>
+    </div>
+  </div>
+</section>
+
+<footer id="nlh-footer">
+  <div class="ft-in">
+    <div class="ft-explore">
+      <h2>Explore</h2>
+      <nav aria-label="Explore">
+        <a href="./../home/Home.dc.html">Home</a>
+        <a href="./../about/About.dc.html">About</a>
+        <a href="./../gallery/Gallery.dc.html">Gallery</a>
+        <a href="./../events/Events.dc.html">Events</a>
+        <a href="./../contact/Contact.dc.html#form">Contact</a>
+      </nav>
+    </div>
+    <div class="ft-visit">
+      <h2>Visit</h2>
+      <p>Vietnamese Community Bridge Society of Edmonton<br>#4 24311 Twp Rd 552<br>Sturgeon County, AB</p>
+      <p>Everyone is welcome — <a href="./../contact/Contact.dc.html#form">write to us first</a> so we know to expect you.</p>
+    </div>
+    <div class="ft-know">
+      <h2>Good to Know</h2>
+      <nav aria-label="Good to Know">
+        <a href="./../events/Events.dc.html">Get involved</a>
+        <a href="./../contact/Contact.dc.html">Privacy</a>
+        <a href="./../contact/Contact.dc.html#faq">FAQ</a>
+      </nav>
+    </div>
+    <div class="ft-contact">
+      <h2>Contact</h2>
+      <div class="ft-lines">
+        <div><span>Phone</span>: <a href="tel:+17805550142">780 555 0142</a></div>
+        <div><span>Email</span>: <a href="mailto:hello@vbedmonton.ca">hello@vbedmonton.ca</a></div>
+      </div>
+      <div class="ft-social">
+        <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.9c0-.7.2-1.1 1.2-1.1H16.5V3.1A16 16 0 0 0 14.6 3c-2 0-3.4 1.2-3.4 3.5v2H9v3h2.2V21h3V11.5h2.3l.4-3H14z"></path></svg></a>
+      </div>
+    </div>
+  </div>
+  <p class="ft-copy"><span>© 2026 Vietnamese Community Bridge Society of Edmonton</span>. <span>All rights reserved.</span></p>
+</footer>
+
+<div id="nlh-sticky" style="position:sticky;bottom:0;z-index:40;grid-template-columns:1fr 1fr 1fr;background:var(--surface);border-top:1px solid var(--border);box-shadow:var(--sh-sticky)">
+  <a href="./../contact/Contact.dc.html#form" style="min-height:var(--tap-min);display:flex;align-items:center;justify-content:center;padding:var(--s-4) var(--s-2);color:var(--fg);font-weight:var(--w-semibold);text-decoration:none">Message</a>
+  <a href="tel:+17805550142" style="min-height:var(--tap-min);display:flex;align-items:center;justify-content:center;padding:var(--s-4) var(--s-2);color:var(--fg);font-weight:var(--w-semibold);text-decoration:none;border-left:1px solid var(--border)">Call</a>
+  <a href="./../contact/Contact.dc.html#form" style="min-height:var(--tap-min);display:flex;align-items:center;justify-content:center;padding:var(--s-4) var(--s-2);background:var(--sky-600);color:#fff;font-weight:var(--w-semibold);text-decoration:none">Visit us</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:900},&quot;accHoverDelay&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:30,&quot;min&quot;:0,&quot;max&quot;:500,&quot;step&quot;:10,&quot;unit&quot;:&quot;ms&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Accordion timing&quot;},&quot;accDuration&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:600,&quot;min&quot;:200,&quot;max&quot;:1600,&quot;step&quot;:50,&quot;unit&quot;:&quot;ms&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Accordion timing&quot;},&quot;accEase&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;cubic-bezier(.65,0,.35,1)&quot;,&quot;options&quot;:[&quot;cubic-bezier(.65,0,.35,1)&quot;,&quot;cubic-bezier(.83,0,.17,1)&quot;,&quot;cubic-bezier(.4,0,.2,1)&quot;,&quot;cubic-bezier(.22,1,.36,1)&quot;,&quot;cubic-bezier(.34,1.4,.64,1)&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Accordion timing&quot;}}">
+class Component extends DCLogic {
+  VIDEO = '../../assets/video/site-flyover.mp4';
+
+  state = { menuOpen: 'false', cfI: 2 };
+  hero = React.createRef();
+  acc = React.createRef();
+
+  vid = React.createRef();
+
+  _keepPlaying = () => {
+    const v = this.vid.current;
+    if(!v || !v.src || this._vidOff) return;
+    v.muted = true;
+    if(v.paused || v.ended){
+      if(v.ended) { try { v.currentTime = 0; } catch(e){} }
+      const p = v.play();
+      if(p && p.catch) p.catch(() => {});
+    }
+  };
+
+  mountVideo(){
+    const v = this.vid.current;
+    if(!v) return;
+    v.muted = true; v.defaultMuted = true; v.volume = 0;
+    v.loop = true; v.playsInline = true; v.autoplay = true;
+    v.setAttribute('muted', '');
+    v.addEventListener('error', () => { this._vidFailed = true; v.removeAttribute('src'); v.load(); });
+    v.addEventListener('ended', this._keepPlaying);
+    v.addEventListener('pause', this._keepPlaying);
+    v.addEventListener('stalled', this._keepPlaying);
+    v.addEventListener('loadeddata', this._keepPlaying);
+    // The clip is ~11 MB: only fetch it when the section is about to scroll into view,
+    // and pause it while it is off-screen (the poster shows until then).
+    const start = () => {
+      if(this._vidFailed) return;
+      if(!v.getAttribute('src')) v.src = this.VIDEO;
+      this._keepPlaying();
+    };
+    if('IntersectionObserver' in window){
+      this._vidOff = true;
+      this._vidIO = new IntersectionObserver(entries => {
+        this._vidOff = !entries[entries.length - 1].isIntersecting;
+        if(this._vidOff) v.pause(); else start();
+      }, { rootMargin: '400px 0px' });
+      this._vidIO.observe(v);
+    } else start();
+    this._vidTimer = setInterval(this._keepPlaying, 1500);
+    document.addEventListener('visibilitychange', this._keepPlaying);
+    window.addEventListener('pageshow', this._keepPlaying);
+    window.addEventListener('focus', this._keepPlaying);
+  }
+
+  cfGo = (d) => this.setState(st => ({ cfI: st.cfI + d }));
+
+  paintAcc(){
+    const el = this.acc.current;
+    if(!el) return;
+    el.style.setProperty('--acc-dur', (this.props.accDuration ?? 600) + 'ms');
+    el.style.setProperty('--acc-hold', (this.props.accHoverDelay ?? 30) + 'ms');
+    el.style.setProperty('--acc-ease', this.props.accEase ?? 'cubic-bezier(.65,0,.35,1)');
+  }
+
+  componentDidMount(){
+    this.paintAcc();
+    this.mountVideo();
+    document.addEventListener('keydown', this._onKey);
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+    this.onScroll = () => {
+      if(this.raf) return;
+      this.raf = requestAnimationFrame(() => {
+        this.raf = null;
+        const el = this.hero.current;
+        if(!el) return;
+        const y = Math.min(window.scrollY, el.offsetHeight);
+        el.style.setProperty('--nlh-py', (y * -0.11).toFixed(1) + 'px');
+      });
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    this.onScroll();
+
+    const scan = () => {
+      document.querySelectorAll('[data-reveal]:not([data-in])').forEach(n => {
+        const r = n.getBoundingClientRect();
+        if(r.bottom <= 0 || r.top < (window.innerHeight || 0) * 0.94) n.dataset.in = '1';
+      });
+      const about = document.getElementById('about');
+      if(about){
+        const r = about.getBoundingClientRect(), h = window.innerHeight || 0;
+        about.dataset.split = (r.top < h * 0.78 && r.bottom > h * 0.12) ? '1' : '0';
+      }
+    };
+    scan();
+    const rescan = setInterval(scan, 300);
+    window.addEventListener('scroll', scan, { passive: true });
+    (this.teardowns = this.teardowns || []).push(() => {
+      clearInterval(rescan);
+      window.removeEventListener('scroll', scan);
+    });
+  }
+  componentWillUnmount(){
+    document.removeEventListener('keydown', this._onKey);
+    document.removeEventListener('visibilitychange', this._keepPlaying);
+    window.removeEventListener('pageshow', this._keepPlaying);
+    window.removeEventListener('focus', this._keepPlaying);
+    if(this._vidTimer) clearInterval(this._vidTimer);
+    if(this._vidIO) this._vidIO.disconnect();
+    window.removeEventListener('scroll', this._onScroll);
+    window.removeEventListener('scroll', this.onScroll);
+    if(this.teardowns && this.teardowns.length) this.teardowns.shift()();
+    if(this.raf) cancelAnimationFrame(this.raf);
+  }
+
+  componentDidUpdate(){ this.paintAcc(); }
+
+  toggleMenu = () => this.setState(s => {
+    return { menuOpen: s.menuOpen === 'true' ? 'false' : 'true' };
+  });
+  closeMenu = () => this.setState({ menuOpen: 'false' });
+  _onKey = (e) => {
+    if(this.cfHot && !e.defaultPrevented && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')){ e.preventDefault(); this.cfGo(e.key === 'ArrowRight' ? 1 : -1); return; }
+    if (e.key !== 'Escape') return; if (this.state.menuOpen === 'true') this.closeMenu(); };
+  _onScroll = () => { if (this.state.menuOpen === 'true') this.closeMenu(); };
+
+  renderVals(){
+    // each card's offset from the active one, wrapped to -2..2
+    const act = ((this.state.cfI % 5) + 5) % 5, cfp = {}, cfj = {};
+    for(let i = 0; i < 5; i++){
+      let d = i - act; if(d > 2) d -= 5; if(d < -2) d += 5;
+      cfp['p' + i] = String(d);
+      cfj['p' + i] = () => { if(this.cfDrag){ this.cfDrag = false; return; } if(d) this.cfGo(d); };
+    }
+    return {
+      accRef: this.acc,
+      menuOpen: this.state.menuOpen,
+      toggleMenu: this.toggleMenu,
+      closeMenu: this.closeMenu,
+      heroRef: this.hero,
+      cfCount: (act + 1) + ' / 5',
+      cfj,
+      vidRef: this.vid,
+      cfPrev: () => this.cfGo(-1),
+      cfNext: () => this.cfGo(1),
+      cfKey: (e) => { if(e.key === 'ArrowLeft'){ e.preventDefault(); this.cfGo(-1); } if(e.key === 'ArrowRight'){ e.preventDefault(); this.cfGo(1); } },
+      cfEnter: () => { this.cfHot = true; },
+      cfLeave: () => { this.cfHot = false; },
+      cfDown: (e) => { this.cfX = e.clientX; this.cfDrag = false; },
+      cfUp: (e) => { if(this.cfX == null) return; const dx = e.clientX - this.cfX; this.cfX = null; if(Math.abs(dx) > 40){ this.cfDrag = true; this.cfGo(dx < 0 ? 1 : -1); } },
+      cfp
+    };
+  }
+}
+</script>
+</body>
+</html>

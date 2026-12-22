@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vietnamese Bridge Edmonton — local preview</title>
+<style>
+  :root{
+    --bg:#f7f9fb; --surface:#fff; --ink:#0b1a26; --muted:#5b6b78;
+    --line:#dce3e9; --sky:#0d6c96; --sky-dark:#0a5273;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    display:flex;align-items:center;justify-content:center;min-height:100vh;padding:2rem}
+  main{width:100%;max-width:640px}
+  .eyebrow{margin:0 0 .6rem;font-size:.72rem;font-weight:600;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--sky)}
+  h1{margin:0;font-size:1.7rem;line-height:1.25;letter-spacing:-.01em}
+  .sub{margin:.6rem 0 2rem;color:var(--muted);font-size:.95rem}
+  ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+  a.card{display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    padding:1rem 1.15rem;background:var(--surface);border:1px solid var(--line);
+    border-radius:14px;text-decoration:none;color:inherit;
+    transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease}
+  a.card:hover{border-color:var(--sky);transform:translateY(-2px);
+    box-shadow:0 6px 20px rgba(11,26,38,.08)}
+  .name{font-weight:600}
+  .path{font-size:.78rem;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  .arrow{color:var(--sky);flex:0 0 auto}
+  footer{margin-top:1.75rem;font-size:.8rem;color:var(--muted);line-height:1.7}
+  code{background:#eef2f5;padding:.1rem .35rem;border-radius:5px;font-size:.9em}
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#0b1a26;--surface:#12242f;--ink:#eef4f8;--muted:#93a5b2;
+      --line:#223b49;--sky:#5cc0ea}
+    code{background:#1b3040}
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Local preview</p>
+  <h1>Vietnamese Bridge Edmonton</h1>
+  <p class="sub">Five live pages. Click one to open it.</p>
+  <ul>
+    <li><a class="card" href="templates/home/Home.dc.html"><span><span class="name">Home</span><br><span class="path">templates/home/Home.dc.html</span></span><span class="arrow">&rarr;</span></a></li>
+    <li><a class="card" href="templates/about/About.dc.html"><span><span class="name">About</span><br><span class="path">templates/about/About.dc.html</span></span><span class="arrow">&rarr;</span></a></li>
+    <li><a class="card" href="templates/gallery/Gallery.dc.html"><span><span class="name">Gallery</span><br><span class="path">templates/gallery/Gallery.dc.html</span></span><span class="arrow">&rarr;</span></a></li>
+    <li><a class="card" href="templates/events/Events.dc.html"><span><span class="name">Events</span><br><span class="path">templates/events/Events.dc.html</span></span><span class="arrow">&rarr;</span></a></li>
+    <li><a class="card" href="templates/contact/Contact.dc.html"><span><span class="name">Contact</span><br><span class="path">templates/contact/Contact.dc.html</span></span><span class="arrow">&rarr;</span></a></li>
+  </ul>
+  <footer>
+    Pages must be served over <code>http://</code> &mdash; opening a <code>.dc.html</code> file
+    directly from disk gives a blank page. Needs an internet connection on first load
+    (React and Babel come from a CDN).
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,16 @@
+:root{
+  --s-1:.25rem;  /* 4  icon↔label */
+  --s-2:.5rem;   /* 8  badge padding */
+  --s-3:.75rem;  /* 12 list rows */
+  --s-4:1rem;    /* 16 button padding, tight grid gap */
+  --s-5:1.5rem;  /* 24 tight card padding */
+  --s-6:2rem;    /* 32 card padding, card gap */
+  --s-7:3rem;    /* 48 blocks within a section */
+  --s-8:4rem;    /* 64 section padding, mobile */
+  --s-9:6rem;    /* 96 section padding, tablet */
+  --s-10:8rem;   /* 128 section padding, desktop */
+  --s-11:12rem;  /* 192 between major chapters */
+  /* v2.0: sections breathe harder. Whitespace is the second signature after the arc. */
+  --section-y:clamp(var(--s-9),11vw,var(--s-11)); /* @kind spacing */
+  --section-y-tight:clamp(var(--s-8),7vw,var(--s-9)); /* @kind spacing */
+}

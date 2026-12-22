@@ -1,0 +1,1 @@
+Shows all sixteen icons, their meaning and their source. Icons take the text colour. Use 20 to 24 px in controls. An icon that acts alone needs an `aria-label`; an icon beside a word takes `aria-hidden="true"`. Do not add an icon that only decorates.

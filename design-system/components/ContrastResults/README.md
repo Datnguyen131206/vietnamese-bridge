@@ -1,0 +1,1 @@
+Lists the main colour pairs with their measured WCAG 2 ratio and result. Five pairs fail and the Accessibility section gives the replacement for each. Failing samples are shown as they are on purpose.

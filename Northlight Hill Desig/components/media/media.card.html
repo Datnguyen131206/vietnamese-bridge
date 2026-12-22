@@ -1,0 +1,23 @@
+<!-- @dsCard group="Components" viewport="700x420" name="Media" subtitle="Ratio-locked photo frames, credited figure, gallery, weather slider" -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<style>body{margin:0;padding:22px;background:var(--bg);font-family:var(--font-body)}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.col{display:flex;flex-direction:column;gap:14px}.lbl{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-subtle);margin:0 0 8px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.dark{background:var(--bg-dark);padding:18px;border-radius:20px}</style></head><body><div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const {Photo, ImageWithCredit, GalleryGrid, ComparisonSlider} = window.NorthlightHillDesignSystem_507c24;
+function Demo(){return <div className="grid2">
+<div className="col">
+<ComparisonSlider/>
+<div className="row" style={{gap:10}}>
+<div style={{flex:1}}><Photo ratio="square" label="1:1"/></div>
+<div style={{flex:1}}><Photo ratio="portrait" label="4:5"/></div>
+<div style={{flex:1}}><Photo ratio="tall" label="2:3"/></div></div>
+</div>
+<div className="col">
+<ImageWithCredit ratio="wide" caption="July, 180 guests, ceremony outdoors" credits={[{role:'Photo',name:'Rae Chen'},{role:'Florals',name:'Field & Fern'}]}/>
+<GalleryGrid columns={4} items={[{label:'01'},{label:'02'},{label:'03'},{label:'04'}]}/>
+</div></div>;}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script></body></html>

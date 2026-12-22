@@ -1,0 +1,18 @@
+:root{
+  /* Three tiers, one law, no hardcoded radii anywhere.
+     INTERACTIVE → pill · CONTAINER → card · STRUCTURAL → flat.
+     v2.0 adds a fourth, narrow tier: ARC — a sweeping asymmetric edge that only
+     ever masks a PHOTOGRAPH, never a text container. */
+  --r-pill:999px;  /* button, chip, input, select, tag, icon disc, burger, badge */
+  --r-card:20px;   /* card, bento, plate, gridded image, map, callout, hint */
+  --r-flat:0px; /* @kind radius */     /* hero, full-bleed band, data table */
+  --r-grip:2px;    /* documented exception: comparison-slider handle only */
+
+  /* ARC — photographs only. Direction names the side the sweep bites into. */
+  --r-hero-arc:34% 0 0 34% / 46% 0 0 54%; /* @kind radius */
+  --r-arc-left:38% 0 0 38% / 50% 0 0 50%; /* @kind radius */
+  --r-arc-right:0 38% 38% 0 / 0 50% 50% 0; /* @kind radius */
+  --r-arc-top:22% 22% 0 0 / 34% 34% 0 0; /* @kind radius */
+  --r-arc-soft:14rem 20px 20px 20px; /* @kind radius */  /* one corner swept, rest container */
+  --r-arc-leaf:16rem 20px 16rem 20px; /* @kind radius */ /* two opposite corners swept */
+}

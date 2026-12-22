@@ -1,0 +1,14 @@
+:root{
+  --d-fast:140ms; /* @kind other */  /* hover colour, focus ring */
+  --d-base:240ms; /* @kind other */  /* card lift, accordion */
+  --d-slow:420ms; /* @kind other */  /* modal, lightbox, image change */
+  --e-out:cubic-bezier(.22,.61,.36,1); /* @kind other */
+  --e-in-out:cubic-bezier(.66,0,.34,1); /* @kind other */
+  --e-arc:cubic-bezier(.16,.84,.44,1); /* @kind other */ /* long sweeps: arc reveal, float settle */
+  --lift:translateY(-3px); /* @kind other */
+  --badge-nudge:translateX(3px); /* @kind other */  /* trailing disc on button hover */
+  --disc-grow:scale(1.06); /* @kind other */
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}

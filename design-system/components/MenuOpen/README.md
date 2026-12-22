@@ -1,0 +1,1 @@
+The full page list, opened by the Menu button at every size. Close it with the button, by choosing a page, by scrolling or with Escape. Keep it to the five pages. Over a light page the scrim gives about 5:1 at the screen edge and fades to the left, so keep links right-aligned.

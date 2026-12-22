@@ -1,0 +1,1 @@
+Shows how photographs are cropped, rounded and darkened. Use real photographs of this community and this land. Never put text on a photograph without a scrim of at least 62% behind it. The percentages are measured against a pure white photograph, the worst case.

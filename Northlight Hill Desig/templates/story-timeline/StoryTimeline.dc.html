@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Story Timeline (PDF)" description="Printable landscape timeline — year rail, big year, photo and caption, one page per year." -->
+<helmet>
+<script src="./ds-base.js"></script>
+<script src="./image-slot.js"></script>
+<script src="./doc-page.js"></script>
+<style>doc-page:not(:defined){visibility:hidden}[data-tl-photo]{filter:grayscale(1) contrast(1.04)}</style>
+</helmet>
+<doc-page size="letter" orientation="landscape" ref="{{ pageRef }}">
+<section class="page" style="box-sizing:border-box;padding:0.85in 0.8in 0.7in;background:var(--n-50);color:var(--fg);display:grid;grid-template-columns:1fr 4.1in;gap:0.5in;align-items:center;font-family:var(--font-body)">
+  <div>
+    <p style="margin:0;font-family:var(--font-mono);font-size:9pt;letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--fg-muted)">Vietnamese Community Bridge Society of Edmonton</p>
+    <h1 style="margin:0.2in 0 0;font-family:var(--font-display);font-size:52pt;line-height:.98;letter-spacing:-.025em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">Fifteen Acres</h1>
+    <p style="margin:0.2in 0 0;max-width:4.4in;font-size:12.5pt;line-height:1.55;color:var(--fg-muted);text-wrap:pretty">Our story so far — from a place to hold one outdoor service, to a property anyone can book.</p>
+    <p style="margin:0.34in 0 0;padding-top:0.16in;border-top:1px solid var(--border);max-width:4.4in;font-size:9.5pt;line-height:1.5;color:var(--fg-muted)">The land is still being built. Anything we publish about a first season is an estimate until the ground is finished and measured.</p>
+  </div>
+  <div data-tl-photo="" style="aspect-ratio:1/1;overflow:hidden"><image-slot id="pdf-cover" fit="cover" radius="2" placeholder="The land as it looks today — open field, fence line, sky"></image-slot></div>
+</section>
+<section class="page" style="box-sizing:border-box;padding:0.8in 0.8in 0.7in;background:var(--n-50);color:var(--fg);display:grid;grid-template-columns:0.7in 1fr 4.1in;gap:0 0.45in;align-items:center;font-family:var(--font-body)">
+  <nav style="display:grid;gap:0.11in;align-self:center;font-size:11pt;line-height:1">
+    <p style="margin:0;font-weight:var(--w-semibold);color:var(--fg)">2020</p>
+    <p style="margin:0;color:var(--fg-muted)">2024</p>
+    <p style="margin:0;color:var(--fg-muted)">2025</p>
+    <p style="margin:0;color:var(--fg-muted)">2026</p>
+  </nav>
+  <div>
+    <h2 style="margin:0;max-width:4.2in;font-family:var(--font-display);font-size:30pt;line-height:1.06;letter-spacing:-.022em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);text-wrap:balance">The search begins.</h2>
+    <p style="margin:0.22in 0 0;font-family:var(--font-display);font-size:64pt;line-height:.9;letter-spacing:-.032em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">2020</p>
+  </div>
+  <figure style="margin:0">
+    <div data-tl-photo="" style="aspect-ratio:1/1;overflow:hidden"><image-slot id="pdf-2020" src="../../uploads/IMG_9370.webp" fit="cover" radius="2" placeholder="The group early on — a church gathering, or the first drives out looking at land"></image-slot></div>
+    <figcaption style="margin-top:0.16in;font-size:10.5pt;line-height:1.55;color:var(--fg-muted);text-wrap:pretty">A few families wanted somewhere to hold an outdoor service and a music night in summer — without renting a hall and packing it down by ten.</figcaption>
+  </figure>
+</section>
+<section class="page" style="box-sizing:border-box;padding:0.8in 0.8in 0.7in;background:var(--n-50);color:var(--fg);display:grid;grid-template-columns:0.7in 1fr 4.1in;gap:0 0.45in;align-items:center;font-family:var(--font-body)">
+  <nav style="display:grid;gap:0.11in;align-self:center;font-size:11pt;line-height:1">
+    <p style="margin:0;color:var(--fg-muted)">2020</p>
+    <p style="margin:0;font-weight:var(--w-semibold);color:var(--fg)">2024</p>
+    <p style="margin:0;color:var(--fg-muted)">2025</p>
+    <p style="margin:0;color:var(--fg-muted)">2026</p>
+  </nav>
+  <div>
+    <h2 style="margin:0;max-width:4.2in;font-family:var(--font-display);font-size:30pt;line-height:1.06;letter-spacing:-.022em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);text-wrap:balance">The land, and starting from zero.</h2>
+    <p style="margin:0.22in 0 0;font-family:var(--font-display);font-size:64pt;line-height:.9;letter-spacing:-.032em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">2024</p>
+  </div>
+  <figure style="margin:0">
+    <div data-tl-photo="" style="aspect-ratio:1/1;overflow:hidden"><image-slot id="pdf-2024" src="../../uploads/IMG_2537.webp" fit="cover" radius="2" placeholder="The land the day you found it, or the house mid-renovation"></image-slot></div>
+    <figcaption style="margin-top:0.16in;font-size:10.5pt;line-height:1.55;color:var(--fg-muted);text-wrap:pretty">Four years of looking ended at fifteen acres in Sturgeon County — a house at the front, a long open field behind it. The house needed everything, so we began the work ourselves: weekends at first, then most of the year.</figcaption>
+  </figure>
+</section>
+<section class="page" style="box-sizing:border-box;padding:0.8in 0.8in 0.7in;background:var(--n-50);color:var(--fg);display:grid;grid-template-columns:0.7in 1fr 4.1in;gap:0 0.45in;align-items:center;font-family:var(--font-body)">
+  <nav style="display:grid;gap:0.11in;align-self:center;font-size:11pt;line-height:1">
+    <p style="margin:0;color:var(--fg-muted)">2020</p>
+    <p style="margin:0;color:var(--fg-muted)">2024</p>
+    <p style="margin:0;font-weight:var(--w-semibold);color:var(--fg)">2025</p>
+    <p style="margin:0;color:var(--fg-muted)">2026</p>
+  </nav>
+  <div>
+    <h2 style="margin:0;max-width:4.2in;font-family:var(--font-display);font-size:30pt;line-height:1.06;letter-spacing:-.022em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);text-wrap:balance">A plan bigger than us.</h2>
+    <p style="margin:0.22in 0 0;font-family:var(--font-display);font-size:64pt;line-height:.9;letter-spacing:-.032em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">2025</p>
+  </div>
+  <figure style="margin:0">
+    <div data-tl-photo="" style="aspect-ratio:1/1;overflow:hidden"><image-slot id="pdf-2025" src="../../uploads/hinh%20team%20farmhouse-87a82774.webp" fit="cover" radius="2" placeholder="The team on site or around a table, plans out, talking it through"></image-slot></div>
+    <figcaption style="margin-top:0.16in;font-size:10.5pt;line-height:1.55;color:var(--fg-muted);text-wrap:pretty">Sitting with the team, the plan outgrew our own calendar: open the land to anyone who needs a place to gather — music nights, shared meals, community days.</figcaption>
+  </figure>
+</section>
+<section class="page" style="box-sizing:border-box;padding:0.8in 0.8in 0.7in;background:var(--n-50);color:var(--fg);display:grid;grid-template-columns:0.7in 1fr 4.1in;gap:0 0.45in;align-items:center;font-family:var(--font-body)">
+  <nav style="display:grid;gap:0.11in;align-self:center;font-size:11pt;line-height:1">
+    <p style="margin:0;color:var(--fg-muted)">2020</p>
+    <p style="margin:0;color:var(--fg-muted)">2024</p>
+    <p style="margin:0;color:var(--fg-muted)">2025</p>
+    <p style="margin:0;font-weight:var(--w-semibold);color:var(--fg)">2026</p>
+  </nav>
+  <div>
+    <h2 style="margin:0;max-width:4.2in;font-family:var(--font-display);font-size:30pt;line-height:1.06;letter-spacing:-.022em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);text-wrap:balance">Making the ground ready.</h2>
+    <p style="margin:0.22in 0 0;font-family:var(--font-display);font-size:64pt;line-height:.9;letter-spacing:-.032em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display)">2026</p>
+  </div>
+  <figure style="margin:0">
+    <div data-tl-photo="" style="aspect-ratio:1/1;overflow:hidden"><image-slot id="pdf-2026" src="../../uploads/IMG_9366.webp" fit="cover" radius="2" placeholder="Current work on the grounds — landscaping, clearing, the field taking shape"></image-slot></div>
+    <figcaption style="margin-top:0.16in;font-size:10.5pt;line-height:1.55;color:var(--fg-muted);text-wrap:pretty">Landscaping, access, services — the season-one list. This is where the timeline stops, because the work does. The next photo hasn't been taken yet.</figcaption>
+  </figure>
+</section>
+<section class="page" style="box-sizing:border-box;padding:0.9in 0.8in 0.7in;background:var(--bg-darkest);color:var(--fg-on-dark);display:flex;flex-direction:column;font-family:var(--font-body)">
+  <p style="margin:0;font-family:var(--font-mono);font-size:9pt;letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--sky-300)">What's next</p>
+  <h2 style="margin:0.2in 0 0;max-width:7in;font-family:var(--font-display);font-size:40pt;line-height:1.04;letter-spacing:-.025em;font-weight:var(--w-h2);font-variation-settings:var(--vf-display);color:var(--fg-on-dark);text-wrap:balance">Come and stand on it.</h2>
+  <p style="margin:0.22in 0 0;max-width:5in;font-size:12pt;line-height:1.6;color:var(--fg-on-dark-muted);text-wrap:pretty">The first season isn't open for booking yet, but the gate opens for a walk-through any week. Tell us what you're planning and we'll set a time.</p>
+  <div style="flex:1;min-height:0"></div>
+  <div style="padding-top:0.2in;border-top:1px solid var(--border-on-dark);display:flex;flex-wrap:wrap;gap:0.1in 0.4in;justify-content:space-between;align-items:baseline">
+    <p style="margin:0;font-size:11pt;line-height:1.6;color:var(--fg-on-dark)">hello@vbedmonton.ca<br>#4 24311 Twp Rd 552, Sturgeon County, AB</p>
+    <p style="margin:0;font-family:var(--font-mono);font-size:8.5pt;letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--sky-300)">Vietnamese Community Bridge Society of Edmonton</p>
+  </div>
+</section>
+</doc-page>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  pageRef = React.createRef();
+  componentDidMount() { this._kick(); }
+  componentDidUpdate() { this._kick(); }
+  componentWillUnmount() { if (this._timers) this._timers.forEach(clearTimeout); }
+  // doc-page decides flowing vs. paginated from its direct .page children.
+  // Under the DC runtime those children mount after the element upgrades,
+  // so nudge it to re-measure once React has committed them.
+  _kick() {
+    const el = this.pageRef.current;
+    if (!el) return;
+    const run = () => { if (typeof el._measure === 'function' && el._sheet) el._measure(); };
+    run();
+    requestAnimationFrame(run);
+    this._timers = [setTimeout(run, 120), setTimeout(run, 600)];
+  }
+  renderVals() { return { pageRef: this.pageRef }; }
+}
+</script>
+</body>
+</html>
