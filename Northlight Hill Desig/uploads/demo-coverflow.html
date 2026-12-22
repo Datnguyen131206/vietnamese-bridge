@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coverflow Carousel — Farmhouse</title>
+<style>
+  :root {
+    --bg: #0e1113;
+    --bg-soft: #161a1d;
+    --fg: #f2efe9;
+    --fg-dim: #9aa3a8;
+    --line: rgba(242, 239, 233, .14);
+    --accent: #d9b26a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 56px 20px 80px; }
+
+  header { text-align: center; margin-bottom: 40px; }
+  .eyebrow {
+    font-size: 12px; letter-spacing: .18em; text-transform: uppercase;
+    color: var(--accent); margin: 0 0 12px;
+  }
+  h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.15; margin: 0 0 12px; font-weight: 600; }
+  .lede { color: var(--fg-dim); margin: 0 auto; max-width: 56ch; }
+
+  /* Container BẮT BUỘC có chiều cao xác định — thẻ định vị absolute.
+     Chiều cao dưới đây là giá trị nền cho lúc chưa có JS; script sẽ đặt lại
+     theo breakpoint để khỏi dư khoảng trống dọc. */
+  .coverflow {
+    height: 460px;
+    margin: 0 0 20px;
+  }
+  @media (max-width: 900px) { .coverflow { height: 360px; } }
+  @media (max-width: 560px) { .coverflow { height: 210px; } }
+
+  .bar {
+    display: flex; flex-wrap: wrap; gap: 10px;
+    align-items: center; justify-content: center;
+    padding-top: 8px;
+  }
+  button {
+    font: inherit; font-size: 14px;
+    color: var(--fg); background: var(--bg-soft);
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 9px 18px; cursor: pointer;
+  }
+  button:hover { border-color: var(--accent); color: var(--accent); }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #1a1408; }
+
+  .hint { text-align: center; color: var(--fg-dim); font-size: 14px; margin: 18px 0 0; }
+  .hint kbd {
+    font: inherit; font-size: 12px; background: var(--bg-soft);
+    border: 1px solid var(--line); border-radius: 5px; padding: 2px 7px;
+  }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line);
+           color: var(--fg-dim); font-size: 14px; text-align: center; }
+  code { background: var(--bg-soft); border: 1px solid var(--line);
+         border-radius: 5px; padding: 1px 6px; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Component demo</p>
+    <h1>Coverflow Carousel</h1>
+    <p class="lede">
+      Ảnh giữa lớn, hai bên là các thanh dẹt, cuộn vòng vô tận.
+      Ảnh thật từ thư mục <code>converted-media</code> của Farmhouse.
+    </p>
+  </header>
+
+  <!-- Ảnh viết thẳng trong HTML → không có JS vẫn xem được. -->
+  <div class="coverflow"
+       data-coverflow
+       data-active-width="720"
+       data-active-height="440"
+       data-rest-width="180"
+       data-rest-height="300"
+       data-gap="26"
+       data-radius="3"
+       data-arrow-background="rgba(14,17,19,.72)"
+       data-arrow-color="#f2efe9"
+       data-arrow-size="52"
+       data-duration="0.42"
+       data-dwell="1.6">
+    <img src="../../converted-media/converted/images/cuc-quang.jpeg" alt="Cực quang xanh đỏ trên mái nhà farmhouse giữa đêm">
+    <img src="../../converted-media/converted/images/IMG_4767.webp" alt="Cầu vồng đổ xuống cánh đồng, cây lớn bên phải lúc hoàng hôn">
+    <img src="../../converted-media/converted/images/binh-minh.webp" alt="Bình minh trải rộng trên đồng cỏ, ảnh panorama">
+    <img src="../../converted-media/converted/images/cau-vong.webp" alt="Cầu vồng và mây hồng phía sau cối xay gió đỏ">
+    <img src="../../converted-media/converted/images/tuyet.webp" alt="Hoàng hôn cam rực trên cánh đồng tuyết mùa đông">
+  </div>
+
+  <div class="bar">
+    <button id="prev" type="button">← Trước</button>
+    <button id="autoplay" type="button" aria-pressed="false">Autoplay: tắt</button>
+    <button id="next" type="button">Sau →</button>
+  </div>
+
+  <p class="hint">
+    Bấm vào thanh hai bên để nhảy tới ảnh đó · <kbd>←</kbd> <kbd>→</kbd> khi con trỏ ở trong vùng · vuốt ngang trên mobile.
+    <br>Bật autoplay sẽ tắt click-để-nhảy — lúc đó chỉ còn mũi tên.
+  </p>
+
+  <footer>
+    Component: <code>assets/coverflow-carousel.js</code> (bản vanilla, không phụ thuộc gì).
+    Nguồn: Originkit <code>coverflowcarousel</code>.
+  </footer>
+
+</div>
+
+<script src="../../assets/coverflow-carousel.js"></script>
+<script>
+  (function () {
+    var el = document.querySelector("[data-coverflow]");
+
+    // Gom ảnh TRƯỚC lần init đầu — init() xoá sạch innerHTML của container.
+    var images = [].map.call(el.querySelectorAll("img"), function (img) {
+      return { src: img.getAttribute("src"), alt: img.getAttribute("alt") || "" };
+    });
+
+    var shared = {
+      images: images,
+      radius: 3,
+      arrowBackground: "rgba(14,17,19,.72)",
+      arrowColor: "#f2efe9",
+      duration: 0.42, dwell: 1.6
+    };
+
+    // `fit` chỉ đảm bảo thẻ active + 1 thanh mỗi bên vừa khung. Trên màn hẹp
+    // mà vẫn giữ số đo desktop thì scale tụt rất sâu → thẻ giữa bé tí và thừa
+    // khoảng trống dọc. Nên đổi hẳn số đo theo breakpoint.
+    var SIZES = [
+      { max: 560,  activeWidth: 300, activeHeight: 200, restWidth: 40,  restHeight: 110, gap: 10, arrowSize: 38, height: 210 },
+      { max: 900,  activeWidth: 560, activeHeight: 360, restWidth: 130, restHeight: 230, gap: 20, arrowSize: 46, height: 380 },
+      { max: 1e9,  activeWidth: 720, activeHeight: 440, restWidth: 180, restHeight: 300, gap: 26, arrowSize: 52, height: 460 }
+    ];
+    function pickSize() {
+      for (var i = 0; i < SIZES.length; i++) {
+        if (window.innerWidth <= SIZES[i].max) return SIZES[i];
+      }
+      return SIZES[SIZES.length - 1];
+    }
+
+    var carousel = null;
+    var playing = false;
+    var sizeUsed = null;
+
+    function mount(startIndex) {
+      if (carousel) carousel.destroy();
+      sizeUsed = pickSize();
+      el.style.height = sizeUsed.height + "px";
+      // Component tự đặt min-height 240px nếu container chưa có → ghi đè,
+      // nếu không khung mobile sẽ cao hơn ảnh và thừa khoảng trống.
+      el.style.minHeight = sizeUsed.height + "px";
+      var opts = {};
+      for (var k in shared) opts[k] = shared[k];
+      opts.activeWidth = sizeUsed.activeWidth;
+      opts.activeHeight = sizeUsed.activeHeight;
+      opts.restWidth = sizeUsed.restWidth;
+      opts.restHeight = sizeUsed.restHeight;
+      opts.gap = sizeUsed.gap;
+      opts.arrowSize = sizeUsed.arrowSize;
+      opts.autoplay = playing;
+      carousel = CoverflowCarousel.init(el, opts);
+      if (startIndex) carousel.goTo(startIndex);
+    }
+
+    mount(0);
+
+    // Chỉ dựng lại khi ĐỔI breakpoint — resize thường đã có `fit` lo.
+    var resizeTimer = null;
+    window.addEventListener("resize", function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        if (pickSize() !== sizeUsed) mount(carousel.index);
+      }, 150);
+    });
+
+    var toggle = document.getElementById("autoplay");
+    toggle.addEventListener("click", function () {
+      playing = !playing;
+      toggle.setAttribute("aria-pressed", String(playing));
+      toggle.textContent = "Autoplay: " + (playing ? "bật" : "tắt");
+      mount(carousel.index);
+    });
+
+    document.getElementById("prev").addEventListener("click", function () { carousel.prev(); });
+    document.getElementById("next").addEventListener("click", function () { carousel.next(); });
+  })();
+</script>
+</body>
+</html>
