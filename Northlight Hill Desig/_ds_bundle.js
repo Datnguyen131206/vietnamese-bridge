@@ -336,7 +336,7 @@ function Wordmark({
   onDark = false,
   size = 13,
   sub,
-  children = 'VIETNAMESE BRIDGE EDMONTON',
+  children = 'BRIDGING GROUNDS SOCIETY',
   style,
   ...rest
 }) {
@@ -2081,7 +2081,7 @@ try { (() => {
 /** Us-versus-them sales table. Our column is washed sky-100. */
 function ComparisonTable({
   rows = [],
-  columns = ['Vietnamese Bridge Edmonton', 'Banquet hall', 'Out-of-town venue'],
+  columns = ['Bridging Grounds Society', 'Banquet hall', 'Out-of-town venue'],
   ourIndex = 0,
   style
 }) {
@@ -3242,7 +3242,7 @@ const AR = {
 
 /**
  * Ratio-locked image frame — the site's main CLS defence. With no `src` it
- * renders a labelled reservation block; Vietnamese Bridge Edmonton ships only real photos
+ * renders a labelled reservation block; Bridging Grounds Society ships only real photos
  * of the property, so the placeholder is a build-time state, never a shipped one.
  */
 function Photo({
@@ -3663,7 +3663,7 @@ const COLS = [{
   items: ['Home', 'Weddings', 'Camping', 'Community', 'About', 'Contact']
 }, {
   title: 'Visit',
-  items: ['Vietnamese Community Bridge Society of Edmonton', '#4 24311 Twp Rd 552', 'Sturgeon County, AB', 'Site visits by appointment']
+  items: ['Bridging Grounds Society', '#4 24311 Twp Rd 552', 'Sturgeon County, AB', 'Site visits by appointment']
 }, {
   title: 'Good to Know',
   items: ['Booking & Deposits', 'Cancellation & Weather', 'Accessibility', 'Privacy', 'FAQ']
@@ -3754,7 +3754,7 @@ function Footer({
       fontSize: 'var(--t-body-sm)',
       color: 'var(--fg-on-dark-muted)'
     }
-  }, '\u00a9 2026 Vietnamese Community Bridge Society of Edmonton \u00b7 Treaty 6 Territory')));
+  }, '\u00a9 2026 Bridging Grounds Society \u00b7 Treaty 6 Territory')));
 }
 Object.assign(__ds_scope, { Footer });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/Footer.jsx", error: String((e && e.message) || e) }); }

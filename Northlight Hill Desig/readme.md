@@ -1,6 +1,6 @@
-# Vietnamese Bridge Edmonton — Design System
+# Bridging Grounds Society — Design System
 
-**Vietnamese Bridge Edmonton** is a hilltop event venue on Township Road 552 in Sturgeon County, twenty-two
+**Bridging Grounds Society** is a hilltop event venue on Township Road 552 in Sturgeon County, twenty-two
 minutes from downtown Edmonton, Alberta. It rents one property to one client per day: an
 11,000 sq ft ridge lawn and a heated 6,000 sq ft glasshouse that doubles as the rain plan.
 
@@ -24,7 +24,7 @@ Everything is bilingual-plus: **EN / FR / ZH / VI** is a hard requirement, not a
 
 This system was built from a single written brief supplied by the client:
 
-- `uploads/03-DESIGN-SYSTEM.md` — "DESIGN SYSTEM · Vietnamese Bridge Edmonton · Edmonton, AB", v1.2,
+- `uploads/03-DESIGN-SYSTEM.md` — "DESIGN SYSTEM · Bridging Grounds Society · Edmonton, AB", v1.2,
   dated 05/08/2026, written in Vietnamese. It contains the full colour reasoning, contrast
   measurements, type argument, component inventory (§5), accessibility targets (§6),
   performance budget (§7), the anti-slop checklist (§8) and a token→CSS map (§9).
@@ -69,7 +69,7 @@ That is the whole voice. If a sentence could appear on any other venue's website
 
 **Person and address.** First person plural for the venue (*we hold a date ten days*),
 second person for the reader (*you bring whichever caterer you want*). Never "our couples",
-never third-person corporate (*Vietnamese Bridge Edmonton offers…*) outside legal copy.
+never third-person corporate (*Bridging Grounds Society offers…*) outside legal copy.
 
 **Casing.** Sentence case for headings and buttons. Uppercase only for eyebrows, badges,
 form labels and table headers — always with tracking (`--tr-label` .08em, `--tr-eyebrow`
@@ -261,7 +261,7 @@ unchosen** (§10: "Chốt icon set — đề xuất Lucide"). Following that rec
 
 ## Brand assets
 
-**Vietnamese Bridge Edmonton has no drawn logo.** The brief's own outstanding-work list opens with
+**Bridging Grounds Society has no drawn logo.** The brief's own outstanding-work list opens with
 "draw the real logo/wordmark — currently only type rules exist". Accordingly this system
 ships a **type-only `Wordmark`** component: the name in Bricolage Grotesque 600 at
 `wdth 92 / opsz 14`, uppercase, 0.12em tracking — the one surviving use of that family. Nothing has been drawn, reconstructed or

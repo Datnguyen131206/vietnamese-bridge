@@ -1,7 +1,7 @@
 import React from 'react';
 
 /** Us-versus-them sales table. Our column is washed sky-100. */
-export function ComparisonTable({rows=[],columns=['Vietnamese Bridge Edmonton','Banquet hall','Out-of-town venue'],ourIndex=0,style}){
+export function ComparisonTable({rows=[],columns=['Bridging Grounds Society','Banquet hall','Out-of-town venue'],ourIndex=0,style}){
   const cell={padding:'.9rem 1rem',fontSize:'var(--t-body-sm)',borderBottom:'1px solid var(--border)',verticalAlign:'top'};
   return React.createElement('table',{style:{width:'100%',borderCollapse:'collapse',...style}},
     React.createElement('thead',null,React.createElement('tr',null,

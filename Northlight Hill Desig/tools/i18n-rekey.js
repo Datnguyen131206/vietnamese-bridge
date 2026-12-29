@@ -30,7 +30,7 @@ const FIXES = {
 };
 
 const KEEP = new Set(['English', 'Français', 'Tiếng Việt', '中文', 'Menu', 'Facebook', 'Email',
-  'Vietnamese Bridge Edmonton', 'Sturgeon County · AB', 'Sturgeon County, AB', 'hello@vbedmonton.ca',
+  'Bridging Grounds Society', 'Sturgeon County · AB', 'Sturgeon County, AB', 'hello@vbedmonton.ca',
   '#4 24311 Twp Rd 552', '#4 24311 Twp Rd 552, Sturgeon County,']);
 
 const vi = JSON.parse(fs.readFileSync('assets/i18n/vi.json', 'utf8'));

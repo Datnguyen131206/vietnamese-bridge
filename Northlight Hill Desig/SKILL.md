@@ -1,6 +1,6 @@
 ---
 name: vietnamese-bridge-edmonton-design
-description: Use this skill to generate well-branded interfaces and assets for Vietnamese Bridge Edmonton, either for production or throwaway prototypes/mocks/etc. Contains essential design guidelines, colors, type, fonts, assets, and UI kit components for protoyping.
+description: Use this skill to generate well-branded interfaces and assets for Bridging Grounds Society, either for production or throwaway prototypes/mocks/etc. Contains essential design guidelines, colors, type, fonts, assets, and UI kit components for protoyping.
 user-invocable: true
 ---
 

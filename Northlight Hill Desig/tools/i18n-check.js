@@ -5,7 +5,7 @@ const keys=JSON.parse(fs.readFileSync('tools/_strings.json','utf8'));
 const RUNTIME=['Thanks — that reached us. We will write back.'];
 for(const r of RUNTIME) if(!keys.includes(r)) keys.push(r);
 const KEEP=new Set(['English','Français','Tiếng Việt','中文','Menu','Facebook','Email',
- 'Vietnamese Bridge Edmonton','Sturgeon County · AB','Sturgeon County, AB','hello@vbedmonton.ca',
+ 'Bridging Grounds Society','© 2026 Bridging Grounds Society','Sturgeon County · AB','Sturgeon County, AB','hello@vbedmonton.ca',
  '#4 24311 Twp Rd 552','#4 24311 Twp Rd 552, Sturgeon County,']);
 for(const code of ['vi','fr','zh']){
   const p='assets/i18n/'+code+'.json';

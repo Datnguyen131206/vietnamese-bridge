@@ -5,7 +5,7 @@ const AR={hero:'var(--ar-hero)',wide:'var(--ar-wide)',square:'var(--ar-square)',
 
 /**
  * Ratio-locked image frame — the site's main CLS defence. With no `src` it
- * renders a labelled reservation block; Vietnamese Bridge Edmonton ships only real photos
+ * renders a labelled reservation block; Bridging Grounds Society ships only real photos
  * of the property, so the placeholder is a build-time state, never a shipped one.
  */
 export function Photo({src,alt='',ratio='wide',radius='var(--r-card)',label='Photo',cover=true,style,...rest}){

@@ -12,7 +12,7 @@ if "%~1"=="openbrowser" (
 )
 
 echo.
-echo   Vietnamese Bridge Edmonton - local preview
+echo   Bridging Grounds Society - local preview
 echo   ------------------------------------------
 echo   Home     %URL%
 echo   About    http://localhost:%PORT%/templates/about/About.dc.html
@@ -27,14 +27,14 @@ echo.
 where py >nul 2>&1
 if %errorlevel%==0 (
   start "" /min cmd /c ""%~f0" openbrowser"
-  py -3 -m http.server %PORT%
+  py -3 tools\serve.py %PORT%
   goto :eof
 )
 
 where python >nul 2>&1
 if %errorlevel%==0 (
   start "" /min cmd /c ""%~f0" openbrowser"
-  python -m http.server %PORT%
+  python tools\serve.py %PORT%
   goto :eof
 )
 

@@ -6,7 +6,7 @@ import React from 'react';
  * the only place that family is used, loaded as a ~3 KB `?text=` subset.
  * Replace with the real mark when it exists — see readme.md § Brand assets.
  */
-export function Wordmark({onDark=false,size=13,sub,children='VIETNAMESE BRIDGE EDMONTON',style,...rest}){
+export function Wordmark({onDark=false,size=13,sub,children='BRIDGING GROUNDS SOCIETY',style,...rest}){
   const name=React.createElement('span',{style:{fontFamily:'var(--font-brand)',fontWeight:600,
     fontVariationSettings:'var(--vf-wordmark)',fontSize:size,letterSpacing:'var(--tr-wordmark)',
     textTransform:'uppercase',color:onDark?'#fff':'var(--ink)',whiteSpace:'nowrap',lineHeight:1,display:'block'}},children);

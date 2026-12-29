@@ -4,7 +4,7 @@ import {Wordmark} from '../brand/Wordmark.jsx';
 
 const COLS=[
   {title:'Explore',items:['Home','Weddings','Camping','Community','About','Contact']},
-  {title:'Visit',items:['Vietnamese Community Bridge Society of Edmonton','#4 24311 Twp Rd 552','Sturgeon County, AB','Site visits by appointment']},
+  {title:'Visit',items:['Bridging Grounds Society','#4 24311 Twp Rd 552','Sturgeon County, AB','Site visits by appointment']},
   {title:'Good to Know',items:['Booking & Deposits','Cancellation & Weather','Accessibility','Privacy','FAQ']},
   {title:'Contact',items:['hello@vbedmonton.ca','780 555 0142']},
 ];
@@ -30,5 +30,5 @@ export function Footer({columns=COLS,lang='en',onLang,style}){
       alignItems:'center',flexWrap:'wrap',gap:'1rem'}},
       React.createElement(Wordmark,{onDark:true,size:13}),
       React.createElement('span',{style:{fontSize:'var(--t-body-sm)',color:'var(--fg-on-dark-muted)'}},
-        '\u00a9 2026 Vietnamese Community Bridge Society of Edmonton \u00b7 Treaty 6 Territory')));
+        '\u00a9 2026 Bridging Grounds Society \u00b7 Treaty 6 Territory')));
 }

@@ -1,4 +1,4 @@
-/* Vietnamese Bridge Edmonton — site language switcher.
+/* Bridging Grounds Society — site language switcher.
  *
  * The dictionaries are keyed by the English source text, so no markup changes
  * are needed: this walks the rendered text nodes and translatable attributes,
