@@ -8,6 +8,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="../../assets/images/contact-hero-poster.webp">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&amp;text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz%20%C2%B7&amp;display=swap">
+<script src="../../assets/vendor/react-18.3.1.min.js"></script>
+<script src="../../assets/vendor/react-dom-18.3.1.min.js"></script>
+<script src="../../assets/js/site-video.js" defer></script>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -42,7 +47,7 @@
 
 <section id="top" style="position:relative;background:var(--ct-hero-bg);color:var(--ct-hero-fg);overflow:hidden">
   <div ref="{{ videoWrapRef }}" aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;display:var(--ct-video-display,none)">
-    <video src="../../assets/video/contact-hero.mp4" poster="../../assets/images/contact-hero-poster.webp" autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline" style="width:100%;height:100%;object-fit:cover"></video>
+    <video poster="../../assets/images/contact-hero-poster.webp" loop="loop" muted="muted" playsinline="playsinline" preload="none" style="width:100%;height:100%;object-fit:cover"></video>
     <span style="position:absolute;inset:0;background:#000;opacity:.28"></span>
   </div>
   <div aria-hidden="true" style="position:absolute;top:-18%;right:-6%;width:46%;height:130%;opacity:.14;background:radial-gradient(ellipse at 30% 40%,var(--sky-400),transparent 62%);pointer-events:none"></div>
@@ -252,9 +257,8 @@ class Component extends DCLogic {
   kickVideo(){
     const v = this.videoWrap.current && this.videoWrap.current.querySelector('video');
     if(!v) return;
-    v.muted = true;
-    v.loop = true;
-    if(v.paused) { const p = v.play(); if(p && p.catch) p.catch(() => {}); }
+    if(window.siteVideo) window.siteVideo.background(v, '../../assets/video/contact-hero.mp4');
+    if(v.getAttribute('src') && v.paused) { const p = v.play(); if(p && p.catch) p.catch(() => {}); }
   }
 
   roundPoly(pts, r){

@@ -8,6 +8,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="../../assets/images/hero-prairie-sunset.webp">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&amp;text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz%20%C2%B7&amp;display=swap">
+<script src="../../assets/vendor/react-18.3.1.min.js"></script>
+<script src="../../assets/vendor/react-dom-18.3.1.min.js"></script>
+<script src="../../assets/js/site-video.js" defer></script>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -25,6 +30,9 @@
 #nlh-film[open]::backdrop{animation:nlh-film-fade 420ms ease-out}
 #nlh-film video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:var(--r-card);box-shadow:var(--sh-float);outline-offset:4px}
 #nlh-film video:fullscreen{border-radius:0}
+#nlh-film-load{display:none;position:absolute;z-index:1;top:50%;left:50%;width:4rem;height:4rem;margin:-2rem 0 0 -2rem;border-radius:var(--r-pill);pointer-events:none;background:conic-gradient(#fff calc(var(--part,0)*360deg),rgba(255,255,255,.3) 0);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 5px),#000 calc(100% - 4px));mask:radial-gradient(farthest-side,transparent calc(100% - 5px),#000 calc(100% - 4px))}
+#nlh-film[data-loading] #nlh-film-load{display:block}
+#nlh-film[data-loading] video{filter:brightness(.55)}
 #nlh-film button{position:absolute;right:0;bottom:calc(100% + .75rem);display:flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;padding:0;border:1.5px solid rgba(255,255,255,.75);border-radius:var(--r-pill);background:rgba(7,22,31,.5);color:#fff;cursor:pointer;transition:background var(--d-fast) var(--e-out),color var(--d-fast) var(--e-out)}
 #nlh-film button:hover{background:#fff;color:var(--ink)}
 #nlh-film button:focus-visible{outline:3px solid var(--sky-300);outline-offset:3px}
@@ -67,7 +75,7 @@
       <p style="margin:3.75rem 0 0;font-size:var(--t-body);line-height:1.6;color:rgba(255,255,255,.9);max-width:48ch">Bridging Grounds Society is a Vietnamese-rooted, inclusive, and multigenerational community hub that brings people together across cultures, generations, spiritual traditions, and life experiences.</p>
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-6);margin-top:var(--s-7)">
         <a href="./../contact/Contact.dc.html#form" style="display:inline-flex;align-items:center;height:var(--ctl-h);padding:0 1.75rem;background:var(--sky-600);color:#fff;border:1.5px solid var(--sky-600);border-radius:var(--r-pill);font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap">Come visit</a>
-        <button type="button" aria-haspopup="dialog" onClick="{{ openFilm }}" style="margin:0;padding:0;border:0;background:none;cursor:pointer;font-family:inherit;line-height:inherit;display:inline-flex;align-items:center;gap:.85rem;color:#fff;font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap"><span aria-hidden="true" style="display: inline-flex; align-items: center; justify-content: center; width:calc(var(--ctl-h) * .79);height:calc(var(--ctl-h) * .79);border-radius:var(--r-pill);border:1.5px solid rgba(255,255,255,.75); font-size: 0.75rem;">▶</span>Watch video&nbsp;</button>
+        <button type="button" aria-haspopup="dialog" onClick="{{ openFilm }}" onMouseEnter="{{ warmFilm }}" onTouchStart="{{ warmFilm }}" style="margin:0;padding:0;border:0;background:none;cursor:pointer;font-family:inherit;line-height:inherit;display:inline-flex;align-items:center;gap:.85rem;color:#fff;font-size:var(--t-body-sm);font-weight:var(--w-semibold);text-decoration:none;white-space:nowrap"><span aria-hidden="true" style="display: inline-flex; align-items: center; justify-content: center; width:calc(var(--ctl-h) * .79);height:calc(var(--ctl-h) * .79);border-radius:var(--r-pill);border:1.5px solid rgba(255,255,255,.75); font-size: 0.75rem;">▶</span>Watch video&nbsp;</button>
       </div>
     </div>
   </div>
@@ -85,6 +93,7 @@
 </div>
 <dialog id="nlh-film" ref="{{ filmRef }}" aria-label="Drone flight over the property" onClick="{{ filmBackdrop }}">
   <button type="button" aria-label="Close" onClick="{{ closeFilm }}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+  <span id="nlh-film-load" role="progressbar" aria-label="Loading video"></span>
   <video ref="{{ filmVidRef }}" poster="../../assets/images/site-flyover-poster.webp" controls="controls" playsinline="playsinline" preload="none"></video>
 </dialog>
 
@@ -265,15 +274,26 @@ class Component extends DCLogic {
   openFilm = () => {
     const d = this.film.current, v = this.filmVid.current;
     if(!d || !v || d.open) return;
-    if(!v.getAttribute('src')) v.src = this.FILM; // only downloaded once someone asks for it
     const root = document.documentElement, bar = window.innerWidth - root.clientWidth;
     root.style.overflow = 'hidden';
     if(bar > 0) root.style.paddingRight = bar + 'px'; // no sideways jump when the scrollbar goes
     d.showModal();
     v.focus(); // space = play/pause, arrow keys = seek
-    const p = v.play();
-    if(p && p.catch) p.catch(() => {});
+    const play = () => { const p = v.play(); if(p && p.catch) p.catch(() => {}); };
+    if(v.getAttribute('src')) { play(); return; }
+    if(!window.siteVideo) { v.src = this.FILM; play(); return; }
+    // only downloaded once someone asks for it; the ring shows how far along it is
+    d.dataset.loading = '1';
+    v.controls = false;
+    window.siteVideo.load(this.FILM, part => d.style.setProperty('--part', part.toFixed(3))).then(src => {
+      delete d.dataset.loading;
+      v.controls = true;
+      if(!v.getAttribute('src')) v.src = src;
+      if(d.open) play();
+    });
   };
+  // pointing at the button starts the download, so the film is often ready by the click
+  warmFilm = () => { if(window.siteVideo && !window.siteVideo.saving()) window.siteVideo.load(this.FILM); };
   closeFilm = () => { const d = this.film.current; if(d && d.open) d.close(); };
   _onFilmClose = () => {
     const v = this.filmVid.current;
@@ -370,6 +390,7 @@ class Component extends DCLogic {
       filmRef: this.film,
       filmVidRef: this.filmVid,
       openFilm: this.openFilm,
+      warmFilm: this.warmFilm,
       closeFilm: this.closeFilm,
       filmBackdrop: (e) => { if(e.target === e.currentTarget) this.closeFilm(); },
       cfPrev: () => this.cfGo(-1),

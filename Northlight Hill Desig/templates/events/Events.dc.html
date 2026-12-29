@@ -8,6 +8,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="../../assets/images/community-hero-poster.webp">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&amp;text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz%20%C2%B7&amp;display=swap">
+<script src="../../assets/vendor/react-18.3.1.min.js"></script>
+<script src="../../assets/vendor/react-dom-18.3.1.min.js"></script>
+<script src="../../assets/js/site-video.js" defer></script>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -48,7 +53,7 @@
 </div>
 
 <section id="top" ref="{{ heroRef }}" data-screen-label="Hero" style="position:relative;min-height:min(78vh,780px);display:flex;align-items:flex-end;overflow:hidden;background:var(--bg-dark)">
-  <div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;background:var(--bg-dark)"><video id="vbe-hero-video" src="../../assets/video/community-hero.mp4" poster="../../assets/images/community-hero-poster.webp" autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline" webkit-playsinline="true" preload="auto" disablepictureinpicture="" tabindex="-1" style="width:100%;height:100%;object-fit:cover;object-position:50% 58%;display:block"></video></div>
+  <div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;background:var(--bg-dark)"><video id="vbe-hero-video" ref="{{ heroVideo }}" poster="../../assets/images/community-hero-poster.webp" loop="loop" muted="muted" playsinline="playsinline" webkit-playsinline="true" preload="none" disablepictureinpicture="" tabindex="-1" style="width:100%;height:100%;object-fit:cover;object-position:50% 58%;display:block"></video></div>
   <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(11,26,38,.55) 0%,rgba(11,26,38,.5) 30%,rgba(11,26,38,.74) 62%,rgba(11,26,38,.92) 100%)"></div>
   <div id="vbe-ev-hero-inner" style="position:relative;z-index:3;width:100%;max-width:var(--w-content);margin:0 auto;padding:clamp(6rem,20vh,11rem) var(--gutter) clamp(5rem,8vh,6.5rem);pointer-events:none">
     <h1 class="cmy-rise cmy-rise-2" style="margin:0;max-width:17ch;font-family:var(--font-display);font-size:var(--t-h1);line-height:var(--lh-display);letter-spacing:var(--tr-display);font-weight:var(--w-display);font-variation-settings:var(--vf-display);color:#fff">Events</h1>
@@ -192,6 +197,7 @@ class Component extends DCLogic {
   cal = React.createRef();
   closeBtn = React.createRef();
   EVENTS_URL = '../../assets/events/events.json';
+  heroVideo = (v) => { if(v && window.siteVideo) window.siteVideo.background(v, '../../assets/video/community-hero.mp4'); };
   MAX_PER_DAY = 4;
   LOCALES = { en: 'en-US', fr: 'fr-CA', vi: 'vi-VN', zh: 'zh-CN' };
 
@@ -322,7 +328,7 @@ class Component extends DCLogic {
     const monthKey = y + '-' + String(m + 1).padStart(2, '0');
     const monthEmpty = !this.state.events.some(e => e.date.slice(0, 7) === monthKey);
     return {
-      menuOpen: this.state.menuOpen, toggleMenu: this.toggleMenu, closeMenu: this.closeMenu, heroRef: this.hero,
+      menuOpen: this.state.menuOpen, toggleMenu: this.toggleMenu, closeMenu: this.closeMenu, heroRef: this.hero, heroVideo: this.heroVideo,
       calRef: this.cal, closeRef: this.closeBtn,
       monthLabel: this.fmt(new Date(y, m, 1), { month: 'long', year: 'numeric' }),
       selShort: this.fmt(selDate, { year: 'numeric', month: '2-digit', day: '2-digit' }),
